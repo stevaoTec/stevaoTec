@@ -1,87 +1,99 @@
 <div align="center">
 
-<img src="./assets/torii.svg" width="100%" alt="Stevao Tec — paisagem japonesa animada"/>
+<img src="./assets/torii.svg" width="100%" alt="Portal torii abrindo caminho para uma paisagem japonesa ao entardecer"/>
 
-# 開発者の旅 · A jornada do desenvolvedor
+### 旅人の記録 · DIÁRIO DE UM CRIADOR
 
-**Estevão Silva · Desenvolvimento web · UI/UX · Games**
+# Estevão Silva
 
-*七転び八起き — Caia sete vezes, levante-se oito.*
+**Desenvolvimento de Sistemas · Web · UI/UX · Jogos**
+
+*七転び八起き — Caia sete vezes. Levante-se oito.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Contato-B52B32?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/estevao-silva-984787347/)
-[![Instagram](https://img.shields.io/badge/Instagram-Criatividade-C5A46D?style=for-the-badge&logo=instagram&logoColor=141414)](https://www.instagram.com/stevin_yo/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositórios-24383B?style=for-the-badge&logo=github)](https://github.com/stevaoTec?tab=repositories)
+[![Instagram](https://img.shields.io/badge/Instagram-Bastidores-C5A46D?style=for-the-badge&logo=instagram&logoColor=141414)](https://www.instagram.com/stevin_yo/)
+[![GitHub](https://img.shields.io/badge/GitHub-Explorar%20projetos-24383B?style=for-the-badge&logo=github)](https://github.com/stevaoTec?tab=repositories)
 
-[Crônicas](#一--浪人--crônicas-do-viajante) · [Dojo](#二--道場--a-arte-do-código) · [Mundos](#三--世界--atlas-dos-mundos) · [Atividades](#四--巻物--pergaminho-de-atividades)
-
-</div>
-
-## 一 · 浪人 — Crônicas do viajante
-
-Estudante de Desenvolvimento de Sistemas. Gosto de unir tecnologia, arte e narrativa para criar interfaces, experiências digitais e universos que merecem ser explorados.
-
-| 冒険者 · Ficha do aventureiro | |
-| :--- | :--- |
-| Classe | Desenvolvedor criativo |
-| Especialidades | Web, interfaces e jogos |
-| Missão atual | Aprender, criar e evoluir |
-| Filosofia | Cada projeto é um novo mundo |
-
-<img src="./assets/pixel-journey.svg" width="100%" alt="Samurai pixel art caminhando pela paisagem japonesa"/>
-
-## 二 · 道場 — A arte do código
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,git,github,figma,vscode&amp;theme=dark" alt="Tecnologias e ferramentas"/>
-</div>
-
-**三つの道 · Três caminhos**
-
-- **技 · Técnica:** construir e aprimorar experiências digitais.
-- **美 · Estética:** explorar design, composição e identidade visual.
-- **創 · Criação:** transformar ideias em projetos e mundos interativos.
-
-<img src="./assets/dragon.svg" width="100%" alt="Dragão oriental — guardião da criação"/>
-
-## 三 · 世界 — Atlas dos mundos
-
-<img src="./assets/atlas.svg" width="100%" alt="Mapa ilustrado dos seis mundos do portfólio"/>
-
-<div align="center">
-
-<a href="https://rpg-on.vercel.app"><img src="./assets/world-1.svg" width="48%" alt="RPG-ON — Aventura e fantasia"/></a>
-
-<a href="https://github.com/stevaoTec/lume-studio"><img src="./assets/world-2.svg" width="48%" alt="LUME STUDIO — Arte e experiências digitais"/></a>
-
-<a href="https://github.com/stevaoTec/japan"><img src="./assets/world-3.svg" width="48%" alt="JAPAN — Estética japonesa na web"/></a>
-
-<a href="https://angelica-bice.vercel.app"><img src="./assets/world-4.svg" width="48%" alt="ANGÉLICA — Histórias em movimento"/></a>
-
-<a href="https://frierenss.vercel.app"><img src="./assets/world-5.svg" width="48%" alt="FRIEREN — Universo dos animes"/></a>
-
-<a href="https://olhar-omega.vercel.app"><img src="./assets/world-6.svg" width="48%" alt="OLHAR — Arte através da fotografia"/></a>
-
-[Explorar todos os repositórios](https://github.com/stevaoTec?tab=repositories)
+**〔** [Minha jornada](#一--浪人--a-jornada) **·** [Meu dojo](#二--道場--o-dojo) **·** [Meu atlas](#三--世界--mundos-que-estou-criando) **·** [Meu pergaminho](#四--巻物--registro-da-jornada) **〕**
 
 </div>
 
-## 四 · 巻物 — Pergaminho de atividades
+---
 
-<img src="./assets/contributions.svg" width="100%" alt="Mapa de contribuições do GitHub atualizado por automação"/>
+## 一 · 浪人 — A jornada
+
+Sou estudante de Desenvolvimento de Sistemas e gosto de misturar **tecnologia, estética e narrativa**. Cada projeto começa como uma ideia e vira um lugar para explorar — uma interface, uma história ou um pequeno mundo interativo.
+
+| 📜 Ficha do viajante |  |
+|:--|:--|
+| **Classe** | Desenvolvedor criativo |
+| **Caminho** | Web · interfaces · jogos |
+| **Arsenal** | Código, design e curiosidade |
+| **Missão** | Aprender criando projetos que tenham personalidade |
+| **Lema** | Cada projeto é um novo mundo |
+
+<img src="./assets/pixel-journey.svg" width="100%" alt="A jornada pixel art de um viajante por uma paisagem japonesa"/>
+
+> **Missão em andamento**  
+> Explorar novas ideias, aprimorar minhas habilidades e transformar referências em experiências digitais com identidade própria.
+
+## 二 · 道場 — O dojo
+
+Tecnologia é a ferramenta. Criatividade é o jeito de usá-la.
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=stevaoTec&amp;show_icons=true&amp;hide_border=true&amp;bg_color=141d22&amp;title_color=C5A46D&amp;text_color=F2EBDD&amp;icon_color=B52B32" alt="Estatísticas do GitHub"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=stevaoTec&amp;bg_color=141d22&amp;color=F2EBDD&amp;line=B52B32&amp;point=C5A46D&amp;hide_border=true" width="100%" alt="Atividades recentes do GitHub"/>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,figma,vscode&amp;theme=dark" alt="HTML, CSS, JavaScript, Git, GitHub, Figma e Visual Studio Code"/>
+
 </div>
 
-## 五 · 狐 — O guardião
+| 道 · Meus caminhos | O que busco em cada projeto |
+|:--|:--|
+| **技 · Técnica** | Criar interfaces funcionais e aprender algo novo no processo. |
+| **美 · Estética** | Cuidar da composição, dos detalhes e da experiência de quem usa. |
+| **創 · Criação** | Dar forma a ideias com personalidade e vontade de explorar. |
+
+<img src="./assets/dragon.svg" width="100%" alt="Dragão oriental guardando o caminho da criação"/>
+
+## 三 · 世界 — Mundos que estou criando
+
+Um pequeno atlas de projetos que misturam diferentes universos. Escolha um portal para visitar:
+
+<img src="./assets/atlas.svg" width="100%" alt="Mapa ilustrado com rotas entre os mundos do portfólio"/>
 
 <div align="center">
 
-<img src="./assets/kitsune.svg" width="100%" alt="Kitsune animada, guardiã da jornada"/>
+|  |  |
+|:--:|:--:|
+| <a href="https://rpg-on.vercel.app"><img src="./assets/world-1.svg" width="100%" alt="RPG-ON — aventura e fantasia"/></a> | <a href="https://github.com/stevaoTec/lume-studio"><img src="./assets/world-2.svg" width="100%" alt="Lume Studio — arte e experiências digitais"/></a> |
+| <a href="https://github.com/stevaoTec/japan"><img src="./assets/world-3.svg" width="100%" alt="Japan — estética japonesa na web"/></a> | <a href="https://angelica-bice.vercel.app"><img src="./assets/world-4.svg" width="100%" alt="Angélica — histórias em movimento"/></a> |
+| <a href="https://frierenss.vercel.app"><img src="./assets/world-5.svg" width="100%" alt="Frieren — universo dos animes"/></a> | <a href="https://olhar-omega.vercel.app"><img src="./assets/world-6.svg" width="100%" alt="Olhar Omega — arte através da fotografia"/></a> |
+
+[⛩️ Abrir o mapa completo de repositórios](https://github.com/stevaoTec?tab=repositories)
+
+</div>
+
+## 四 · 巻物 — Registro da jornada
+
+Cada contribuição é mais um trecho percorrido. O mapa abaixo acompanha as atividades registradas no GitHub.
+
+<img src="./assets/contributions.svg" width="100%" alt="Mapa de contribuições do GitHub em estilo japonês"/>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=stevaoTec&amp;show_icons=true&amp;hide_border=true&amp;bg_color=141d22&amp;title_color=C5A46D&amp;text_color=F2EBDD&amp;icon_color=B52B32" alt="Resumo das estatísticas do GitHub"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=stevaoTec&amp;bg_color=141d22&amp;color=F2EBDD&amp;line=B52B32&amp;point=C5A46D&amp;hide_border=true" width="100%" alt="Gráfico de atividades recentes do GitHub"/>
+
+</div>
+
+## 五 · 狐 — A guardiã do caminho
+
+<div align="center">
+
+<img src="./assets/kitsune.svg" width="100%" alt="Kitsune, guardiã animada da jornada"/>
 
 **また会いましょう。 — Até a próxima aventura.**
 
-*Every commit is a new step.*
+*Um commit de cada vez. Um mundo novo a cada ideia.*
 
 </div>
