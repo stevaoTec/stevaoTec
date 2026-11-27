@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" role="img" aria-labelledby="title"><title id="title">Japan: Uma viagem pela estética japonesa.</title><defs>
+<linearGradient id="sky" x2="0" y2="100%"><stop stop-color="#102329"/><stop offset="1" stop-color="#304b48"/></linearGradient>
+<clipPath id="scene"><rect width="480" height="134" rx="10"/></clipPath>
+</defs>
+<rect width="480" height="260" rx="12" fill="#122426"/>
+<g clip-path="url(#scene)"><rect width="480" height="134" fill="url(#sky)"/><circle cx="367" cy="51" r="41" fill="#b75c50"/>
+<path d="M70 134 210 32l135 102Z" fill="#486264"/><path d="M167 63l43-31 37 28-20-5-13 9-11-10-19 12Z" fill="#ded8c2"/>
+<path d="M0 134q100-48 206-13t274-28v41Z" fill="#243d3e"/>
+<g fill="#a64d43" stroke="#172f33" stroke-width="3"><path d="M310 59q58 15 115 0l-6 12q-49 10-103 0Z"/><path d="M322 80h92v8h-92Z"/><path d="M331 70h12l-3 64h-14ZM393 70h12l5 64h-14Z"/></g>
+<path d="M0 25q79-8 132 34M35 23l35-15M72 36l30-10" fill="none" stroke="#7d5f4b" stroke-width="4"/>
+<g fill="#d7a79b"><circle cx="32" cy="24" r="6"/><circle cx="69" cy="32" r="5"/><circle cx="99" cy="45" r="6"/><circle cx="106" cy="24" r="4"/><circle cx="130" cy="58" r="4"/></g></g>
+<path d="M14 134h452" stroke="#e1ada0" stroke-opacity=".5"/>
+<rect x="20" y="17" width="33" height="29" rx="3" fill="#14282b" stroke="#e1ada0" stroke-opacity=".65"/>
+<text x="36.5" y="36" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#e1ada0">03</text>
+<text x="65" y="36" font-family="'Segoe UI',Arial,sans-serif" font-size="10" letter-spacing="1.7" fill="#f3ead7">CULTURA / WEB</text>
+<text x="22" y="172" font-family="Georgia,'Times New Roman',serif" font-size="29" font-weight="bold" fill="#f3ead7">Japan</text>
+<text x="22" y="199" font-family="'Segoe UI',Arial,sans-serif" font-size="14" fill="#c6c9ba">Uma viagem pela estética japonesa.</text>
+<path d="M22 216h436" stroke="#c8a876" stroke-opacity=".2"/>
+<text x="22" y="241" font-family="'Segoe UI',Arial,sans-serif" font-size="11" letter-spacing="1.6" fill="#e1ada0">EXPLORAR ESTE MUNDO</text>
+<path d="M433 239l13-13M433 226h13v13" fill="none" stroke="#e1ada0" stroke-width="1.5"/>
+<rect x="5" y="5" width="470" height="250" rx="8" fill="none" stroke="#e1ada0" stroke-opacity=".35"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="260" viewBox="0 0 480 260" role="img" aria-labelledby="title"><title id="title">RPG-ON: Aventura, fantasia e mundos para explorar.</title><defs>
+<linearGradient id="sky" x2="0" y2="100%"><stop stop-color="#102329"/><stop offset="1" stop-color="#304b48"/></linearGradient>
+<clipPath id="scene"><rect width="480" height="134" rx="10"/></clipPath>
+</defs>
+<rect width="480" height="260" rx="12" fill="#122426"/>
+<g clip-path="url(#scene)"><rect width="480" height="134" fill="url(#sky)"/><circle cx="355" cy="42" r="27" fill="#e0c28a"/>
+<path d="M0 133 99 35l66 63 58-53 107 88Z" fill="#456b65"/><path d="M57 77l42-42 29 28-14-3-12 9-10-9-17 14Z" fill="#c4d0ba"/>
+<path d="M180 133 284 70l89 43 107-39v59Z" fill="#254b45"/>
+<g fill="#122c2e" stroke="#b7bd92" stroke-width="1.4"><path d="M304 131V88h34V68h26v20h34v43Z"/><path d="M296 90h50l-25-14ZM330 70h42l-21-17ZM355 90h51l-25-14Z"/>
+<path d="M313 97h7v10h-7ZM379 97h7v10h-7Z" fill="#e6c18b" stroke="none"/><path d="M344 130v-17q7-12 14 0v17"/></g>
+<path d="M351 53V33m0 0 21 6-21 7" stroke="#cba870" fill="#a84d43"/>
+<path d="M0 132q120-26 215-3t265-8v13H0Z" fill="#10292c"/><g transform="translate(21 72) scale(0.8)" fill="#193d39"><path d="M0 0-13 23h6l-13 18h12l-16 23h48L8 41h12L7 23h6Z"/><path d="M-2 53h4v20h-4Z"/></g><g transform="translate(54 98) scale(0.47)" fill="#193d39"><path d="M0 0-13 23h6l-13 18h12l-16 23h48L8 41h12L7 23h6Z"/><path d="M-2 53h4v20h-4Z"/></g><g transform="translate(451 87) scale(0.68)" fill="#193d39"><path d="M0 0-13 23h6l-13 18h12l-16 23h48L8 41h12L7 23h6Z"/><path d="M-2 53h4v20h-4Z"/></g></g>
+<path d="M14 134h452" stroke="#adc6ad" stroke-opacity=".5"/>
+<rect x="20" y="17" width="33" height="29" rx="3" fill="#14282b" stroke="#adc6ad" stroke-opacity=".65"/>
+<text x="36.5" y="36" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700" fill="#adc6ad">01</text>
+<text x="65" y="36" font-family="'Segoe UI',Arial,sans-serif" font-size="10" letter-spacing="1.7" fill="#f3ead7">RPG / JOGOS</text>
+<text x="22" y="172" font-family="Georgia,'Times New Roman',serif" font-size="29" font-weight="bold" fill="#f3ead7">RPG-ON</text>
+<text x="22" y="199" font-family="'Segoe UI',Arial,sans-serif" font-size="14" fill="#c6c9ba">Aventura, fantasia e mundos para explorar.</text>
+<path d="M22 216h436" stroke="#c8a876" stroke-opacity=".2"/>
+<text x="22" y="241" font-family="'Segoe UI',Arial,sans-serif" font-size="11" letter-spacing="1.6" fill="#adc6ad">EXPLORAR ESTE MUNDO</text>
+<path d="M433 239l13-13M433 226h13v13" fill="none" stroke="#adc6ad" stroke-width="1.5"/>
+<rect x="5" y="5" width="470" height="250" rx="8" fill="none" stroke="#adc6ad" stroke-opacity=".35"/>
+</svg>

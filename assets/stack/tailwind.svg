@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="64" viewBox="0 0 208 64" role="img" aria-labelledby="title"><title id="title">Tecnologia: Tailwind CSS</title><path d="M10 1h188l9 9v44l-9 9H10l-9-9V10Z" fill="#122426" stroke="#c8a876" stroke-opacity=".4"/>
+<path d="M8 20v24M199 20v24" stroke="#90c9c2" opacity=".7"/>
+<g transform="translate(15 13)" color="#90c9c2"><path d="M2 18q4-11 12-7c5 2 7 8 12 4q3-2 5-5-3 12-12 8c-5-2-6-7-11-5q-4 1-6 5Zm5 10q4-11 12-7c5 2 7 8 12 4q3-2 5-5-3 12-12 8c-5-2-6-7-11-5q-4 1-6 5Z" fill="currentColor"/></g>
+<text x="65" y="39" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="600" fill="#f3ead7">Tailwind CSS</text></svg>

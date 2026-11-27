@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="64" viewBox="0 0 208 64" role="img" aria-labelledby="title"><title id="title">Tecnologia: React Native</title><path d="M10 1h188l9 9v44l-9 9H10l-9-9V10Z" fill="#122426" stroke="#c8a876" stroke-opacity=".4"/>
+<path d="M8 20v24M199 20v24" stroke="#a9ced5" opacity=".7"/>
+<g transform="translate(15 13)" color="#a9ced5"><g fill="none" stroke="currentColor" stroke-width="1.8">
+<ellipse cx="19" cy="19" rx="17" ry="6.4"/>
+<ellipse cx="19" cy="19" rx="17" ry="6.4" transform="rotate(60 19 19)"/>
+<ellipse cx="19" cy="19" rx="17" ry="6.4" transform="rotate(120 19 19)"/>
+</g><circle cx="19" cy="19" r="3.1" fill="currentColor"/></g>
+<text x="65" y="39" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="600" fill="#f3ead7">React Native</text></svg>

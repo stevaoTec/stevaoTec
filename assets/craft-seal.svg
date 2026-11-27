@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="126" viewBox="0 0 1000 126" role="img" aria-labelledby="title"><title id="title">Código com identidade. Ideias fora do óbvio.</title>
+<defs><linearGradient id="bg" x2="100%" y2="0"><stop stop-color="#14292a"/><stop offset="1" stop-color="#1d2b2b"/></linearGradient></defs>
+<rect width="1000" height="126" rx="10" fill="url(#bg)"/>
+<rect x="8" y="8" width="984" height="110" rx="6" fill="none" stroke="#c8a876" stroke-opacity=".45"/>
+<rect x="32" y="29" width="65" height="65" rx="3" fill="#a54943"/>
+<g stroke="#f3ead7" fill="none" stroke-width="3"><path d="M46 47q19 5 38 0M49 55h32M54 55v24M76 55v24M52 65h26"/></g>
+<text x="126" y="58" font-family="Georgia,'Times New Roman',serif" font-size="29" fill="#f3ead7">Código com identidade. Ideias fora do óbvio.</text>
+<text x="127" y="87" font-family="'Segoe UI',Arial,sans-serif" font-size="15" letter-spacing="1.5" fill="#c9bc9f">IMAGINAR · EXPERIMENTAR · CRIAR</text>
+<path d="M895 34l25 29-25 29-25-29Z" fill="none" stroke="#c8a876" opacity=".5"/>
+<path d="M920 34l25 29-25 29-25-29Z" fill="none" stroke="#c8a876" opacity=".5"/>
+</svg>

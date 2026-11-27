@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="64" viewBox="0 0 208 64" role="img" aria-labelledby="title"><title id="title">Tecnologia: CSS3</title><path d="M10 1h188l9 9v44l-9 9H10l-9-9V10Z" fill="#122426" stroke="#c8a876" stroke-opacity=".4"/>
+<path d="M8 20v24M199 20v24" stroke="#9db7d3" opacity=".7"/>
+<g transform="translate(15 13)" color="#9db7d3"><path d="M4 2h30l-3 30-12 4-12-4Z" fill="currentColor" opacity=".16"/>
+<path d="M4 2h30l-3 30-12 4-12-4Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 10h17l-1.5 17-7.5 2-7-2-.5-5h4l.2 2 3.3 1 3.5-1 .3-4H14l-.4-4h10l.2-2H11Z" fill="currentColor"/></g>
+<text x="65" y="39" font-family="'Segoe UI',Arial,sans-serif" font-size="18" font-weight="600" fill="#f3ead7">CSS3</text></svg>
