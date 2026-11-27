@@ -13,26 +13,28 @@
 
 </div>
 
-## 一 · 浪人 — O aventureiro
+## 一 · 浪人 — Crônicas do viajante
 
 Estudante de Desenvolvimento de Sistemas, apaixonado por criar experiências digitais, interfaces e mundos que despertam curiosidade. Minha jornada une tecnologia, arte e criatividade.
 
-## 二 · 道場 — Dojo de habilidades
+## 二 · 道場 — A arte do código
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,git,github,figma,vscode&theme=dark" alt="Ferramentas e tecnologias"/>
 </div>
 
-## 三 · 世界 — Mundos criados
+## 三 · 世界 — Atlas dos mundos
 
-| Mundo | Missão |
-| :--- | :--- |
-| [⚔ RPG-ON](https://rpg-on.vercel.app) | Explorar um universo de aventura e fantasia |
-| [灯 Lume Studio](https://github.com/stevaoTec/lume-studio) | Unir luz, arte e experiências digitais |
-| [鳥 Japan](https://github.com/stevaoTec/japan) | Explorar a estética japonesa na web |
-| [映 Angélica](https://angelica-bice.vercel.app) | Contar histórias através do audiovisual |
-| [花 Frieren](https://frierenss.vercel.app) | Celebrar a arte dos animes |
-| [眼 Olhar](https://olhar-omega.vercel.app) | Descobrir o mundo pela fotografia |
+<div align="center">
+
+<a href="https://rpg-on.vercel.app"><img src="./assets/world-1.svg" width="48%" alt="RPG-ON — Aventura e fantasia"/></a>
+<a href="https://github.com/stevaoTec/lume-studio"><img src="./assets/world-2.svg" width="48%" alt="LUME STUDIO — Arte e experiências digitais"/></a>
+<a href="https://github.com/stevaoTec/japan"><img src="./assets/world-3.svg" width="48%" alt="JAPAN — Estética japonesa na web"/></a>
+<a href="https://angelica-bice.vercel.app"><img src="./assets/world-4.svg" width="48%" alt="ANGÉLICA — Histórias em movimento"/></a>
+<a href="https://frierenss.vercel.app"><img src="./assets/world-5.svg" width="48%" alt="FRIEREN — Universo dos animes"/></a>
+<a href="https://olhar-omega.vercel.app"><img src="./assets/world-6.svg" width="48%" alt="OLHAR — Arte através da fotografia"/></a>
+
+</div>
 
 ## 四 · 巻物 — Pergaminho de atividades
 
