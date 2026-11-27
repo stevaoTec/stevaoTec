@@ -4,6 +4,15 @@
 <style>@media (prefers-reduced-motion: no-preference) {
     .lantern { animation: light 6.5s ease-in-out infinite; }
     @keyframes light { 0%,100% { opacity: .21; } 50% { opacity: .53; } }
+    .boat { animation: sail 14s ease-in-out infinite; }
+    .wake { animation: wake 7s ease-in-out infinite; }
+    @keyframes sail {
+      0%,100% { transform: translate(0,0); }
+      28% { transform: translate(11px,-1.5px); }
+      60% { transform: translate(28px,0); }
+      80% { transform: translate(13px,1px); }
+    }
+    @keyframes wake { 0%,100% { opacity:.3; } 50% { opacity:.72; } }
     }</style>
 <defs>
  <clipPath id="print"><rect x="1" y="1" width="1118" height="286" rx="6"/></clipPath>
@@ -36,7 +45,11 @@
    <path d="M806 184h6v8h-6Zm15-9h5v8h-5Zm156 9h6v8h-6Zm29 13h5v7h-5Z"/>
    <path d="M1072 208h5v7h-5Zm-332 20h6v8h-6Z"/>
   </g>
-  <path d="M337 235h42l-7 7h-27Z" fill="#181f29"/><path d="M354 216v18m0-16 14 11h-14" fill="#c0a297" stroke="#c0a297" stroke-width="1"/>
+  <g class="boat">
+    <path class="wake" d="M324 243h17m6 3h19m-42 1h8" stroke="#c3a59b" stroke-width="1.2" opacity=".4"/>
+    <path d="M337 235h42l-7 7h-27Z" fill="#181f29"/>
+    <path d="M354 216v18m0-16 14 11h-14" fill="#e1b7a3" stroke="#e1b7a3" stroke-width="1"/>
+  </g>
   <rect x="15" y="15" width="1090" height="258" fill="none" stroke="#e9c8a5" stroke-opacity=".28"/>
   <path d="M15 35V15h22m1046 0h22v20M15 252v21h22m1046 0h22v-21" fill="none" stroke="#f0ccaa" stroke-opacity=".72"/>
   <text x="43" y="211" font-family="Georgia,DejaVu Serif,serif" font-weight="700" font-size="74" fill="#f1e9d6">Lumina</text>

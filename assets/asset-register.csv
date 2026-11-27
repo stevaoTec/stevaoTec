@@ -25,3 +25,13 @@ assets/motion/stack/*.svg,Ilustrações originais,Oito selos animados gerados pe
 assets/motion/worlds/*.svg,Arte criada com geração de imagem para este perfil,Cartas ilustradas com efeitos SVG
 assets/art/*.jpg,Ilustrações das cenas do perfil,Imagens comprimidas usadas como fonte pelo script
 assets/contributions.svg,Dados de contribuições do GitHub,Calendário desenhado pelo script de contribuições
+assets/edicao/kumo-correio.svg,Ilustração original,Kumo e a dobradura na capa para telas largas
+assets/edicao/kumo-correio-mobile.svg,Ilustração original,Composição própria da capa para telas pequenas
+assets/edicao/linkedin.svg,Design de interface original,Bilhete de contato do LinkedIn
+assets/edicao/instagram.svg,Design de interface original,Bilhete de contato do Instagram
+assets/edicao/mapa-do-farol.svg,Ilustração original,Croqui animado inspirado em RPG-ON
+assets/edicao/shinjuku.jpg,Fotografia de Basile Morin,Recorte do arquivo tokyo-real.webp de Japan sob CC BY-SA 4.0 com atribuição em assets/edicao/creditos.md
+assets/edicao/postal-toquio.svg,Ilustração original e fotografia de Basile Morin,Inclui o recorte de Shinjuku sob CC BY-SA 4.0
+assets/edicao/yugen.svg,Fotografia de Josep M. Gracia,Adaptação CC BY-SA 4.0 com crédito em assets/edicao/creditos.md
+assets/edicao/lume.svg,Emblema do projeto Lume Studio,Composição e órbita vetoriais
+assets/edicao/lumina.svg,Ilustração original,Farol e barco de Lumina em pixel art

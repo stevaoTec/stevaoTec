@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="540" height="292" viewBox="0 0 540 292" role="img" aria-labelledby="title desc">
+<title id="title">Estevão Silva e Kumo</title>
+<desc id="desc">O robô de orelhas de raposa acena e acompanha o voo de uma dobradura.</desc>
+<style>@media (prefers-reduced-motion: no-preference) {
+.float { animation: hoverbody 5s ease-in-out infinite; }
+.neck { transform-origin: 0px 20px; animation: follow 9s ease-in-out infinite; }
+.tail { transform-origin: 24px 62px; animation: swish 5s ease-in-out infinite; }
+.wave { transform-origin: -33px 35px; animation: greet 9s ease-in-out infinite; }
+.scarf { transform-origin: 19px 23px; animation: cloth 3.5s ease-in-out infinite; }
+.gaze { animation: glance 9s ease-in-out infinite; }
+.lids { transform-origin: 0px -18px; animation: blink 7.8s ease-in-out infinite; }
+.radio { transform-origin: 23px -82px; animation: listen 5s ease-out infinite; }
+@keyframes hoverbody { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-5px)} }
+@keyframes follow { 0%,36%,85%,100% {transform:rotate(0)} 48%,70% {transform:rotate(-6deg)} }
+@keyframes swish { 0%,100% {transform:rotate(-3deg)} 50% {transform:rotate(9deg)} }
+@keyframes greet { 0%,10%,58%,100% {transform:rotate(0)} 18%,34% {transform:rotate(18deg)} 26%,43% {transform:rotate(-8deg)} }
+@keyframes cloth { 0%,100% {transform:rotate(-2deg)} 50% {transform:rotate(7deg)} }
+@keyframes glance { 0%,36%,88%,100% {transform:translate(0,0)} 47%,68% {transform:translate(-5px,-2px)} }
+@keyframes blink { 0%,41%,46%,70%,74%,100% {transform:scaleY(1)} 43%,72% {transform:scaleY(.12)} }
+@keyframes listen { 0%,18% {transform:scale(.75);opacity:.55} 66%,100% {transform:scale(1.72);opacity:0} }
+
+    .crane { animation: drift 9s ease-in-out infinite; }
+    @keyframes drift { 0%,100% {transform:translate(0,0) rotate(-4deg)} 25% {transform:translate(11px,-7px) rotate(3deg)} 52% {transform:translate(23px,0) rotate(9deg)} 75% {transform:translate(10px,5px) rotate(-3deg)} }
+    }</style>
+<rect x="1" y="1" width="538" height="290" rx="7" fill="#f5ecda" stroke="#b6a58c" stroke-width="2"/>
+    <path d="M18 56H179M18 271H295" fill="none" stroke="#b5a595" stroke-width="1"/>
+    <path d="M18 56h38" stroke="#ad3138" stroke-width="2.6"/>
+    <text x="18" y="45" fill="#ad3138" font-family="Consolas,Liberation Mono,monospace" font-weight="700" font-size="18" letter-spacing="1.4">@stevaoTec</text>
+    <g font-family="Arial,Liberation Sans,sans-serif" font-weight="900" fill="#292528"><text x="15" y="149" font-size="73" textLength="265" lengthAdjust="spacingAndGlyphs">ESTEVÃO</text></g>
+    <g font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-style="italic" font-weight="700" fill="#292528"><text x="18" y="221" font-size="85" textLength="180" lengthAdjust="spacingAndGlyphs">Silva.</text></g>
+    <g transform="translate(406 141) scale(0.96)">
+    <defs>
+      <clipPath id="sun"><circle r="113"/></clipPath>
+      <pattern id="waves" width="42" height="20" patternUnits="userSpaceOnUse">
+        <g fill="none" stroke="#f5c59d" stroke-width=".9">
+        <path d="M-21 20a21 21 0 0 1 42 0m-36 0a15 15 0 0 1 30 0m-24 0a9 9 0 0 1 18 0M21 20a21 21 0 0 1 42 0m-36 0a15 15 0 0 1 30 0m-24 0a9 9 0 0 1 18 0"/>
+        </g>
+      </pattern>
+    </defs>
+    <circle r="120" fill="none" stroke="#9d6559" stroke-width=".9" stroke-dasharray="1.8 4.8"/>
+    <circle r="113" fill="#b43e40"/>
+    <g clip-path="url(#sun)">
+      <path d="M-125 47Q-56 22-6 42q56 20 131-13v91h-250Z" fill="#98343b"/>
+      <path d="M-125 54Q-56 29-6 49q56 21 131-13v89h-250Z" fill="url(#waves)" opacity=".48"/>
+      <path d="M-119-45h44q9 0 12-5m114 0h62m-51-6h50" fill="none" stroke="#ffccab" stroke-width="1.3" opacity=".6"/>
+    </g>
+    <ellipse cx="2" cy="103" rx="39" ry="5.2" fill="#642f38" opacity=".67"/>
+    <g class="float">
+  <g class="tail" stroke="#352a2d" stroke-width="3.3" stroke-linejoin="round">
+    <path d="M23 61q24 15 39 5 14-9 12-23l-5 5q5-15 1-29 19 4 29 25l-1 20-6-4q-8 25-34 31-21 4-39-8Z" fill="#d77b56"/>
+    <path d="M74 43l-5 5q5-15 1-29 19 4 29 25l-1 20-6-4-6-10-5 6Z" fill="#f9e9c9"/>
+    <path d="M54 73q9 3 13 11m-22-8 5 11" fill="none" stroke="#93564b" stroke-width="2.5"/>
+  </g>
+  <g fill="#373537" stroke="#30292d" stroke-width="3">
+    <path d="M-23 72h13l-1 17-14 1Z"/><path d="M9 73h14l4 17-15-1Z"/>
+    <path d="M-27 84q7-4 16 0l2 10q-11 5-25 2-1-7 7-12Z" fill="#eddfc3"/>
+    <path d="M12 84q8-4 15 1 8 6 7 12-14 3-24-3Z" fill="#eddfc3"/>
+  </g>
+  <path d="M-31 29q3-10 18-13h26q15 3 19 13l5 30-11 17q-24 8-50 0l-12-17Z" fill="#eee2c8" stroke="#30292d" stroke-width="3.6"/>
+  <path d="M-32 51q5 21 20 23m40-24-3 12-5 6" fill="none" stroke="#b89c80" stroke-width="3"/>
+  <path d="M-18 49h36l-4 15h-28Z" fill="#555558" stroke="#30292d" stroke-width="2"/>
+  <path d="M-10 55h12m4 0h3" stroke="#f4cc91" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M18 28q-13 16-39 34" fill="none" stroke="#705248" stroke-width="3.7"/>
+  <g transform="rotate(-8 -20 64)">
+    <rect x="-31" y="59" width="23" height="17" rx="3" fill="#ae6951" stroke="#392d30" stroke-width="2.4"/>
+    <path d="m-30 60 10 7 11-6" fill="#e0a777" stroke="#643e35" stroke-width="1.6"/>
+    <circle cx="-20" cy="66" r="1.6" fill="#f5d094"/>
+  </g>
+  <g class="scarf"><path d="M19 19q18 5 31-4-2 10-13 18l10 3q-14 7-29-1Z" fill="#ad3638" stroke="#3b292c" stroke-width="2.6"/></g>
+  <path d="M-29 18q25 12 57-1l1 11q-27 13-57 1Z" fill="#cc5347" stroke="#35282c" stroke-width="2.8"/>
+  <path d="M-24 24q13 6 23 5" fill="none" stroke="#f2a074" stroke-width="2"/>
+  <g class="neck">
+    <g class="antenna">
+      <path d="M3-58q5-17 18-23" fill="none" stroke="#35292c" stroke-width="3.8"/>
+      <circle cx="23" cy="-82" r="5.2" fill="#ffe0a3" stroke="#34282b" stroke-width="2.8"/>
+      <circle class="radio" cx="23" cy="-82" r="9.5" fill="none" stroke="#ffdfae" stroke-width="1.7" opacity=".55"/>
+    </g>
+    <path d="M-47-34q-6-20-5-35 15 4 29 17 22-6 43 0 15-15 31-20 3 21-4 38 9 9 9 25-1 23-24 32-28 9-62 1-26-7-27-32 0-16 10-26Z"
+      fill="#f9ecd4" stroke="#30272b" stroke-width="3.8" stroke-linejoin="round"/>
+    <path d="M-46-60q9 5 17 13l-14 7ZM29-47q8-9 16-14l-2 21Z" fill="#cb5b50"/>
+    <path d="M-39-38q10-8 22-9m51 8-10-4" fill="none" stroke="#ddc5a4" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M0-51l7 7-7 6-7-6Z" fill="#bf4641"/>
+    <path d="M-40-33q19-6 39-4 21-3 40 3 9 6 9 18v5q-1 13-17 17-30 7-62 0-15-4-15-17v-6q0-10 6-16Z"
+      fill="#2c2d32" stroke="#382c30" stroke-width="2.4"/>
+    <path d="M-39-23q2-6 10-7l19-1" fill="none" stroke="#b6aaa0" stroke-opacity=".55" stroke-width="1.8" stroke-linecap="round"/>
+    <g class="gaze"><g class="lids" fill="#ffe2a2"><rect x="-29" y="-26" width="12" height="15" rx="5"/>
+        <rect x="15" y="-26" width="12" height="15" rx="5"/></g></g>
+    <path d="M-5-4q5 5 10-1" fill="none" stroke="#f8cd9d" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M-44 3l10 5-6 1-8-4Zm88 0L34 8l6 1 8-4Z" fill="#c65b4f"/>
+    <path d="M-31 17q11 4 21 4" stroke="#dcc3a4" fill="none" stroke-width="2.1" stroke-linecap="round"/>
+  </g>
+  <g class="wave">
+          <path d="M-33 39q-11 8-19 2l-12-12 6-8 14 9 6-7Z" fill="#be9f82" stroke="#30272b" stroke-width="3.3"/>
+          <circle cx="-52" cy="36" r="4" fill="#f7d5a7" stroke="#30272b" stroke-width="2"/>
+          <g class="palm" stroke="#30272b" stroke-width="2.7" stroke-linejoin="round">
+            <path d="M-65 31q-10-1-12-10l-4-11q0-5 4-4l5 8-3-15q1-5 5-2l5 15 1-13q2-4 5-1v14l4-4q4-2 5 3l-6 13q-3 6-9 7Z" fill="#f9efd8"/>
+            <path d="M-70 20q5-3 9 0" fill="none" stroke="#c38971" stroke-width="2"/>
+          </g>
+        </g>
+        <path d="M33 37q11 0 14 10l1 16-10 2-7-12Z" fill="#c2a48a" stroke="#30272b" stroke-width="3"/>
+        <path d="M39 57q6-4 10 0l2 7q-1 8-6 10l-5-1-3-4-1-7Z" fill="#f7ecd8" stroke="#30272b" stroke-width="3"/>
+        <path d="M43 63v5m4-6v5" stroke="#8b675a" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+    </g>
+    <g transform="translate(288 88) scale(.60)">
+       <path d="M-48 14q-11 5-17 17t-17 11" stroke="#a34a43" stroke-width="1.5" stroke-dasharray="3 4" fill="none"/>
+       <g class="crane" stroke="#542f31" stroke-width="1.65" stroke-linejoin="round">
+    <path d="M-25-6-7-2 9-24l-1 17 21-5-11 8-5 11-7 2-7-4-13 3Z" fill="#f9e6c5"/>
+    <path d="M-25-6-4 4l12-11-2 14-7-4-13 3Z" fill="#ce5b47"/>
+    <path d="M-4 4 9-24 3-8Zm12-11 21-5-10 5" fill="none"/>
+    </g>
+    </g>
+    <g transform="translate(409 279)" fill="#ad3138"><path d="M-25-6h17" stroke="#ad3138" stroke-width="1.6"/>
+      <text font-family="Consolas,Liberation Mono,monospace" font-size="15" font-weight="700" letter-spacing="1.7">KUMO</text>
+    </g>
+</svg>

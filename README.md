@@ -1,16 +1,26 @@
 <a name="inicio"></a>
 <a name="estevão-silva"></a>
 
-# [![Estevão Silva. Conheça o Kumo, o robô da capa.](./assets/edicao/capa.svg)](#kumo)
+<h1><a href="#kumo"><picture>
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/kumo-correio-mobile.svg">
+  <img src="./assets/edicao/kumo-correio.svg" width="100%" alt="Estevão Silva. Conheça Kumo, o robô-raposa que acena para uma dobradura.">
+</picture></a></h1>
 
 **Desenvolvedor criativo · Web, mobile, UI/UX e jogos**
 
-Crio sites, apps e jogos. Trago para o código o olhar da fotografia, o ritmo do anime e o gosto por explorar mundos de RPG.
+Faço sites, apps e jogos. Da fotografia, trago o cuidado com o que entra no quadro. Dos RPGs, a vontade de deixar alguma coisa para quem gosta de explorar.
 
 **Web** · `React` `HTML5` `CSS3` `JavaScript` `Tailwind CSS`  
-**Mobile** · `React Native` &nbsp; **Linguagem** · `Python` &nbsp; **Banco de dados** · `SQL`
+**Mobile** · `React Native` &nbsp; **Linguagem** · `Python` &nbsp; **Banco de dados** · `SQL`  
+**IAs que domino** · `Gemini` `ChatGPT` `Claude`  
+**IDEs que uso** · `Antigravity IDE` `Codex IDE` `VS Code`
 
-**[Ver os projetos](#projetos)** · [Sobre mim](#sobre-mim) · [Atividade](#atividade) · [Contato](#contato)
+<p>
+  <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><img src="./assets/edicao/linkedin.svg" width="156" height="47" alt="LinkedIn de Estevão Silva"></a>
+  <a href="https://www.instagram.com/stevin_yo/"><img src="./assets/edicao/instagram.svg" width="156" height="47" alt="Instagram de Estevão, @stevin_yo"></a>
+</p>
+
+**[Ver projetos](#projetos)** · [Chamar o Kumo](#kumo) · [Sobre mim](#sobre-mim) · [Atividade](#atividade)
 
 <a name="mundos-que-estou-criando"></a>
 
@@ -20,13 +30,13 @@ Crio sites, apps e jogos. Trago para o código o olhar da fotografia, o ritmo do
 
 <a href="https://rpg-on.vercel.app"><img src="./assets/edicao/lumina.svg" width="100%" alt="Jogar RPG-ON. Ilustração em pixel art do farol de Lumina à beira do vale."/></a>
 
-Um RPG em pixel art sobre explorar o vale e restaurar seus faróis. Desenhei a tela inicial para que a jornada salva fique em destaque e os controles funcionem com teclado e toque.
+Em Lumina, você explora o vale e restaura seus faróis. Dei destaque à partida salva na abertura para quem quer voltar direto à aventura. Dá para jogar com teclado ou toque.
 
 **[Jogar RPG-ON](https://rpg-on.vercel.app)**
 
 <div align="center">
 
-<a href="https://github.com/stevaoTec/japan"><img src="./assets/edicao/yugen.svg" width="392" alt="Abrir Japan · Yūgen. Fotografia da pagoda de Yasaka, em Kyoto."/></a>
+<a href="https://github.com/stevaoTec/japan"><img src="./assets/edicao/yugen.svg" width="392" alt="Abrir Japan · Yūgen. Fotografia do pagode de Yasaka, em Kyoto."/></a>
 <a href="https://github.com/stevaoTec/lume-studio"><img src="./assets/edicao/lume.svg" width="392" alt="Abrir Lume Studio. O emblema original do projeto sobre uma composição de luz."/></a>
 
 </div>
@@ -53,6 +63,30 @@ Um RPG em pixel art sobre explorar o vale e restaurar seus faróis. Desenhei a t
 
 [Ver todos os repositórios](https://github.com/stevaoTec?tab=repositories)
 
+<a name="kumo"></a>
+
+## No bolso do Kumo
+
+O robô-raposa da capa tem um fraco por luzes. Com uma câmera na mão, ele vai atrás dos letreiros de Tóquio. Com um mapa, procura o farol de Lumina. Escolha o que entregar a ele.
+
+<details>
+<summary><strong>Entregar a câmera ao Kumo</strong></summary>
+
+<a href="https://github.com/stevaoTec/japan"><img src="./assets/edicao/postal-toquio.svg" width="580" alt="Kumo segura sua câmera. No visor, o portão vermelho de Kabukichō entre os letreiros de Shinjuku, em Tóquio."></a>
+
+**[Explorar o atlas Japan](https://github.com/stevaoTec/japan)** · Fotografia de [Basile Morin](./assets/edicao/creditos.md), CC BY-SA 4.0.
+
+</details>
+
+<details>
+<summary><strong>Entregar o mapa de Lumina</strong></summary>
+
+<a href="https://rpg-on.vercel.app"><img src="./assets/edicao/mapa-do-farol.svg" width="580" alt="Croqui do litoral de Lumina com o marcador de raposa seguindo a trilha até o farol."></a>
+
+**[Jogar RPG-ON](https://rpg-on.vercel.app)**
+
+</details>
+
 <a name="a-jornada"></a>
 <a name="o-dojo"></a>
 
@@ -60,7 +94,7 @@ Um RPG em pixel art sobre explorar o vale e restaurar seus faróis. Desenhei a t
 
 Estudo Desenvolvimento de Sistemas. Gosto de começar pela primeira ação de quem chega ao projeto. Num portfólio de filmes, é dar o play. Num jogo, é entrar na história ou retomar de onde parou. Depois eu desenho e ajusto a interface em torno dessa ação.
 
-Uso **Figma** para explorar ideias de interface, **VS Code** para desenvolver e **Git e GitHub** para acompanhar as versões.
+Uso o **Figma** para experimentar composições e o **Git** e o **GitHub** para acompanhar o que muda entre uma versão e outra.
 
 <a name="registro-da-jornada"></a>
 
@@ -72,18 +106,10 @@ Uso **Figma** para explorar ideias de interface, **VS Code** para desenvolver e 
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/estevao-silva-984787347/) · [Instagram](https://www.instagram.com/stevin_yo/)
-
-<a name="kumo"></a>
-
-<details>
-<summary>Inspecionar a antena do Kumo</summary>
-
-Kumo é o robô raposa da capa, inspirado nas máscaras de kitsune.
-
-> Estevão saiu para testar uma ideia. Levou uma câmera e um mapa. Se demorar, provavelmente achou outro lugar para transformar em jogo.
-
-</details>
+<p>
+  <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><img src="./assets/edicao/linkedin.svg" width="156" height="47" alt="Conversar com Estevão Silva pelo LinkedIn"></a>
+  <a href="https://www.instagram.com/stevin_yo/"><img src="./assets/edicao/instagram.svg" width="156" height="47" alt="Me encontrar no Instagram, @stevin_yo"></a>
+</p>
 
 <img src="./assets/edicao/assinatura.svg" width="100%" alt="Assinatura em vermelho com a raposa do perfil."/>
 
