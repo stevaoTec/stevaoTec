@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/torii-petals.gif" width="100%" alt="Portal torii em uma paisagem japonesa ao entardecer com pétalas flutuando"/>
+<img src="./assets/torii.svg" width="100%" alt="Portal torii em uma paisagem japonesa ao entardecer"/>
 
 <img src="./assets/creative-journey.svg" width="100%" alt="Estevão Silva — código, imaginação e novos mundos"/>
 
