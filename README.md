@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/torii.svg" width="100%" alt="Portal torii em uma paisagem japonesa ao entardecer"/>
+<img src="./assets/portal-jornada.png" width="100%" alt="Portal torii em uma paisagem japonesa ilustrada, com montanhas, cerejeiras e um viajante"/>
 
 <img src="./assets/creative-journey.svg" width="100%" alt="Estevão Silva — código, imaginação e novos mundos"/>
 
@@ -14,13 +14,15 @@
 [![Instagram](https://img.shields.io/badge/Instagram-Bastidores-C5A46D?style=for-the-badge&logo=instagram&logoColor=141414)](https://www.instagram.com/stevin_yo/)
 [![GitHub](https://img.shields.io/badge/GitHub-Explorar%20projetos-24383B?style=for-the-badge&logo=github)](https://github.com/stevaoTec?tab=repositories)
 
-**〔** [Minha jornada](#一--浪人--a-jornada) **·** [Meu dojo](#二--道場--o-dojo) **·** [Meu atlas](#三--世界--mundos-que-estou-criando) **·** [Meu pergaminho](#四--巻物--registro-da-jornada) **〕**
+**〔** [Jornada](#a-jornada) **·** [Dojo](#o-dojo) **·** [Projetos](#mundos-que-estou-criando) **·** [Atividades](#registro-da-jornada) **〕**
 
 </div>
 
 ---
 
-## 一 · 浪人 — A jornada
+## A jornada
+
+**一 · 浪人　/　O VIAJANTE**
 
 Olá, eu sou o **Estevão**. Estudo Desenvolvimento de Sistemas e gosto de unir tecnologia, estética e narrativa para transformar ideias em experiências que convidam a explorar.
 
@@ -34,12 +36,14 @@ De interfaces e identidades visuais a jogos e pequenos universos interativos, ca
 | **Missão** | Aprender criando projetos que tenham personalidade |
 | **Lema** | Cada projeto é um novo mundo |
 
-<img src="./assets/pixel-journey.svg" width="100%" alt="A jornada pixel art de um viajante por uma paisagem japonesa"/>
+<img src="./assets/caminho.svg" width="100%" alt="Um viajante diante de montanhas e um sol ao entardecer"/>
 
 > **MISSÃO PRINCIPAL** · Transformar ideias em experiências digitais com identidade própria.  
 > **MISSÃO CONTÍNUA** · Aprender, experimentar e evoluir a cada projeto.
 
-## 二 · 道場 — O dojo
+## O dojo
+
+**二 · 道場　/　A ARTE DE CRIAR**
 
 Toda jornada começa com ferramentas. Estas são algumas das que fazem parte do meu caminho:
 
@@ -55,13 +59,15 @@ Toda jornada começa com ferramentas. Estas são algumas das que fazem parte do 
 | **美 · Estética** | Cuidar da composição, dos detalhes e da experiência de quem usa. |
 | **創 · Criação** | Dar forma a ideias com personalidade e vontade de explorar. |
 
-<img src="./assets/dragon.svg" width="100%" alt="Dragão oriental guardando o caminho da criação"/>
 
-## 三 · 世界 — Mundos que estou criando
+
+## Mundos que estou criando
+
+**三 · 世界　/　ATLAS DOS PROJETOS**
 
 Seis destinos, seis formas de criar. Escolha uma carta para abrir o projeto:
 
-<img src="./assets/atlas.svg" width="100%" alt="Mapa ilustrado com rotas entre os mundos do portfólio"/>
+<img src="./assets/atlas-destinos.svg" width="100%" alt="Mapa ilustrado com rotas entre os mundos do portfólio"/>
 
 <div align="center">
 
@@ -71,11 +77,16 @@ Seis destinos, seis formas de criar. Escolha uma carta para abrir o projeto:
 | <a href="https://github.com/stevaoTec/japan"><img src="./assets/world-3.svg" width="100%" alt="Japan — estética japonesa na web"/></a> | <a href="https://angelica-bice.vercel.app"><img src="./assets/world-4.svg" width="100%" alt="Angélica — histórias em movimento"/></a> |
 | <a href="https://frierenss.vercel.app"><img src="./assets/world-5.svg" width="100%" alt="Frieren — universo dos animes"/></a> | <a href="https://olhar-omega.vercel.app"><img src="./assets/world-6.svg" width="100%" alt="Olhar Omega — arte através da fotografia"/></a> |
 
-[⛩️ Abrir o mapa completo de repositórios](https://github.com/stevaoTec?tab=repositories)
+[RPG-ON](https://rpg-on.vercel.app) · [Lume Studio](https://github.com/stevaoTec/lume-studio) · [Japan](https://github.com/stevaoTec/japan)  
+[Angélica](https://angelica-bice.vercel.app) · [Frieren](https://frierenss.vercel.app) · [Olhar Omega](https://olhar-omega.vercel.app)
+
+[⛩️ Explorar todos os repositórios](https://github.com/stevaoTec?tab=repositories)
 
 </div>
 
-## 四 · 巻物 — Registro da jornada
+## Registro da jornada
+
+**四 · 巻物　/　O PERGAMINHO**
 
 Cada contribuição é mais um trecho percorrido. O mapa abaixo acompanha as atividades registradas no GitHub.
 
@@ -88,13 +99,16 @@ Cada contribuição é mais um trecho percorrido. O mapa abaixo acompanha as ati
 
 </div>
 
-## 五 · 狐 — A guardiã do caminho
+## A guardiã do caminho
+
+**五 · 狐　/　KITSUNE**
 
 <div align="center">
 
-<img src="./assets/kitsune.svg" width="100%" alt="Kitsune, guardiã animada da jornada"/>
+<img src="./assets/kitsune-jornada.png" width="100%" alt="Kitsune branca em um bosque japonês iluminado por uma lanterna"/>
 
-**また会いましょう。 — Até a próxima aventura.**
+**また会いましょう。**  
+Até a próxima aventura.
 
 *O caminho continua. Nos vemos no próximo mundo.*
 
