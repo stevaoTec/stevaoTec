@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1120" height="53" viewBox="0 0 1120 53" role="img" aria-labelledby="title">
+<title id="title">Assinatura gráfica de raposa em vermelho</title>
+
+<path d="M0 27h440m240 0h440" stroke="#a18a77" stroke-opacity=".58"/>
+<path d="M440 27l8-4 8 4-8 4ZM680 27l-8-4-8 4 8 4Z" fill="#b83334"/>
+<rect x="541" y="7" width="38" height="38" rx="3" fill="#b83334"/>
+<path d="M550 17l7 5h6l7-5-1 12q-2 5-9 8-7-3-9-8Z" fill="#f1e9d6"/>
+<path d="M554 28l4 3m8-3-4 3m-4 2h4" stroke="#b83334" stroke-width="1.5" stroke-linecap="round"/>
+
+</svg>

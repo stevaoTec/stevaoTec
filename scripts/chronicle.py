@@ -22,11 +22,11 @@ query($login: String!) {
 }
 """
 LEVELS = {
-    "NONE": "#24383b",
-    "FIRST_QUARTILE": "#56776b",
-    "SECOND_QUARTILE": "#8c9b73",
-    "THIRD_QUARTILE": "#d1ae75",
-    "FOURTH_QUARTILE": "#d57460",
+    "NONE": "#383035",
+    "FIRST_QUARTILE": "#79413f",
+    "SECOND_QUARTILE": "#ab514d",
+    "THIRD_QUARTILE": "#d17964",
+    "FOURTH_QUARTILE": "#f3b590",
 }
 MONTHS = ("Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez")
 
@@ -86,7 +86,7 @@ def render_calendar(calendar):
             if day["date"] == last_active:
                 focus = (
                     f'<rect class="newest" x="{x - 2:.1f}" y="{y - 2}" width="18" height="18" '
-                    'rx="4" fill="none" stroke="#ffe2a4" stroke-width="1.5" opacity=".77"/>'
+                    'rx="4" fill="none" stroke="#ffdab2" stroke-width="1.5" opacity=".77"/>'
                 )
     legend = "".join(
         f'<rect x="{86 + index * 18}" y="290" width="14" height="14" rx="3" fill="{color}"/>'
@@ -103,18 +103,18 @@ def render_calendar(calendar):
 }}
 </style>
 <defs>
-  <linearGradient id="ink" x2="100%" y2="100%"><stop stop-color="#203134"/><stop offset="1" stop-color="#101d21"/></linearGradient>
+  <linearGradient id="ink" x2="100%" y2="100%"><stop stop-color="#362d31"/><stop offset="1" stop-color="#241f23"/></linearGradient>
   <clipPath id="frame"><rect width="1024" height="325" rx="13"/></clipPath>
 </defs>
 <g clip-path="url(#frame)">
   <rect width="1024" height="325" fill="url(#ink)"/>
-  <circle cx="881" cy="58" r="38" fill="#a95149"/>
-  <path d="M524 110 625 54l80 36 65-38 99 52 62-40 93 27v35H524Z" fill="#3e5451"/>
-  <path d="M460 126q93-30 185-15 72 10 156-5 101-27 223 4v21H460Z" fill="#2d4646"/>
+  <circle cx="881" cy="58" r="38" fill="#b83334"/>
+  <path d="M524 110 625 54l80 36 65-38 99 52 62-40 93 27v35H524Z" fill="#514049"/>
+  <path d="M460 126q93-30 185-15 72 10 156-5 101-27 223 4v21H460Z" fill="#3e333c"/>
   <path d="M742 67q32 6 70 0m58-11q30 4 52 0m-264 20q32 4 61-1" fill="none" stroke="#d6b688" opacity=".55"/>
-  <text x="32" y="49" fill="#f1e3ce" font-family="Georgia,serif" font-size="30">Diário de contribuições</text>
-  <text x="32" y="81" fill="#e3bf8c" font-family="sans-serif" font-size="18" font-weight="700">{escape(summary)}</text>
-  <text x="32" y="106" fill="#c6c2b0" font-family="sans-serif" font-size="14">{escape(period)}</text>
+  <text x="32" y="49" fill="#f1e3ce" font-family="Georgia,serif" font-size="30">Contribuições no GitHub</text>
+  <text x="32" y="81" fill="#f3c6a2" font-family="sans-serif" font-size="18" font-weight="700">{escape(summary)}</text>
+  <text x="32" y="106" fill="#decfc1" font-family="sans-serif" font-size="14">{escape(period)}</text>
   <path d="M32 123h960" stroke="#d5b687" opacity=".33"/>
   <g fill="#dac7a6" font-family="sans-serif" font-size="13">{"".join(month_labels)}</g>
   {"".join(cells)}

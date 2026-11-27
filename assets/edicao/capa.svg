@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1120" height="306" viewBox="0 0 1120 306" role="img" aria-labelledby="title">
+<title id="title">Estevão Silva, com Kumo em uma gravura vermelha</title>
+<style>@media (prefers-reduced-motion: no-preference) {
+    .kumo { animation: idle 5.8s ease-in-out infinite; }
+    .shadow { animation: shadow 5.8s ease-in-out infinite; }
+    .eyes { transform-origin: 0 0; animation: blink 8s ease-in-out infinite; }
+    .signal { transform-origin: -2px -99px; animation: signal 5.8s ease-out infinite; }
+    @keyframes idle { 50% { transform: translateY(-4px); } }
+    @keyframes shadow { 50% { transform: scaleX(.94); opacity: .45; } }
+    @keyframes blink { 0%, 65%, 70%, 100% { transform: scaleY(1); } 67.5% { transform: scaleY(.12); } }
+    @keyframes signal { 0%, 20% { transform: scale(.8); opacity: .48; } 63%,100% { transform: scale(1.65); opacity: 0; } }
+    }</style>
+<defs>
+  <pattern id="printed-dots" width="6.6" height="6.6" patternUnits="userSpaceOnUse">
+    <circle cx="1.6" cy="1.4" r=".65" fill="#251f21" opacity=".32"/>
+  </pattern>
+  <clipPath id="paper"><rect x="1" y="1" width="1118" height="304" rx="6"/></clipPath>
+  <clipPath id="disc"><circle cx="879" cy="153" r="129"/></clipPath>
+</defs>
+<g clip-path="url(#paper)">
+  <rect width="1120" height="306" fill="#f1e9d6"/>
+  <path d="M0 292h1120v14H0Z" fill="#ded1b8"/>
+  <path d="M38 64h551m-551 209h551" stroke="#251f21" opacity=".35"/>
+  <path d="M43 56h58" stroke="#b83334" stroke-width="2"/>
+  <text x="44" y="44" font-family="Consolas,DejaVu Sans Mono,monospace" font-weight="700" font-size="21" letter-spacing="2.5" fill="#b83334">@STEVAOTEC</text>
+  <text x="35" y="160" textLength="550" lengthAdjust="spacingAndGlyphs" font-family="Arial,DejaVu Sans,sans-serif"
+    font-size="130" font-weight="900" fill="#251f21">ESTEVÃO</text>
+  <text x="40" y="255" textLength="338" lengthAdjust="spacingAndGlyphs" font-family="Georgia,DejaVu Serif,serif"
+    font-size="119" font-style="italic" font-weight="700" fill="#251f21">Silva.</text>
+  <g transform="translate(566 235)" stroke="#b83334" stroke-width="3.5" fill="none" stroke-linecap="round">
+    <path d="M-17-8 0-15l17 7M-14-6h28M-10-4v17m20-17v17M-13 2h26"/><circle cy="0" r="23" stroke-width="1.2"/>
+  </g>
+  <path d="M627 25v247" stroke="#251f21" stroke-opacity=".25"/>
+  <circle cx="879" cy="153" r="129" fill="#b83334"/>
+  <g clip-path="url(#disc)">
+    <path d="M746 74c72 38 192 30 264-12v220H746Z" fill="#9e2d30" opacity=".53"/>
+    <rect x="742" y="18" width="278" height="271" fill="url(#printed-dots)"/>
+    <g fill="none" stroke="#f0c6a2" stroke-width=".8" opacity=".42"><path d="M680 180c33-28 72-28 104 0s71 28 104 0 71-28 104 0 72 28 104 0"/><path d="M680 195c33-28 72-28 104 0s71 28 104 0 71-28 104 0 72 28 104 0"/><path d="M680 210c33-28 72-28 104 0s71 28 104 0 71-28 104 0 72 28 104 0"/><path d="M680 225c33-28 72-28 104 0s71 28 104 0 71-28 104 0 72 28 104 0"/><path d="M680 240c33-28 72-28 104 0s71 28 104 0 71-28 104 0 72 28 104 0"/><path d="M680 255c33-28 72-28 104 0s71 28 104 0 71-28 104 0 72 28 104 0"/><path d="M680 270c33-28 72-28 104 0s71 28 104 0 71-28 104 0 72 28 104 0"/><path d="M680 285c33-28 72-28 104 0s71 28 104 0 71-28 104 0 72 28 104 0"/></g>
+  </g>
+  <path d="M719 91h-35m13-8h27m290 132h51m-47 8h20M714 218h-35m25 9h18"
+    stroke="#b83334" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="879" cy="153" r="138" fill="none" stroke="#251f21" stroke-opacity=".42" stroke-dasharray="1.3 5.6"/>
+  <g transform="translate(879 153)">
+<ellipse class="shadow" cx="0" cy="102" rx="58" ry="8" fill="#681d24" opacity=".60"/>
+<g class="kumo">
+    <path d="M-2-69v-27" stroke="#f5daba" stroke-width="4"/><circle cx="-2" cy="-99" r="6" fill="#f1e9d6"/>
+    <circle class="signal" cx="-2" cy="-99" r="11" fill="none" stroke="#f1e9d6" stroke-width="2" opacity=".42"/>
+    <path d="M-41 40H41L31 73 15 89H-15L-31 73Z" fill="#70252b" stroke="#251f21" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-24 61h48l-5 12h-38Z" fill="#f1e9d6"/>
+    <path d="M-12 67h24" stroke="#251f21" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M-64 -7h-11v34h13m123-34h14v34H61" fill="none" stroke="#251f21" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M-60-32-67-77-30-56h59l38-21-7 45q11 9 11 22v28q0 29-32 35h-78q-32-6-32-35v-28q0-13 11-22Z"
+      fill="#f1e9d6" stroke="#251f21" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-60-66l23 17-19 11ZM60-66 37-49l19 11Z" fill="#ae3436"/>
+    <path d="M-10-49 0-59l10 10L0-39ZM-46 38l13 4-5 4-13-4Zm92 0-13 4 5 4 13-4Z" fill="#b83334"/>
+    <path d="M-44-32h88q16 0 19 18l1 21q-2 20-24 25h-80q-22-5-24-25l1-21q3-18 19-18Z" fill="#251f21"/>
+    <path d="M-52-14q4-10 16-10h50" fill="none" stroke="#e6c3a0" stroke-opacity=".4" stroke-width="2" stroke-linecap="round"/>
+    <g class="eyes" fill="#f8deae">
+      <rect x="-36" y="-9" width="18" height="17" rx="6"/>
+      <rect x="18" y="-9" width="18" height="17" rx="6"/>
+    </g>
+    <path d="M-6 15q6 5 12 0" fill="none" stroke="#f8deae" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M-24 83l-5 14m29-8v13m24-19 5 14" stroke="#efc58e" stroke-width="1.7" opacity=".8" stroke-linecap="round"/>
+</g>
+</g>
+  <text x="1033" y="273" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="17" letter-spacing="2.3" fill="#b83334">KUMO</text>
+  <g stroke="#b83334" fill="none"><circle cx="1092" cy="28" r="5"/><path d="M1084 28h16m-8-8v16"/></g>
+</g>
+<rect x="1" y="1" width="1118" height="304" rx="6" fill="none" stroke="#b4a990"/>
+
+</svg>
