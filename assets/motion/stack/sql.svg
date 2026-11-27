@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="198" height="62" viewBox="0 0 198 62" role="img" aria-labelledby="title">
+<title id="title">SQL</title>
+<style>@media (prefers-reduced-motion: no-preference) {
+.shine { animation: scan 13s ease-in-out -8.75s infinite; }
+@keyframes scan {
+  0%, 74%, 100% { transform: translateX(-42px); opacity: 0; }
+  76% { opacity: .32; }
+  91% { transform: translateX(234px); opacity: 0; }
+}
+}</style>
+<defs>
+  <clipPath id="clip"><path d="M9 1h180l8 8v44l-8 8H9l-8-8V9Z"/></clipPath>
+  <linearGradient id="tile" x2="100%" y2="100%"><stop stop-color="#1f3234"/><stop offset="1" stop-color="#0f1c20"/></linearGradient>
+  <linearGradient id="ray"><stop stop-color="#bbbea0" stop-opacity="0"/><stop offset=".5" stop-color="#bbbea0" stop-opacity=".46"/>
+  <stop offset="1" stop-color="#bbbea0" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="198" height="62" fill="url(#tile)"/>
+  <path d="M0 0h52v62H0ZM166 0h32v62h-32Z" fill="#bbbea0" opacity=".06"/>
+  <path d="M172 23l7 8-7 8-7-8Zm14 0 7 8-7 8-7-8Z" stroke="#bbbea0" fill="none" opacity=".18"/>
+  <path class="shine" d="M0 0h24L0 62h-24Z" fill="url(#ray)" opacity="0"/>
+</g>
+<path d="M9 1h180l8 8v44l-8 8H9l-8-8V9Z" fill="none" stroke="#bbbea0" stroke-opacity=".66"/>
+<path d="M52 12v38" stroke="#bbbea0" opacity=".32"/>
+<g color="#bbbea0" transform="translate(11 13) scale(.9)"><g fill="none" stroke="currentColor" stroke-width="1.9"><ellipse cx="19" cy="8" rx="13" ry="5"/><path d="M6 8v22c0 7 26 7 26 0V8M6 19c0 7 26 7 26 0M6 29c0 7 26 7 26 0"/></g></g>
+<text x="63" y="38" fill="#f2e4cc" font-family="'Segoe UI',Arial,sans-serif" font-size="17.5" font-weight="700">SQL</text>
+</svg>

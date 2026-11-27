@@ -1,139 +1,132 @@
 <div align="center">
 
-<img src="./assets/creator-mark.svg" width="80" height="80" alt="Emblema de raposa do criador"/>
-
 # Estevão Silva
 
-**Desenvolvedor criativo · Web &amp; Mobile · UI/UX · Jogos**
+**Desenvolvedor criativo · Web e mobile · UI/UX · Jogos**
 
-Crio experiências digitais com identidade própria.  
-**Criatividade é meu ponto de partida. Fazer diferente é parte do meu código.**
+Crio sites, apps e jogos com identidade própria. Meu jeito de fazer diferente vem de misturar o que aprendo com código, fotografia, anime e RPG.
 
 <p>
-<a href="#o-dojo"><img src="./assets/stack/react.svg" width="156" height="48" alt="React"/></a>
-<a href="#o-dojo"><img src="./assets/stack/html5.svg" width="156" height="48" alt="HTML5"/></a>
-<a href="#o-dojo"><img src="./assets/stack/css3.svg" width="156" height="48" alt="CSS3"/></a>
-<a href="#o-dojo"><img src="./assets/stack/javascript.svg" width="156" height="48" alt="JavaScript"/></a>
+<img src="./assets/motion/stack/react.svg" width="122" alt="React"/>
+<img src="./assets/motion/stack/html5.svg" width="122" alt="HTML5"/>
+<img src="./assets/motion/stack/css3.svg" width="122" alt="CSS3"/>
+<img src="./assets/motion/stack/javascript.svg" width="122" alt="JavaScript"/>
 </p>
 <p>
-<a href="#o-dojo"><img src="./assets/stack/tailwind.svg" width="156" height="48" alt="Tailwind CSS"/></a>
-<a href="#o-dojo"><img src="./assets/stack/react-native.svg" width="156" height="48" alt="React Native"/></a>
-<a href="#o-dojo"><img src="./assets/stack/python.svg" width="156" height="48" alt="Python"/></a>
-<a href="#o-dojo"><img src="./assets/stack/sql.svg" width="156" height="48" alt="Banco de dados SQL"/></a>
+<img src="./assets/motion/stack/tailwind.svg" width="122" alt="Tailwind CSS"/>
+<img src="./assets/motion/stack/react-native.svg" width="122" alt="React Native"/>
+<img src="./assets/motion/stack/python.svg" width="122" alt="Python"/>
+<img src="./assets/motion/stack/sql.svg" width="122" alt="Bancos de dados SQL"/>
 </p>
 
-[LinkedIn](https://www.linkedin.com/in/estevao-silva-984787347/) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/stevin_yo/) &nbsp;·&nbsp; [Repositórios](https://github.com/stevaoTec?tab=repositories)
+**[Explorar projetos](#mundos-que-estou-criando)** · [Sobre mim](#a-jornada) · [Tecnologias](#o-dojo) · [Atividade](#registro-da-jornada) · [Contato](#contato)
 
-[Jornada](#a-jornada) · [Inventário](#o-dojo) · [Mundos](#mundos-que-estou-criando) · [Crônicas](#registro-da-jornada)
+<a href="#kumo"><img src="./assets/motion/kumo.svg" width="152" alt="Kumo, o robô raposa animado. Clique para conhecer o mascote."/></a>
 
-<img src="./assets/portal-jornada-final.png" width="100%" alt="O início da jornada: um viajante diante do torii, das montanhas e das cerejeiras"/>
-
-<sub>旅人の記録 · O DIÁRIO DE UM CRIADOR</sub>
+<img src="./assets/motion/portal.svg" width="100%" alt="Portal torii numa paisagem japonesa, com pétalas que cruzam a névoa e lanternas acesas."/>
 
 </div>
 
-## A jornada
-
-**一 · 浪人 / O VIAJANTE**
-
-Olá, eu sou o **Estevão**. Estudo Desenvolvimento de Sistemas e uso código, design e imaginação para dar vida às minhas ideias. Trabalho com tecnologias web, desenvolvimento mobile, Python e bancos de dados SQL.
-
-Tenho um jeito criativo e próprio de construir: gosto de sair do óbvio, misturar referências e dar personalidade ao que faço. Uma interface pode ter atmosfera. Um projeto pode contar uma história. Um detalhe pode mudar toda a experiência.
-
-<img src="./assets/craft-seal.svg" width="100%" alt="Código com identidade. Ideias fora do óbvio. Imaginar, experimentar e criar."/>
-
-| Ficha do viajante | Meu caminho |
-|:--|:--|
-| **Classe** | Desenvolvedor criativo |
-| **Territórios** | Web, mobile, interfaces e jogos |
-| **Formação** | Desenvolvimento de Sistemas |
-| **Assinatura** | Criatividade, estética e atenção aos detalhes |
-| **Missão** | Transformar ideias em experiências que tenham personalidade |
-
-<img src="./assets/caminho.svg" width="100%" alt="Um viajante segue por uma paisagem de montanhas ao entardecer"/>
-
-> **Cada projeto é um novo mundo.**  
-> Exploro referências de anime, cultura japonesa, RPG, fotografia e design para criar experiências com uma identidade própria.
-
-## O dojo
-
-**二 · 道場 / MEU INVENTÁRIO DE TECNOLOGIAS**
-
-Estas são as tecnologias que uso para transformar ideias em projetos:
-
-| Território | Tecnologias |
-|:--|:--|
-| **Interfaces web** | React · HTML5 · CSS3 · JavaScript · Tailwind CSS |
-| **Aplicativos mobile** | React Native |
-| **Linguagens** | JavaScript · Python |
-| **Banco de dados** | SQL |
-| **Ferramentas de criação** | Git · GitHub · Figma · Visual Studio Code |
-
-**Meu jeito de trabalhar**
-
-- **Imaginar:** conectar referências e encontrar uma direção que tenha personalidade.
-- **Construir:** transformar essa direção em interfaces, aplicações e experiências interativas.
-- **Lapidar:** cuidar da composição, da navegação, da responsividade e dos pequenos detalhes.
-
 ## Mundos que estou criando
 
-**三 · 世界 / ATLAS DOS PROJETOS**
-
-Projetos com atmosferas diferentes, conectados pela mesma vontade de criar. Escolha uma carta para visitar um destes mundos:
-
-<img src="./assets/atlas-destinos.svg" width="100%" alt="Atlas com os seis destinos do portfólio: RPG-ON, Lume Studio, Japan, Angélica, Frieren e Olhar Omega"/>
+Escolha uma carta para abrir o projeto. Dá para começar por um RPG, atravessar uma paisagem japonesa e terminar numa galeria de fotografia.
 
 <div align="center">
 
-<a href="https://rpg-on.vercel.app"><img src="./assets/projects/rpg-on.svg" width="400" alt="Explorar RPG-ON — aventura, fantasia e mundos para explorar"/></a>
-<a href="https://github.com/stevaoTec/lume-studio"><img src="./assets/projects/lume-studio.svg" width="400" alt="Explorar Lume Studio — luz, composição e experiências digitais"/></a>
-<a href="https://github.com/stevaoTec/japan"><img src="./assets/projects/japan.svg" width="400" alt="Explorar Japan — uma viagem pela estética japonesa"/></a>
-<a href="https://angelica-bice.vercel.app"><img src="./assets/projects/angelica.svg" width="400" alt="Explorar Angélica — histórias em imagens e movimento"/></a>
-<a href="https://frierenss.vercel.app"><img src="./assets/projects/frieren.svg" width="400" alt="Explorar Frieren — magia e o universo dos animes"/></a>
-<a href="https://olhar-omega.vercel.app"><img src="./assets/projects/olhar.svg" width="400" alt="Explorar Olhar Omega — fotografia e outras histórias"/></a>
+<a href="https://rpg-on.vercel.app"><img src="./assets/motion/worlds/rpg-on.svg" width="376" alt="Jogar RPG-ON, um RPG de exploração para web."/></a>
+<a href="https://github.com/stevaoTec/lume-studio"><img src="./assets/motion/worlds/lume-studio.svg" width="376" alt="Abrir Lume Studio, uma experiência de direção de arte e luz."/></a>
+<a href="https://github.com/stevaoTec/japan"><img src="./assets/motion/worlds/japan.svg" width="376" alt="Abrir Japan, uma experiência web com estética japonesa."/></a>
+<a href="https://angelica-bice.vercel.app"><img src="./assets/motion/worlds/angelica.svg" width="376" alt="Visitar o portfólio audiovisual de Angélica."/></a>
+<a href="https://frierenss.vercel.app"><img src="./assets/motion/worlds/frieren.svg" width="376" alt="Visitar Frieren, uma galeria inspirada no anime."/></a>
+<a href="https://olhar-omega.vercel.app"><img src="./assets/motion/worlds/olhar.svg" width="376" alt="Visitar Olhar Omega, minha experiência de fotografia."/></a>
+
+</div>
+
+<details>
+<summary><strong>Ver o mapa dos seis mundos</strong></summary>
+
+<img src="./assets/motion/atlas.svg" width="100%" alt="Mapa ilustrado com seis destinos ligados por uma trilha luminosa."/>
 
 [RPG-ON](https://rpg-on.vercel.app) · [Lume Studio](https://github.com/stevaoTec/lume-studio) · [Japan](https://github.com/stevaoTec/japan)  
 [Angélica](https://angelica-bice.vercel.app) · [Frieren](https://frierenss.vercel.app) · [Olhar Omega](https://olhar-omega.vercel.app)
 
-**[Explorar todos os repositórios ↗](https://github.com/stevaoTec?tab=repositories)**
-
-</div>
-
-## Registro da jornada
-
-**四 · 巻物 / CRÔNICAS DO CÓDIGO**
-
-O mapa acompanha as contribuições registradas no GitHub. Um pequeno registro do caminho percorrido, atualizado pela automação deste perfil.
-
-<img src="./assets/contributions.svg" width="100%" alt="Mapa das contribuições do GitHub com a paleta da jornada"/>
+</details>
 
 <details>
-<summary><strong>Abrir o pergaminho de estatísticas</strong></summary>
+<summary><strong>Ler os bastidores dos projetos</strong></summary>
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=stevaoTec&amp;show_icons=true&amp;hide_border=true&amp;bg_color=141d22&amp;title_color=C5A46D&amp;text_color=F2EBDD&amp;icon_color=B52B32" alt="Resumo das estatísticas do GitHub"/>
-
-[Ver meu histórico de contribuições e atividades no GitHub](#js-contribution-activity-description)
-
-
-</div>
+- **RPG-ON** traz a criação de mundos para o código, com lugares para explorar e a sensação de ir descobrindo o jogo pelo caminho.
+- **Lume Studio** explora como luz, composição e interação podem construir a identidade de um estúdio.
+- **Japan** usa montanhas, silêncio visual e a cor do sol para transformar uma página em paisagem.
+- **Angélica** dá espaço para os filmes e facilita descobrir histórias no portfólio.
+- **Frieren** reúne imagens e referências do anime em uma galeria para explorar.
+- **Olhar Omega** leva meu interesse por enquadramento e fotografia para a web.
 
 </details>
 
-## A guardiã do caminho
+**[Ver todos os meus repositórios](https://github.com/stevaoTec?tab=repositories)**
 
-**五 · 狐 / KITSUNE**
+## A jornada
+
+Estudo Desenvolvimento de Sistemas. Gosto de descobrir o que cada projeto pede. Em um portfólio de filmes, desenho uma interface que deixa as imagens respirarem. Em um RPG, crio lugares que dão vontade de explorar. Essa liberdade de mudar de linguagem visual é uma das coisas que mais gosto em desenvolver.
+
+| De onde vêm as ideias | O que levo para os projetos |
+| --- | --- |
+| **Fotografia** | Luz, cor e enquadramento para guiar o olhar. |
+| **Anime e cultura japonesa** | Paisagens, ritmo e detalhes que dão atmosfera. |
+| **RPG** | Mapas, descoberta e interação para dar vontade de explorar. |
+
+## O dojo
+
+Meu inventário de tecnologias para tirar ideias do papel.
+
+| O que faço | O que uso |
+| --- | --- |
+| **Interfaces web** | React, HTML5, CSS3, JavaScript e Tailwind CSS |
+| **Aplicativos mobile** | React Native |
+| **Código e automação** | Python |
+| **Dados** | Bancos de dados relacionais e consultas em SQL |
+| **Design e organização** | Figma, Git, GitHub e Visual Studio Code |
+
+<details>
+<summary><strong>Abrir meu caderno de criação</strong></summary>
+
+1. **Defino a experiência.** Escolho o que a pessoa precisa encontrar, sentir ou fazer na primeira tela.
+2. **Desenho e construo.** Levo a ideia para a interface e experimento a navegação em tamanhos de tela diferentes.
+3. **Lapido os detalhes.** Ajusto o ritmo, a legibilidade e os efeitos para que cada interação faça sentido.
+
+</details>
+
+## Registro da jornada
+
+<img src="./assets/contributions.svg" width="100%" alt="Calendário de contribuições do GitHub com total do período, dias com atividade e intensidade por dia."/>
+
+[Consultar o histórico de atividade no GitHub](https://github.com/stevaoTec#js-contribution-activity-description)
+
+## Kumo
+
+Kumo é o robô raposa que flutua na entrada. A máscara dele vem da **kitsune**, a guardiã que aparece na última cena.
+
+<details>
+<summary><strong>Inspecionar a antena de Kumo</strong></summary>
+
+**Registro encontrado**  
+*Estevão saiu para testar uma ideia. Levou uma câmera, um mapa e uma lista de coisas para aprender. Se demorar, provavelmente achou outro mundo para construir.*
+
+</details>
+
+## Contato
+
+Para falar sobre web, apps, jogos ou algum dos projetos da galeria, me encontre por aqui.
+
+[LinkedIn](https://www.linkedin.com/in/estevao-silva-984787347/) · [Instagram](https://www.instagram.com/stevin_yo/) · [GitHub](https://github.com/stevaoTec?tab=repositories)
 
 <div align="center">
 
-<img src="./assets/kitsune-jornada-final.png" width="100%" alt="A kitsune branca guarda a jornada em um bosque iluminado por uma lanterna"/>
+<img src="./assets/motion/kitsune.svg" width="100%" alt="Uma kitsune branca acompanha a luz de uma lanterna. Pequenas brasas sobem no bosque."/>
 
-**A próxima ideia pode abrir outro mundo.**
+*また会いましょう。 Até a próxima aventura.*
 
-[Vamos conversar pelo LinkedIn](https://www.linkedin.com/in/estevao-silva-984787347/)
-
-*また会いましょう。 · Até a próxima aventura.*
+[Voltar ao início](#estevão-silva)
 
 </div>
-

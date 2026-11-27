@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="1000" height="385" viewBox="0 0 1000 385" role="img" aria-labelledby="title">
+<title id="title">Atlas ilustrado de RPG-ON, Lume Studio, Japan, Angélica, Frieren e Olhar Omega</title>
+<style>@media (prefers-reduced-motion: no-preference) {
+.traveler { opacity: .88; animation: route 15s linear infinite; }
+.beacon { transform-box: fill-box; transform-origin: center; animation: echo 6s ease-out infinite; }
+.compass { animation: compass 7.3s ease-in-out infinite alternate; }
+@keyframes route { from { stroke-dashoffset: .05; } to { stroke-dashoffset: -1.05; } }
+@keyframes echo { 0%,19% { transform: scale(.72); opacity: .52; } 84%,100% { transform: scale(1.52); opacity: .03; } }
+@keyframes compass { from { opacity: .44; } to { opacity: .92; } }
+}</style>
+<defs>
+ <linearGradient id="paper"><stop stop-color="#e5cba2"/><stop offset=".49" stop-color="#f1dfbe"/><stop offset="1" stop-color="#dfc29a"/></linearGradient>
+ <pattern id="grain" width="24" height="19" patternUnits="userSpaceOnUse">
+  <path d="M2 5h2m8 8h1m8-9h1" stroke="#6b553c" opacity=".18" stroke-width=".8"/>
+ </pattern>
+ <pattern id="water" width="32" height="12" patternUnits="userSpaceOnUse">
+  <path d="M1 9q7-6 14 0t14 0" fill="none" stroke="#657b69" stroke-opacity=".32"/>
+ </pattern>
+ <clipPath id="frame"><rect width="1000" height="385" rx="13"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1000" height="385" fill="url(#paper)"/>
+  <rect width="1000" height="385" fill="url(#grain)"/>
+  <path d="M-9 184q74-65 154-58 66 5 136-32 85-45 183-22 55 13 98 1 115-32 195 10 90 45 249 27v275H0Z"
+    fill="#a5ad89" fill-opacity=".62" stroke="#7e8566" stroke-width="1.4"/>
+  <path d="M0 224q136-27 206-7 69 19 131-2t133-14q95 11 156-12t124 23q96 52 250-16"
+    fill="none" stroke="#617f77" stroke-opacity=".54" stroke-width="17"/>
+  <path d="M0 224q136-27 206-7 69 19 131-2t133-14q95 11 156-12t124 23q96 52 250-16"
+    fill="none" stroke="#e9e1bc" stroke-opacity=".64" stroke-width="1.6"/>
+  <path d="M0 362q143-15 235 23H0ZM996 79v46q-79-14-122-46Z" fill="url(#water)"/>
+  <g transform="translate(268 140) scale(1.1)" fill="none" stroke="#5f6954" stroke-width="1.35"><path d="M-26 18 2-20l18 25 13-17 22 30M-6-9l8 4 6-5m21 4 4 4 5-1M-32 25h35m9 0h37"/></g><g transform="translate(579 114) scale(1)" fill="none" stroke="#5f6954" stroke-width="1.35"><path d="M-26 18 2-20l18 25 13-17 22 30M-6-9l8 4 6-5m21 4 4 4 5-1M-32 25h35m9 0h37"/></g><g transform="translate(654 232) scale(1.08)" fill="none" stroke="#5f6954" stroke-width="1.35"><path d="M-26 18 2-20l18 25 13-17 22 30M-6-9l8 4 6-5m21 4 4 4 5-1M-32 25h35m9 0h37"/></g><g transform="translate(110 218) scale(0.7)" fill="none" stroke="#5f6954" stroke-width="1.35"><path d="M-26 18 2-20l18 25 13-17 22 30M-6-9l8 4 6-5m21 4 4 4 5-1M-32 25h35m9 0h37"/></g><g transform="translate(349 241) scale(0.87)" fill="none" stroke="#5f6954" stroke-width="1.35"><path d="M-26 18 2-20l18 25 13-17 22 30M-6-9l8 4 6-5m21 4 4 4 5-1M-32 25h35m9 0h37"/></g><g transform="translate(865 162) scale(0.9)" fill="none" stroke="#5f6954" stroke-width="1.35"><path d="M-26 18 2-20l18 25 13-17 22 30M-6-9l8 4 6-5m21 4 4 4 5-1M-32 25h35m9 0h37"/></g><g transform="translate(286 296) scale(0.58)" fill="none" stroke="#5f6954" stroke-width="1.35"><path d="M-26 18 2-20l18 25 13-17 22 30M-6-9l8 4 6-5m21 4 4 4 5-1M-32 25h35m9 0h37"/></g>
+  <path d="M168 142C262 77 348 91 447 121S668 163 751 135C874 93 921 200 802 279S571 311 495 264 326 307 167 283" fill="none" stroke="#8f483b" stroke-width="2.5" stroke-dasharray="5 8" opacity=".83"/>
+  <path class="traveler" d="M168 142C262 77 348 91 447 121S668 163 751 135C874 93 921 200 802 279S571 311 495 264 326 307 167 283" pathLength="1" fill="none" stroke="#fff1c9" stroke-linecap="round"
+    stroke-width="5" stroke-dasharray=".011 1.089" opacity="0"/>
+  <g transform="translate(168 142)">
+<circle class="beacon" r="18" stroke="#ae5349" fill="none" stroke-width="1.4"
+  opacity=".35" style="animation-delay:0.0s"/>
+<circle r="11" fill="#8f3c37" stroke="#f6e5c7" stroke-width="2"/>
+<circle r="3.1" fill="#fae4bf"/>
+<path d="M0 13v9" stroke="#694d42"/>
+<rect x="-72" y="22" width="144" height="27" rx="5" fill="#f3e3c4" stroke="#9a7f63" stroke-opacity=".8"/>
+<text y="40" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" fill="#372e2b" font-size="14" font-weight="700">RPG-ON</text>
+</g><g transform="translate(447 121)">
+<circle class="beacon" r="18" stroke="#ae5349" fill="none" stroke-width="1.4"
+  opacity=".35" style="animation-delay:-0.8s"/>
+<circle r="11" fill="#8f3c37" stroke="#f6e5c7" stroke-width="2"/>
+<circle r="3.1" fill="#fae4bf"/>
+<path d="M0 13v9" stroke="#694d42"/>
+<rect x="-72" y="22" width="144" height="27" rx="5" fill="#f3e3c4" stroke="#9a7f63" stroke-opacity=".8"/>
+<text y="40" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" fill="#372e2b" font-size="14" font-weight="700">Lume Studio</text>
+</g><g transform="translate(751 135)">
+<circle class="beacon" r="18" stroke="#ae5349" fill="none" stroke-width="1.4"
+  opacity=".35" style="animation-delay:-1.6s"/>
+<circle r="11" fill="#8f3c37" stroke="#f6e5c7" stroke-width="2"/>
+<circle r="3.1" fill="#fae4bf"/>
+<path d="M0 13v9" stroke="#694d42"/>
+<rect x="-72" y="22" width="144" height="27" rx="5" fill="#f3e3c4" stroke="#9a7f63" stroke-opacity=".8"/>
+<text y="40" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" fill="#372e2b" font-size="14" font-weight="700">Japan</text>
+</g><g transform="translate(802 279)">
+<circle class="beacon" r="18" stroke="#ae5349" fill="none" stroke-width="1.4"
+  opacity=".35" style="animation-delay:-2.4000000000000004s"/>
+<circle r="11" fill="#8f3c37" stroke="#f6e5c7" stroke-width="2"/>
+<circle r="3.1" fill="#fae4bf"/>
+<path d="M0 13v9" stroke="#694d42"/>
+<rect x="-72" y="22" width="144" height="27" rx="5" fill="#f3e3c4" stroke="#9a7f63" stroke-opacity=".8"/>
+<text y="40" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" fill="#372e2b" font-size="14" font-weight="700">Angélica</text>
+</g><g transform="translate(495 264)">
+<circle class="beacon" r="18" stroke="#ae5349" fill="none" stroke-width="1.4"
+  opacity=".35" style="animation-delay:-3.2s"/>
+<circle r="11" fill="#8f3c37" stroke="#f6e5c7" stroke-width="2"/>
+<circle r="3.1" fill="#fae4bf"/>
+<path d="M0 13v9" stroke="#694d42"/>
+<rect x="-72" y="22" width="144" height="27" rx="5" fill="#f3e3c4" stroke="#9a7f63" stroke-opacity=".8"/>
+<text y="40" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" fill="#372e2b" font-size="14" font-weight="700">Frieren</text>
+</g><g transform="translate(167 283)">
+<circle class="beacon" r="18" stroke="#ae5349" fill="none" stroke-width="1.4"
+  opacity=".35" style="animation-delay:-4.0s"/>
+<circle r="11" fill="#8f3c37" stroke="#f6e5c7" stroke-width="2"/>
+<circle r="3.1" fill="#fae4bf"/>
+<path d="M0 13v9" stroke="#694d42"/>
+<rect x="-72" y="22" width="144" height="27" rx="5" fill="#f3e3c4" stroke="#9a7f63" stroke-opacity=".8"/>
+<text y="40" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" fill="#372e2b" font-size="14" font-weight="700">Olhar Omega</text>
+</g>
+  <rect x="11" y="11" width="978" height="363" rx="8" fill="none" stroke="#987b59" stroke-opacity=".75"/>
+  <text x="31" y="54" font-family="Georgia,'Times New Roman',serif" font-size="27" fill="#4a372b">Atlas dos mundos</text>
+  <path d="M31 66h213" stroke="#987b59" stroke-opacity=".65"/>
+  <g transform="translate(933 47)">
+    <circle r="25" fill="none" stroke="#876546" stroke-opacity=".65"/>
+    <path class="compass" d="M0-21 5-5 21 0 5 5 0 21-5 5-21 0-5-5Z" fill="#8b503e"/>
+    <circle r="3" fill="#e4c592"/>
+  </g>
+</g>
+</svg>

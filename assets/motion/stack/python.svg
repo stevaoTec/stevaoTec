@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="198" height="62" viewBox="0 0 198 62" role="img" aria-labelledby="title">
+<title id="title">Python</title>
+<style>@media (prefers-reduced-motion: no-preference) {
+.shine { animation: scan 13s ease-in-out -7.50s infinite; }
+@keyframes scan {
+  0%, 74%, 100% { transform: translateX(-42px); opacity: 0; }
+  76% { opacity: .32; }
+  91% { transform: translateX(234px); opacity: 0; }
+}
+}</style>
+<defs>
+  <clipPath id="clip"><path d="M9 1h180l8 8v44l-8 8H9l-8-8V9Z"/></clipPath>
+  <linearGradient id="tile" x2="100%" y2="100%"><stop stop-color="#1f3234"/><stop offset="1" stop-color="#0f1c20"/></linearGradient>
+  <linearGradient id="ray"><stop stop-color="#d9bf87" stop-opacity="0"/><stop offset=".5" stop-color="#d9bf87" stop-opacity=".46"/>
+  <stop offset="1" stop-color="#d9bf87" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="198" height="62" fill="url(#tile)"/>
+  <path d="M0 0h52v62H0ZM166 0h32v62h-32Z" fill="#d9bf87" opacity=".06"/>
+  <path d="M172 23l7 8-7 8-7-8Zm14 0 7 8-7 8-7-8Z" stroke="#d9bf87" fill="none" opacity=".18"/>
+  <path class="shine" d="M0 0h24L0 62h-24Z" fill="url(#ray)" opacity="0"/>
+</g>
+<path d="M9 1h180l8 8v44l-8 8H9l-8-8V9Z" fill="none" stroke="#d9bf87" stroke-opacity=".66"/>
+<path d="M52 12v38" stroke="#d9bf87" opacity=".32"/>
+<g color="#d9bf87" transform="translate(11 13) scale(.9)"><path d="M19 2c-9 0-9 3-9 9h11v3H7c-5 0-6 4-6 9s3 7 8 7v-6c0-5 3-7 8-7h10c3 0 4-3 4-7S29 2 19 2Z" fill="currentColor"/><path d="M19 36c9 0 9-3 9-9H17v-3h14c5 0 6-4 6-9 0-3-1-5-4-6v6c0 5-3 7-8 7H15c-3 0-4 3-4 7s2 7 8 7Z" fill="currentColor" opacity=".55"/><circle cx="16" cy="7" r="1.5" fill="#132426"/><circle cx="23" cy="31" r="1.5" fill="#132426"/></g>
+<text x="63" y="38" fill="#f2e4cc" font-family="'Segoe UI',Arial,sans-serif" font-size="17.5" font-weight="700">Python</text>
+</svg>

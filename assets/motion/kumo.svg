@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+  width="272" height="164" viewBox="0 0 272 164" role="img" aria-labelledby="title">
+<title id="title">Kumo, um pequeno robô raposa que flutua e pisca</title>
+<style>@media (prefers-reduced-motion: no-preference) {
+    .robot { animation: float 4.6s ease-in-out infinite; }
+    .shadow { transform-origin: 136px 150px; animation: shadow 4.6s ease-in-out infinite; }
+    .eyes { transform-origin: 137px 83px; animation: blink 7.3s ease-in-out infinite; }
+    .signal { transform-origin: 137px 21px; animation: signal 5.7s ease-out infinite; }
+    .signal-echo { animation-delay: -1.2s; }
+    .spark { animation: glint 6s ease-in-out infinite alternate; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    @keyframes shadow { 50% { transform: scaleX(.83); opacity: .29; } }
+    @keyframes blink {
+      0%, 43%, 49%, 88%, 94%, 100% { transform: scaleY(1); }
+      46%, 91% { transform: scaleY(.14); }
+    }
+    @keyframes signal {
+      0%, 19% { transform: scale(.7); opacity: .58; }
+      60%,100% { transform: scale(2.3); opacity: 0; }
+    }
+    @keyframes glint { from { opacity: .32; } to { opacity: .86; } }
+    }</style>
+<defs>
+  <linearGradient id="shell" x2="0" y2="100%"><stop stop-color="#fff3da"/><stop offset="1" stop-color="#c2a183"/></linearGradient>
+  <linearGradient id="copper" x2="100%" y2="0"><stop stop-color="#713233"/><stop offset=".56" stop-color="#c56f58"/><stop offset="1" stop-color="#85403b"/></linearGradient>
+  <radialGradient id="visor"><stop stop-color="#263f42"/><stop offset="1" stop-color="#111b20"/></radialGradient>
+  <radialGradient id="sun"><stop stop-color="#8d403e"/><stop offset="1" stop-color="#52272e"/></radialGradient>
+  <linearGradient id="jet" x2="0" y2="100%"><stop stop-color="#9fdad0" stop-opacity=".65"/><stop offset="1" stop-color="#73c5bf" stop-opacity="0"/></linearGradient>
+</defs>
+<circle cx="137" cy="84" r="69" fill="#172629" stroke="#b8986e" stroke-opacity=".6"/>
+<circle cx="137" cy="84" r="62" fill="none" stroke="#d7b687" stroke-opacity=".24" stroke-dasharray="1 4"/>
+<circle cx="137" cy="79" r="54" fill="url(#sun)" opacity=".9"/>
+<path d="M75 97q22-21 44-13t40-5 45-5M72 106q32-10 46-7t40-1 49-10M80 115q20-6 37-4t45-3"
+  fill="none" stroke="#e1bd91" stroke-opacity=".29"/>
+<path d="M30 69h25m-11-7h18M215 100h30m-24 8h18"
+  stroke="#a97d57" stroke-linecap="round" opacity=".72"/>
+<g class="spark" fill="#bd8256">
+  <path d="M52 49l4 7 7 4-7 4-4 7-4-7-7-4 7-4ZM218 45l3 5 6 3-6 3-3 5-3-5-5-3 5-3Z"/>
+  <circle cx="33" cy="94" r="2.2"/><circle cx="233" cy="81" r="2"/>
+</g>
+<ellipse class="shadow" cx="137" cy="151" rx="38" ry="5" fill="#111d20" opacity=".62"/>
+<g class="robot">
+  <path d="M124 127h25l-4 18h-17Z" fill="url(#jet)" opacity=".85"/>
+  <path d="M109 108h55l-7 19-14 8h-14l-14-9Z" fill="url(#copper)" stroke="#211e22" stroke-width="2"/>
+  <path d="M127 116h20l-4 7h-12Z" fill="#253238" stroke="#d6ae82"/>
+  <path d="M132 120h10" stroke="#b1e9d1" stroke-width="2" stroke-linecap="round"/>
+  <path d="M92 85h-6v17h12m78-17h11v17h-12" fill="none" stroke="#221f25" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M93 87h-6v12h9m84-12h6v12h-9" fill="none" stroke="#d99774" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M101 61 95 29 123 47h26l29-18-7 33q9 5 11 15v18q-2 21-24 23h-43q-23-2-24-24V77q0-10 10-16Z"
+    fill="url(#shell)" stroke="#22262a" stroke-width="2.5"/>
+  <path d="M101 37l16 13-12 8ZM172 37l-16 13 12 8Z" fill="url(#copper)"/>
+  <path d="M120 51q16-4 33 0" fill="none" stroke="#fff7e0" stroke-linecap="round"/>
+  <path d="M132 52l5-6 5 6-5 7Z" fill="#ab4a42"/>
+  <rect x="100" y="63" width="74" height="41" rx="15" fill="url(#visor)" stroke="#564a42" stroke-width="1.5"/>
+  <path d="M107 73q4-5 12-5h36q7 0 12 5" fill="none" stroke="#a2c5bb" opacity=".36"/>
+  <g class="eyes" fill="#b6f1d7">
+    <rect x="115" y="77" width="13" height="13" rx="5"/><rect x="146" y="77" width="13" height="13" rx="5"/>
+  </g>
+  <path d="M133 94q4 3 8 0" fill="none" stroke="#8dc7b9" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M105 108l7 1m49 0 7-1" stroke="#9e4b44" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M137 44V25" stroke="#dbb68a" stroke-width="2.4"/><circle cx="137" cy="21" r="4.5" fill="#f4cf9a"/>
+  <g fill="none" stroke="#ebc389" stroke-width="1">
+    <circle class="signal" cx="137" cy="21" r="7" opacity=".41"/>
+    <circle class="signal signal-echo" cx="137" cy="21" r="9.5" opacity=".24"/>
+  </g>
+</g>
+</svg>
