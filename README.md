@@ -113,7 +113,9 @@ O mapa acompanha as contribuições registradas no GitHub. Um pequeno registro d
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=stevaoTec&amp;show_icons=true&amp;hide_border=true&amp;bg_color=141d22&amp;title_color=C5A46D&amp;text_color=F2EBDD&amp;icon_color=B52B32" alt="Resumo das estatísticas do GitHub"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=stevaoTec&amp;bg_color=141d22&amp;color=F2EBDD&amp;line=B52B32&amp;point=C5A46D&amp;hide_border=true" width="100%" alt="Gráfico de atividades recentes do GitHub"/>
+
+[Ver meu histórico de contribuições e atividades no GitHub](#js-contribution-activity-description)
+
 
 </div>
 
