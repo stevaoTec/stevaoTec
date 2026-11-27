@@ -2,11 +2,11 @@
 
 <img src="./assets/torii.svg" width="100%" alt="Portal torii abrindo caminho para uma paisagem japonesa ao entardecer"/>
 
+<img src="./assets/creative-journey.svg" width="100%" alt="Estevão Silva — código, imaginação e novos mundos"/>
+
 ### 旅人の記録 · DIÁRIO DE UM CRIADOR
 
-# Estevão Silva
-
-**Desenvolvimento de Sistemas · Web · UI/UX · Jogos**
+**DESENVOLVIMENTO WEB　✦　UI/UX　✦　JOGOS**
 
 *七転び八起き — Caia sete vezes. Levante-se oito.*
 
@@ -22,7 +22,9 @@
 
 ## 一 · 浪人 — A jornada
 
-Sou estudante de Desenvolvimento de Sistemas e gosto de misturar **tecnologia, estética e narrativa**. Cada projeto começa como uma ideia e vira um lugar para explorar — uma interface, uma história ou um pequeno mundo interativo.
+Olá, eu sou o **Estevão**. Estudo Desenvolvimento de Sistemas e gosto de unir tecnologia, estética e narrativa para transformar ideias em experiências que convidam a explorar.
+
+De interfaces e identidades visuais a jogos e pequenos universos interativos, cada projeto é uma nova página desta jornada.
 
 | 📜 Ficha do viajante |  |
 |:--|:--|
@@ -34,12 +36,12 @@ Sou estudante de Desenvolvimento de Sistemas e gosto de misturar **tecnologia, e
 
 <img src="./assets/pixel-journey.svg" width="100%" alt="A jornada pixel art de um viajante por uma paisagem japonesa"/>
 
-> **Missão em andamento**  
-> Explorar novas ideias, aprimorar minhas habilidades e transformar referências em experiências digitais com identidade própria.
+> **MISSÃO PRINCIPAL** · Transformar ideias em experiências digitais com identidade própria.  
+> **MISSÃO CONTÍNUA** · Aprender, experimentar e evoluir a cada projeto.
 
 ## 二 · 道場 — O dojo
 
-Tecnologia é a ferramenta. Criatividade é o jeito de usá-la.
+Toda jornada começa com ferramentas. Estas são algumas das que fazem parte do meu caminho:
 
 <div align="center">
 
@@ -57,7 +59,7 @@ Tecnologia é a ferramenta. Criatividade é o jeito de usá-la.
 
 ## 三 · 世界 — Mundos que estou criando
 
-Um pequeno atlas de projetos que misturam diferentes universos. Escolha um portal para visitar:
+Seis destinos, seis formas de criar. Escolha uma carta para abrir o projeto:
 
 <img src="./assets/atlas.svg" width="100%" alt="Mapa ilustrado com rotas entre os mundos do portfólio"/>
 
@@ -94,6 +96,6 @@ Cada contribuição é mais um trecho percorrido. O mapa abaixo acompanha as ati
 
 **また会いましょう。 — Até a próxima aventura.**
 
-*Um commit de cada vez. Um mundo novo a cada ideia.*
+*O caminho continua. Nos vemos no próximo mundo.*
 
 </div>
