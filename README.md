@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/portal-jornada.png" width="100%" alt="Portal torii em uma paisagem japonesa ilustrada, com montanhas, cerejeiras e um viajante"/>
+<img src="./assets/portal-jornada-final.png" width="100%" alt="Portal torii em uma paisagem japonesa ilustrada, com montanhas, cerejeiras e um viajante"/>
 
 <img src="./assets/creative-journey.svg" width="100%" alt="Estevão Silva — código, imaginação e novos mundos"/>
 
@@ -105,7 +105,7 @@ Cada contribuição é mais um trecho percorrido. O mapa abaixo acompanha as ati
 
 <div align="center">
 
-<img src="./assets/kitsune-jornada.png" width="100%" alt="Kitsune branca em um bosque japonês iluminado por uma lanterna"/>
+<img src="./assets/kitsune-jornada-final.png" width="100%" alt="Kitsune branca em um bosque japonês iluminado por uma lanterna"/>
 
 **また会いましょう。**  
 Até a próxima aventura.
