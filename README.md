@@ -55,10 +55,12 @@ Kumo ergue a lanterna quando um vaga-lume se aproxima. Abra um dos bilhetes e el
 <details>
 <summary><picture><img src="./assets/edicao/rota-mapa.svg" width="32" height="44" align="middle" alt=""></picture> <strong>Jogar em Lumina</strong></summary>
 
-<a href="https://rpg-on.vercel.app"><picture>
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/trilha-de-bolso.svg">
-  <img src="./assets/edicao/mapa-do-farol.svg" width="580" alt="Um marcador em forma de raposa percorre a trilha pontilhada até o farol de Lumina.">
-</picture></a>
+<p>
+  <a href="https://rpg-on.vercel.app"><picture>
+    <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/trilha-de-bolso.svg">
+    <img src="./assets/edicao/mapa-do-farol.svg" width="580" alt="Um marcador em forma de raposa percorre a trilha pontilhada até o farol de Lumina.">
+  </picture></a>
+</p>
 
 “Leva meu mapa. Quando avistar o farol, já está em Lumina.”
 
@@ -69,10 +71,12 @@ Kumo ergue a lanterna quando um vaga-lume se aproxima. Abra um dos bilhetes e el
 <details>
 <summary><picture><img src="./assets/edicao/rota-camera.svg" width="32" height="44" align="middle" alt=""></picture> <strong>Fotografar em Tóquio</strong></summary>
 
-<a href="https://japan-six-coral.vercel.app/"><picture>
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/postal-de-bolso.svg">
-  <img src="./assets/edicao/postal-toquio.svg" width="580" alt="Kumo fecha um olho atrás da câmera. O postal mostra os letreiros de Shinjuku e o portão vermelho de Kabukichō, em Tóquio.">
-</picture></a>
+<p>
+  <a href="https://japan-six-coral.vercel.app/"><picture>
+    <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/postal-de-bolso.svg">
+    <img src="./assets/edicao/postal-toquio.svg" width="580" alt="Kumo fecha um olho atrás da câmera. O postal mostra os letreiros de Shinjuku e o portão vermelho de Kabukichō, em Tóquio.">
+  </picture></a>
+</p>
 
 “Shinjuku depois que escurece. Olha quantos vermelhos cabem numa foto só.”
 
@@ -101,27 +105,27 @@ Encontrei a revisão mais recente em **Lume Studio**, em 30/10/2026 às 15h23 (B
 
 ### RPG-ON · Lumina
 
-<a href="https://rpg-on.vercel.app"><picture>
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/lumina-de-bolso.svg">
-  <img src="./assets/edicao/lumina.svg" width="100%" alt="Jogar RPG-ON. Um barco passa diante do farol de Lumina numa paisagem em pixel art."/>
-</picture></a>
+<p>
+  <a href="https://rpg-on.vercel.app"><picture>
+    <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/lumina-de-bolso.svg">
+    <img src="./assets/edicao/lumina.svg" width="100%" alt="Jogar RPG-ON. Um barco passa diante do farol de Lumina numa paisagem em pixel art."/>
+  </picture></a>
+</p>
 
 Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à partida salva um lugar de destaque para quem quer voltar direto à aventura.
 
 **[Jogar RPG-ON](https://rpg-on.vercel.app)**
 
-<div align="center">
-
-<a href="https://japan-six-coral.vercel.app/"><picture>
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/yugen-de-bolso.svg">
-  <img src="./assets/edicao/yugen.svg" width="392" alt="Entrar em Japan · Yūgen. Vista do pagode de Yasaka sobre os telhados de Kyoto."/>
-</picture></a>
-<a href="https://lume-studio-wheat.vercel.app/"><picture>
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/lume-de-bolso.svg">
-  <img src="./assets/edicao/lume.svg" width="392" alt="Visitar Lume Studio. O emblema prateado do estúdio recorta uma órbita de luz."/>
-</picture></a>
-
-</div>
+<p align="center">
+  <a href="https://japan-six-coral.vercel.app/"><picture>
+    <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/yugen-de-bolso.svg">
+    <img src="./assets/edicao/yugen.svg" width="392" alt="Entrar em Japan · Yūgen. Vista do pagode de Yasaka sobre os telhados de Kyoto."/>
+  </picture></a>
+  <a href="https://lume-studio-wheat.vercel.app/"><picture>
+    <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/lume-de-bolso.svg">
+    <img src="./assets/edicao/lume.svg" width="392" alt="Visitar Lume Studio. O emblema prateado do estúdio recorta uma órbita de luz."/>
+  </picture></a>
+</p>
 
 - **[Japan · Yūgen](https://japan-six-coral.vercel.app/)**. Um atlas para passear por cidades, arte e história do Japão. Dá para guardar favoritos e escrever no próprio caderno. [Abrir o código de Japan](https://github.com/stevaoTec/japan)
 - **[Lume Studio](https://lume-studio-wheat.vercel.app/)**. Um estudo de luz e direção de arte. Na escultura interativa, dá para alternar entre prata e obsidiana. [Abrir o código de Lume](https://github.com/stevaoTec/lume-studio)
@@ -143,7 +147,7 @@ Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à pa
 - **[Olhar Omega](https://olhar-omega.vercel.app)**. Um portfólio que coloca a fotografia em primeiro plano.
 
 <details>
-<summary><picture><img src="./assets/edicao/rota-mapa.svg" width="32" height="44" align="middle" alt=""></picture> <strong>Abrir o mapa dos seis projetos</strong></summary>
+<summary><picture><img src="./assets/edicao/rota-mapa.svg" width="32" height="44" align="middle" alt=""></picture> <strong>Mapa dos seis projetos</strong></summary>
 
 <picture>
   <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/atlas-de-bolso.svg">
