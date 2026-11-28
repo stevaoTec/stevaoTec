@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="32" height="32" viewBox="0 0 32 32" role="img" aria-labelledby="title desc">
+<title id="title">Codex IDE</title>
+<desc id="desc">Selo ilustrado de Codex IDE.</desc>
+<style>@media (prefers-reduced-motion: no-preference) {.caret { animation: cursor 3.4s ease-in-out infinite; } @keyframes cursor { 0%,32%,100% {opacity:1} 60%,76% {opacity:.3} }}</style>
+<path d="M5 1h21l5 5v21l-4 4H5l-4-4V5Z" fill="#374047" stroke="#faebcf" stroke-width="1.2"/>
+        <g color="#faebcf" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+         <rect x="4.5" y="6" width="23" height="20" rx="3" stroke-width="1.2" opacity=".75"/>
+         <path d="m9 12 5 4-5 4" stroke-width="2.2"/><path class="caret" d="M17 20h6" stroke-width="2.2"/></g>
+</svg>

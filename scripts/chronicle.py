@@ -29,6 +29,10 @@ LEVELS = {
     "FOURTH_QUARTILE": "#f3b590",
 }
 MONTHS = ("Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez")
+MONTH_NAMES = (
+    "Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho",
+    "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro",
+)
 
 
 def fetch_calendar(token):
@@ -131,10 +135,73 @@ def render_calendar(calendar):
 '''
 
 
+def render_recent_months(calendar):
+    days = sorted(
+        (date.fromisoformat(day["date"]), day["contributionCount"])
+        for week in calendar["weeks"] for day in week["contributionDays"]
+    )
+    totals = {}
+    period = "Sem registros no período"
+    if days:
+        first, last = days[0][0], days[-1][0]
+        last_index = last.year * 12 + last.month - 1
+        start_index = max(first.year * 12 + first.month - 1, last_index - 2)
+        for index in range(start_index, last_index + 1):
+            year, month = divmod(index, 12)
+            totals[date(year, month + 1, 1)] = 0
+        for day, count in days:
+            month_start = day.replace(day=1)
+            if month_start in totals:
+                totals[month_start] += count
+        start = max(first, min(totals))
+        period = f"{start:%d/%m/%Y} a {last:%d/%m/%Y}"
+
+    height = 97 + 44 * max(1, len(totals))
+    scale = max(totals.values(), default=0) or 1
+    rows = []
+    descriptions = []
+    for index, (month, count) in enumerate(totals.items()):
+        name = MONTH_NAMES[month.month - 1]
+        formatted = f"{count:,}".replace(",", ".")
+        label = f"{name} de {month.year}, {formatted} " + ("contribuição" if count == 1 else "contribuições")
+        descriptions.append(label)
+        y = 109 + 44 * index
+        rows.append(f'''<g>
+  <title>{label}</title>
+  <text x="18" y="{y+5}" fill="#f5e9d4" font-family="Arial,sans-serif" font-size="18">{name}</text>
+  <rect x="128" y="{y-6}" width="178" height="11" rx="5.5" fill="#52464a"/>
+  <rect class="bar" x="128" y="{y-6}" width="{178 * count / scale:.2f}" height="11" rx="5.5" fill="#e99d80"/>
+  <text x="388" y="{y+6}" text-anchor="end" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#fff1d7">{formatted}</text>
+</g>''')
+    if not rows:
+        rows.append('<text x="18" y="115" font-family="Arial,sans-serif" font-size="17" fill="#e1ccb3">Ainda não há dias disponíveis.</text>')
+    desc = ". ".join([period, *descriptions])
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="408" height="{height}" viewBox="0 0 408 {height}" role="img" aria-labelledby="title desc">
+<title id="title">Contribuições por mês no GitHub</title>
+<desc id="desc">{escape(desc)}.</desc>
+<style>@media (prefers-reduced-motion: no-preference) {{
+  .bar {{ transform-origin:128px 0; animation:ink .8s ease-out both; }}
+  @keyframes ink {{ from {{ transform:scaleX(.05) }} to {{ transform:scaleX(1) }} }}
+}}</style>
+<rect x="1" y="1" width="406" height="{height-2}" rx="9" fill="#2b262a" stroke="#79635e" stroke-width="2"/>
+<text x="17" y="38" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#fff0d4">Contribuições por mês</text>
+<text x="18" y="65" font-family="Arial,sans-serif" font-size="17" fill="#e9c5a8">{escape(period)}</text>
+<g transform="translate(363 43)">
+  <circle r="23" fill="#a53c40"/>
+  <path d="m-12-12 8 5q5-2 9 0l8-6-1 14q-1 6-12 11-9-4-11-10Z" fill="#f4dfba"/>
+  <path d="m-7-1 4 2m7 0 4-3" fill="none" stroke="#6d3337" stroke-width="2" stroke-linecap="round"/>
+</g>
+<path d="M18 81h371" stroke="#69565a"/><path d="M18 81h35" stroke="#e99d80" stroke-width="2"/>
+{"".join(rows)}
+</svg>
+'''
+
+
 def main():
     calendar = fetch_calendar(os.environ["GH_TOKEN"])
-    content = render_calendar(calendar)
-    (ROOT / "assets" / "contributions.svg").write_text(content, encoding="utf-8")
+    assets = ROOT / "assets"
+    (assets / "contributions.svg").write_text(render_calendar(calendar), encoding="utf-8")
+    (assets / "contributions-mobile.svg").write_text(render_recent_months(calendar), encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -11,9 +11,19 @@
 Faço sites, apps e jogos. Da fotografia, trago o cuidado com o que entra no quadro. Dos RPGs, a vontade de deixar alguma coisa para quem gosta de explorar.
 
 **Web** · `React` `HTML5` `CSS3` `JavaScript` `Tailwind CSS`  
-**Mobile** · `React Native` &nbsp; **Linguagem** · `Python` &nbsp; **Banco de dados** · `SQL`  
-**IAs que domino** · `Gemini` `ChatGPT` `Claude`  
-**IDEs que uso** · `Antigravity IDE` `Codex IDE` `VS Code`
+**Mobile** · `React Native` &nbsp; **Linguagem** · `Python` &nbsp; **Banco de dados** · `SQL`
+
+<p>
+  <strong>IAs que domino</strong> &nbsp;
+  <a href="https://gemini.google.com/"><img src="./assets/edicao/selo-gemini.svg" alt="" width="23" height="23" align="middle">&nbsp;Gemini</a> &nbsp;
+  <a href="https://chatgpt.com/"><img src="./assets/edicao/selo-chatgpt.svg" alt="" width="23" height="23" align="middle">&nbsp;ChatGPT</a> &nbsp;
+  <a href="https://claude.com/"><img src="./assets/edicao/selo-claude.svg" alt="" width="23" height="23" align="middle">&nbsp;Claude</a>
+  <br>
+  <strong>IDEs que uso</strong> &nbsp;
+  <a href="https://antigravity.google/"><img src="./assets/edicao/selo-antigravity.svg" alt="" width="23" height="23" align="middle">&nbsp;Antigravity&nbsp;IDE</a> &nbsp;
+  <a href="https://developers.openai.com/codex/ide/"><img src="./assets/edicao/selo-codex.svg" alt="" width="23" height="23" align="middle">&nbsp;Codex&nbsp;IDE</a> &nbsp;
+  <a href="https://code.visualstudio.com/"><img src="./assets/edicao/selo-vscode.svg" alt="" width="23" height="23" align="middle">&nbsp;VS&nbsp;Code</a>
+</p>
 
 <p>
   <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><img src="./assets/edicao/linkedin.svg" width="156" height="47" alt="LinkedIn de Estevão Silva"></a>
@@ -100,7 +110,10 @@ Uso o **Figma** para experimentar composições e o **Git** e o **GitHub** para 
 
 ## Atividade
 
-<img src="./assets/contributions.svg" width="100%" alt="Calendário de contribuições do GitHub, com o total de contribuições, o período e os dias com atividade."/>
+<picture>
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/contributions-mobile.svg">
+  <img src="./assets/contributions.svg" width="100%" alt="Atividade de Estevão no GitHub. Em telas pequenas, o gráfico mostra o total de contribuições de cada mês recente.">
+</picture>
 
 [Ver o histórico de atividade no GitHub](https://github.com/stevaoTec#js-contribution-activity-description)
 

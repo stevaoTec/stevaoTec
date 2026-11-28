@@ -217,6 +217,37 @@ def buttons():
     social_button("Instagram", "@stevin_yo", "#f4e8d0", "#702e30", "#b99f84", ig)
 
 
+def tool_stamps():
+    """Pequenos pictogramas editoriais; o nome acessível fica em texto no README."""
+    stamps = [
+        ("gemini", "Gemini", "#f0e7f2", "#62466a", '''
+         <path d="M15 4q1 8 9 11-8 2-9 11-2-9-10-11 8-3 10-11Z" fill="currentColor"/>
+         <path class="glint" d="M25 4q0 3 4 4-4 1-4 4-1-3-4-4 3-1 4-4Z" fill="currentColor"/>'''),
+        ("chatgpt", "ChatGPT", "#dcece1", "#215348", '''
+         <path d="M9 8h13q3 0 3 3v7q0 3-3 3h-7l-5 4v-4H9q-3 0-3-3v-7q0-3 3-3Z"/>
+         <path d="M11 13h10m-10 4h6m4 8 4 2v-5" opacity=".85"/>'''),
+        ("claude", "Claude", "#f5e3d4", "#8e422d", '''
+         <g stroke-width="2.4"><path d="M16 5v7m5-6-3 6m7-3-6 5m8-1-7 3m7 4-7-2m3 8-5-6m0 8-2-7m-5 5 3-7m-8 4 7-6m-8 1 7-2m-6-6 7 4m-3-9 4 7"/></g>'''),
+        ("antigravity", "Antigravity IDE", "#e0e7f2", "#35496f", '''
+         <path d="M5 20q4 0 6-6l2-5q1-4 4-4t5 5l2 5q1 3 4 4" stroke-width="2.8"/>
+         <path d="M10 24q6-3 13 0m-10 3h7" stroke-width="1.6" opacity=".8"/>'''),
+        ("codex", "Codex IDE", "#374047", "#faebcf", '''
+         <rect x="4.5" y="6" width="23" height="20" rx="3" stroke-width="1.2" opacity=".75"/>
+         <path d="m9 12 5 4-5 4" stroke-width="2.2"/><path class="caret" d="M17 20h6" stroke-width="2.2"/>'''),
+        ("vscode", "VS Code", "#dbe8ed", "#25566c", '''
+         <path d="m5 10 3-2 6 5 9-7 4 2v16l-4 2-9-7-6 5-3-2 6-6Z" fill="currentColor" stroke="none"/>
+         <path d="m17 16 5-4v8Z" fill="#dbe8ed" stroke="none"/>'''),
+    ]
+    effects = {
+        "gemini": ".glint { animation: brilho 6s ease-in-out infinite; } @keyframes brilho { 0%,38%,100% {opacity:1} 65% {opacity:.4} }",
+        "codex": ".caret { animation: cursor 3.4s ease-in-out infinite; } @keyframes cursor { 0%,32%,100% {opacity:1} 60%,76% {opacity:.3} }",
+    }
+    for slug, label, background, ink, symbol in stamps:
+        body = f'''<path d="M5 1h21l5 5v21l-4 4H5l-4-4V5Z" fill="{background}" stroke="{ink}" stroke-width="1.2"/>
+        <g color="{ink}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{symbol}</g>'''
+        save(f"selo-{slug}.svg", 32, 32, label, f"Selo ilustrado de {label}.", body, effects.get(slug, ""))
+
+
 def photo_card():
     photo = b64encode((ART / "shinjuku.jpg").read_bytes()).decode("ascii")
     body = f'''<defs><clipPath id="negative"><rect x="269" y="22" width="402" height="196" rx="2"/></clipPath></defs>
@@ -321,5 +352,6 @@ if __name__ == "__main__":
     cover(mobile=False)
     cover(mobile=True)
     buttons()
+    tool_stamps()
     photo_card()
     map_card()
