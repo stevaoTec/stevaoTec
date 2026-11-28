@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="360" height="213" viewBox="0 0 360 213" role="img" aria-labelledby="title desc">
+<title id="title">Mapa dos seis projetos de Estevão</title>
+<desc id="desc">Seis paradas para jogar, explorar o Japão, conhecer Lume, ver filmes, anime e fotografia.</desc>
+
+<rect x="1" y="1" width="358" height="211" rx="5" fill="#f1e7d2" stroke="#baa58b" stroke-width="2"/>
+      <path d="M23 172V26q0-10 10-10h138q10 0 10 10v146" fill="none" stroke="#ad8272" stroke-width="1.6" stroke-dasharray="4 4"/>
+      <circle cx="23" cy="42" r="5" fill="#af6952" stroke="#f1e7d2" stroke-width="2"/>
+          <text x="40" y="48" font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-weight="700" font-size="20" fill="#273d46">RPG-ON</text>
+          <text x="40" y="68" font-family="Arial,Liberation Sans,sans-serif" font-size="14.5" fill="#4a5553">Farol de Lumina</text><circle cx="181" cy="42" r="5" fill="#4a797a" stroke="#f1e7d2" stroke-width="2"/>
+          <text x="198" y="48" font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-weight="700" font-size="20" fill="#273d46">Japan</text>
+          <text x="198" y="68" font-family="Arial,Liberation Sans,sans-serif" font-size="14.5" fill="#4a5553">Atlas do Japão</text><circle cx="181" cy="107" r="5" fill="#ae8b63" stroke="#f1e7d2" stroke-width="2"/>
+          <text x="198" y="113" font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-weight="700" font-size="20" fill="#273d46">Lume</text>
+          <text x="198" y="133" font-family="Arial,Liberation Sans,sans-serif" font-size="14.5" fill="#4a5553">Direção de arte</text><circle cx="23" cy="107" r="5" fill="#7c715f" stroke="#f1e7d2" stroke-width="2"/>
+          <text x="40" y="113" font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-weight="700" font-size="20" fill="#273d46">Angélica</text>
+          <text x="40" y="133" font-family="Arial,Liberation Sans,sans-serif" font-size="14.5" fill="#4a5553">Cinema</text><circle cx="23" cy="172" r="5" fill="#857792" stroke="#f1e7d2" stroke-width="2"/>
+          <text x="40" y="178" font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-weight="700" font-size="20" fill="#273d46">Frieren</text>
+          <text x="40" y="198" font-family="Arial,Liberation Sans,sans-serif" font-size="14.5" fill="#4a5553">Anime</text><circle cx="181" cy="172" r="5" fill="#b57350" stroke="#f1e7d2" stroke-width="2"/>
+          <text x="198" y="178" font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-weight="700" font-size="20" fill="#273d46">Olhar Omega</text>
+          <text x="198" y="198" font-family="Arial,Liberation Sans,sans-serif" font-size="14.5" fill="#4a5553">Fotografia</text>
+</svg>

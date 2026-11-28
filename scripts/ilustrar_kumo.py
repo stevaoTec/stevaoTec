@@ -150,8 +150,8 @@ CHARACTER_MOTION = '''
 '''
 
 
-def wave_scene(width, height, mobile):
-    bitmap = b64encode((ART / "kanagawa.jpg").read_bytes()).decode("ascii")
+def wave_scene(width, height, mobile, image_file="kanagawa.jpg"):
+    bitmap = b64encode((ART / image_file).read_bytes()).decode("ascii")
     scale = .95 if mobile else 1.44
     cx = width * (.755 if mobile else .725)
     cy = height * .49

@@ -2,7 +2,7 @@
 <a name="estevão-silva"></a>
 
 <h1><a href="#kumo"><picture>
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/kumo-kanagawa-mobile.svg">
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/capa-de-bolso.svg">
   <img src="./assets/edicao/kumo-kanagawa.svg" width="100%" alt="Estevão Silva. Chame o Kumo, o robô-raposa com uma lanterna diante da Grande Onda de Kanagawa.">
 </picture></a></h1>
 
@@ -11,26 +11,39 @@
 Gosto de colocar um pouco do que fotografo e do que jogo nas interfaces que desenho. Por aqui, isso virou um farol em pixel art, um atlas do Japão e uma raposa mecânica que carrega uma câmera no bolso.
 
 **Web** · `React` `HTML5` `CSS3` `JavaScript` `Tailwind CSS`  
-**Mobile** · `React Native` &nbsp; **Linguagem** · `Python` &nbsp; **Banco de dados** · `SQL`
+**Mobile** · `React Native`  
+**Linguagem** · `Python`  
+**Banco de dados** · `SQL`
 
 <p>
-  <strong>IAs que domino</strong> &nbsp;
-  <a href="https://gemini.google.com/"><img src="./assets/edicao/selo-gemini.svg" alt="" width="23" height="23" align="middle">&nbsp;Gemini</a> &nbsp;
-  <a href="https://chatgpt.com/"><img src="./assets/edicao/selo-chatgpt.svg" alt="" width="23" height="23" align="middle">&nbsp;ChatGPT</a> &nbsp;
-  <a href="https://claude.com/"><img src="./assets/edicao/selo-claude.svg" alt="" width="23" height="23" align="middle">&nbsp;Claude</a>
-  <br>
-  <strong>IDEs que uso</strong> &nbsp;
-  <a href="https://antigravity.google/"><img src="./assets/edicao/selo-antigravity.svg" alt="" width="23" height="23" align="middle">&nbsp;Antigravity&nbsp;IDE</a> &nbsp;
-  <a href="https://developers.openai.com/codex/ide/"><img src="./assets/edicao/selo-codex.svg" alt="" width="23" height="23" align="middle">&nbsp;Codex&nbsp;IDE</a> &nbsp;
-  <a href="https://code.visualstudio.com/"><img src="./assets/edicao/selo-vscode.svg" alt="" width="23" height="23" align="middle">&nbsp;VS&nbsp;Code</a>
+  <strong>IAs que domino</strong><br>
+  <a href="https://gemini.google.com/"><img src="./assets/edicao/selo-gemini.svg" alt="" width="26" height="26" align="middle">&nbsp;Gemini</a> &nbsp;
+  <a href="https://chatgpt.com/"><img src="./assets/edicao/selo-chatgpt.svg" alt="" width="26" height="26" align="middle">&nbsp;ChatGPT</a> &nbsp;
+  <a href="https://claude.com/"><img src="./assets/edicao/selo-claude.svg" alt="" width="26" height="26" align="middle">&nbsp;Claude</a>
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><img src="./assets/edicao/bilhete-linkedin.svg" width="158" height="46" alt="LinkedIn de Estevão Silva"></a>
-  <a href="https://www.instagram.com/stevin_yo/"><img src="./assets/edicao/bilhete-instagram.svg" width="158" height="46" alt="Instagram de Estevão, @stevin_yo"></a>
+  <strong>IDEs que uso</strong><br>
+  <a href="https://antigravity.google/"><img src="./assets/edicao/selo-antigravity.svg" alt="" width="26" height="26" align="middle">&nbsp;Antigravity&nbsp;IDE</a> &nbsp;
+  <a href="https://developers.openai.com/codex/ide/"><img src="./assets/edicao/selo-codex.svg" alt="" width="26" height="26" align="middle">&nbsp;Codex&nbsp;IDE</a> &nbsp;
+  <a href="https://code.visualstudio.com/"><img src="./assets/edicao/selo-vscode.svg" alt="" width="26" height="26" align="middle">&nbsp;VS&nbsp;Code</a>
 </p>
 
-**[Ver projetos](#projetos)** · [Chamar o Kumo](#kumo) · [Sobre mim](#sobre-mim) · [Atividade](#atividade) · [Contato](#contato)
+<p>
+  <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><picture>
+    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-linkedin-inteiro.svg">
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-linkedin-curto.svg">
+    <img src="./assets/edicao/bilhete-linkedin.svg" alt="LinkedIn de Estevão Silva">
+  </picture></a>
+  <a href="https://www.instagram.com/stevin_yo/"><picture>
+    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-instagram-inteiro.svg">
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-instagram-curto.svg">
+    <img src="./assets/edicao/bilhete-instagram.svg" alt="Instagram de Estevão, @stevin_yo">
+  </picture></a>
+</p>
+
+**[Ver projetos](#projetos)** · **[Chamar o Kumo](#kumo)**  
+[Sobre mim](#sobre-mim) · [Atividade](#atividade) · [Contato](#contato)
 
 <a name="kumo"></a>
 <a name="no-bolso-do-kumo"></a>
@@ -40,9 +53,12 @@ Gosto de colocar um pouco do que fotografo e do que jogo nas interfaces que dese
 Kumo ergue a lanterna quando um vaga-lume se aproxima. Abra um dos bilhetes e ele indica o caminho.
 
 <details>
-<summary><strong>Quero jogar. Cadê o mapa?</strong></summary>
+<summary><picture><img src="./assets/edicao/rota-mapa.svg" width="32" height="44" align="middle" alt=""></picture> <strong>Jogar em Lumina</strong></summary>
 
-<a href="https://rpg-on.vercel.app"><img src="./assets/edicao/mapa-do-farol.svg" width="580" alt="Um marcador em forma de raposa percorre a trilha pontilhada até o farol de Lumina."></a>
+<a href="https://rpg-on.vercel.app"><picture>
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/trilha-de-bolso.svg">
+  <img src="./assets/edicao/mapa-do-farol.svg" width="580" alt="Um marcador em forma de raposa percorre a trilha pontilhada até o farol de Lumina.">
+</picture></a>
 
 “Leva meu mapa. Quando avistar o farol, já está em Lumina.”
 
@@ -51,9 +67,12 @@ Kumo ergue a lanterna quando um vaga-lume se aproxima. Abra um dos bilhetes e el
 </details>
 
 <details>
-<summary><strong>Hoje eu quero fotografar. Aonde você me leva?</strong></summary>
+<summary><picture><img src="./assets/edicao/rota-camera.svg" width="32" height="44" align="middle" alt=""></picture> <strong>Fotografar em Tóquio</strong></summary>
 
-<a href="https://japan-six-coral.vercel.app/"><img src="./assets/edicao/postal-toquio.svg" width="580" alt="Kumo fecha um olho atrás da câmera. O postal mostra os letreiros de Shinjuku e o portão vermelho de Kabukichō, em Tóquio."></a>
+<a href="https://japan-six-coral.vercel.app/"><picture>
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/postal-de-bolso.svg">
+  <img src="./assets/edicao/postal-toquio.svg" width="580" alt="Kumo fecha um olho atrás da câmera. O postal mostra os letreiros de Shinjuku e o portão vermelho de Kabukichō, em Tóquio.">
+</picture></a>
 
 “Shinjuku depois que escurece. Olha quantos vermelhos cabem numa foto só.”
 
@@ -64,7 +83,7 @@ Kumo ergue a lanterna quando um vaga-lume se aproxima. Abra um dos bilhetes e el
 </details>
 
 <details>
-<summary><strong>O que mudou no código, Kumo?</strong></summary>
+<summary><picture><img src="./assets/edicao/rota-codigo.svg" width="32" height="44" align="middle" alt=""></picture> <strong>O que mudou no código?</strong></summary>
 
 Todos os dias, Kumo compara o último commit público de **Japan · Yūgen** com o de **Lume Studio** e guarda aqui o mais recente.
 
@@ -82,7 +101,10 @@ Encontrei a revisão mais recente em **Lume Studio**, em 30/10/2026 às 15h23 (B
 
 ### RPG-ON · Lumina
 
-<a href="https://rpg-on.vercel.app"><img src="./assets/edicao/lumina.svg" width="100%" alt="Jogar RPG-ON. Um barco passa diante do farol de Lumina numa paisagem em pixel art."/></a>
+<a href="https://rpg-on.vercel.app"><picture>
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/lumina-de-bolso.svg">
+  <img src="./assets/edicao/lumina.svg" width="100%" alt="Jogar RPG-ON. Um barco passa diante do farol de Lumina numa paisagem em pixel art."/>
+</picture></a>
 
 Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à partida salva um lugar de destaque para quem quer voltar direto à aventura.
 
@@ -90,8 +112,14 @@ Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à pa
 
 <div align="center">
 
-<a href="https://japan-six-coral.vercel.app/"><img src="./assets/edicao/yugen.svg" width="392" alt="Entrar em Japan · Yūgen. Vista do pagode de Yasaka sobre os telhados de Kyoto."/></a>
-<a href="https://lume-studio-wheat.vercel.app/"><img src="./assets/edicao/lume.svg" width="392" alt="Visitar Lume Studio. O emblema prateado do estúdio recorta uma órbita de luz."/></a>
+<a href="https://japan-six-coral.vercel.app/"><picture>
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/yugen-de-bolso.svg">
+  <img src="./assets/edicao/yugen.svg" width="392" alt="Entrar em Japan · Yūgen. Vista do pagode de Yasaka sobre os telhados de Kyoto."/>
+</picture></a>
+<a href="https://lume-studio-wheat.vercel.app/"><picture>
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/lume-de-bolso.svg">
+  <img src="./assets/edicao/lume.svg" width="392" alt="Visitar Lume Studio. O emblema prateado do estúdio recorta uma órbita de luz."/>
+</picture></a>
 
 </div>
 
@@ -110,14 +138,24 @@ Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à pa
   <a href="https://olhar-omega.vercel.app"><img src="./assets/edicao/olhar-omega.svg" width="250" alt="Olhar Omega, portfólio de fotografia. Um diafragma de cobre gira dentro da objetiva."></a>
 </p>
 
-Em **[Angélica](https://angelica-bice.vercel.app)**, a realizadora escolhe e publica os filmes da vitrine. Em **[Frieren](https://frierenss.vercel.app)**, a galeria acompanha a atmosfera do anime. **[Olhar Omega](https://olhar-omega.vercel.app)** é o espaço que desenhei para a fotografia ocupar o primeiro plano.
+- **[Angélica](https://angelica-bice.vercel.app)**. A realizadora escolhe e publica os filmes da vitrine.
+- **[Frieren](https://frierenss.vercel.app)**. Uma galeria para percorrer o universo visual do anime.
+- **[Olhar Omega](https://olhar-omega.vercel.app)**. Um portfólio que coloca a fotografia em primeiro plano.
 
 <details>
-<summary>Desdobrar o mapa dos seis projetos</summary>
+<summary><picture><img src="./assets/edicao/rota-mapa.svg" width="32" height="44" align="middle" alt=""></picture> <strong>Abrir o mapa dos seis projetos</strong></summary>
 
-<img src="./assets/motion/atlas.svg" width="100%" alt="Mapa ilustrado com uma rota que liga os seis projetos."/>
+<picture>
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/atlas-de-bolso.svg">
+  <img src="./assets/motion/atlas.svg" width="100%" alt="Mapa ilustrado dos seis projetos. A lista de links fica logo abaixo.">
+</picture>
 
-[RPG-ON](https://rpg-on.vercel.app) · [Japan](https://japan-six-coral.vercel.app/) · [Lume Studio](https://lume-studio-wheat.vercel.app/) · [Angélica](https://angelica-bice.vercel.app) · [Frieren](https://frierenss.vercel.app) · [Olhar Omega](https://olhar-omega.vercel.app)
+- [Jogar RPG-ON](https://rpg-on.vercel.app)
+- [Explorar Japan · Yūgen](https://japan-six-coral.vercel.app/)
+- [Visitar Lume Studio](https://lume-studio-wheat.vercel.app/)
+- [Ver os filmes de Angélica](https://angelica-bice.vercel.app)
+- [Abrir a galeria de Frieren](https://frierenss.vercel.app)
+- [Ver Olhar Omega](https://olhar-omega.vercel.app)
 
 </details>
 
@@ -137,7 +175,7 @@ Uso o **Figma** para experimentar composições e o **Git** e o **GitHub** para 
 ## Atividade
 
 <picture>
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/contributions-mobile.svg">
+  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/contributions-mobile.svg">
   <img src="./assets/contributions.svg" width="100%" alt="Atividade de Estevão no GitHub. Em telas pequenas, o gráfico mostra o total de contribuições de cada mês recente.">
 </picture>
 
@@ -146,8 +184,16 @@ Uso o **Figma** para experimentar composições e o **Git** e o **GitHub** para 
 ## Contato
 
 <p>
-  <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><img src="./assets/edicao/bilhete-linkedin.svg" width="158" height="46" alt="Conversar com Estevão Silva pelo LinkedIn"></a>
-  <a href="https://www.instagram.com/stevin_yo/"><img src="./assets/edicao/bilhete-instagram.svg" width="158" height="46" alt="Me encontrar no Instagram, @stevin_yo"></a>
+  <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><picture>
+    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-linkedin-inteiro.svg">
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-linkedin-curto.svg">
+    <img src="./assets/edicao/bilhete-linkedin.svg" alt="Conversar com Estevão Silva pelo LinkedIn">
+  </picture></a>
+  <a href="https://www.instagram.com/stevin_yo/"><picture>
+    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-instagram-inteiro.svg">
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-instagram-curto.svg">
+    <img src="./assets/edicao/bilhete-instagram.svg" alt="Me encontrar no Instagram, @stevin_yo">
+  </picture></a>
 </p>
 
 <img src="./assets/edicao/assinatura.svg" width="100%" alt="Assinatura em vermelho com a raposa do perfil."/>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="title desc">
+<title id="title">RPG-ON, o farol de Lumina</title>
+<desc id="desc">Uma embarcação atravessa um braço do vale sob a luz do farol. O título fica abaixo da paisagem.</desc>
+
+<defs xmlns="http://www.w3.org/2000/svg">
+ <clipPath id="print"><rect x="1" y="1" width="1118" height="286" rx="6" /></clipPath>
+ <linearGradient id="sky" x2="0" y2="100%"><stop stop-color="#20232c" /><stop offset="1" stop-color="#53404a" /></linearGradient>
+ <linearGradient id="beam"><stop stop-color="#ffe5ab" /><stop offset="1" stop-color="#ffe5ab" stop-opacity="0" /></linearGradient>
+ <pattern id="water-lines" width="19" height="11" patternUnits="userSpaceOnUse">
+   <path d="M0 7h9" stroke="#9da7a8" opacity=".13" stroke-width="1.2" />
+ </pattern>
+</defs>
+<style xmlns="http://www.w3.org/2000/svg">@media (prefers-reduced-motion: no-preference) {
+    .lantern { animation: light 6.5s ease-in-out infinite; }
+    @keyframes light { 0%,100% { opacity: .21; } 50% { opacity: .53; } }
+    .boat { animation: sail 14s ease-in-out infinite; }
+    .wake { animation: wake 7s ease-in-out infinite; }
+    @keyframes sail {
+      0%,100% { transform: translate(0,0); }
+      28% { transform: translate(11px,-1.5px); }
+      60% { transform: translate(28px,0); }
+      80% { transform: translate(13px,1px); }
+    }
+    @keyframes wake { 0%,100% { opacity:.3; } 50% { opacity:.72; } }
+    }</style>
+
+      <rect x="1" y="1" width="358" height="238" rx="5" fill="#26343e" stroke="#a98c78" stroke-width="2"/>
+      <defs><clipPath id="janela"><rect x="8" y="8" width="344" height="160"/></clipPath></defs>
+      <g clip-path="url(#janela)"><svg x="8" y="8" width="344" height="160" viewBox="635 35 471 219" overflow="hidden" preserveAspectRatio="xMidYMid slice"><g xmlns="http://www.w3.org/2000/svg" clip-path="url(#print)">
+  <rect width="1120" height="288" fill="url(#sky)" />
+  <rect x="748" y="37" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="823" y="45" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="1063" y="49" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="628" y="97" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="698" y="81" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="253" y="97" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="803" y="81" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="428" y="101" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="693" y="77" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="583" y="53" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="878" y="97" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="108" y="53" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="543" y="53" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="678" y="77" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="83" y="109" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="793" y="109" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="883" y="69" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="1058" y="49" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="423" y="85" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="993" y="101" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="328" y="29" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="88" y="57" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="378" y="41" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="98" y="109" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="483" y="29" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="853" y="57" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="1003" y="45" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="673" y="49" width="2" height="2" fill="#ffd9aa" opacity="0.22" /><rect x="423" y="17" width="3" height="3" fill="#ffd9aa" opacity="0.56" /><rect x="468" y="81" width="3" height="3" fill="#ffd9aa" opacity="0.56" /><rect x="858" y="53" width="3" height="3" fill="#ffd9aa" opacity="0.56" /><rect x="728" y="65" width="3" height="3" fill="#ffd9aa" opacity="0.56" /><rect x="513" y="37" width="3" height="3" fill="#ffd9aa" opacity="0.56" /><rect x="893" y="29" width="3" height="3" fill="#ffd9aa" opacity="0.56" /><rect x="58" y="61" width="3" height="3" fill="#ffd9aa" opacity="0.56" /><rect x="818" y="109" width="3" height="3" fill="#ffd9aa" opacity="0.56" /><rect x="888" y="85" width="3" height="3" fill="#ffd9aa" opacity="0.56" /><rect x="173" y="25" width="3" height="3" fill="#ffd9aa" opacity="0.56" /><rect x="208" y="25" width="4" height="4" fill="#ffd9aa" opacity="0.62" /><rect x="168" y="57" width="4" height="4" fill="#ffd9aa" opacity="0.62" /><rect x="18" y="21" width="4" height="4" fill="#ffd9aa" opacity="0.62" />
+  <path d="M454 26h64v8h14v13h8v35h-8v13h-14v8h-64v-8h-13V82h-8V47h8V34h13Z" fill="#c95c4c" transform="translate(296 22) scale(.83)" />
+  <path d="M438 54h81m-85 10h54m18 14h31" stroke="#f9ad80" stroke-width="2" opacity=".6" transform="translate(296 22) scale(.83)" />
+  <path d="M0 157h58v-13h42v-13h40v-17h42v-12h52v11h35v12h61v13h56v-13h45v-16h33v-13h47v11h49v18h40v-18h64v-15h53v12h36v16h70v13h48v-25h70v-10h32v12h47v19h52v8h95v153H0Z" fill="#3d414b" />
+  <path d="M0 183h50v-13h69v-9h46v-14h58v-14h33v16h48v9h54v14h103v-8h47v-10h30v-14h36v14h54v13h87v-11h105v-21h35v10h66v15h69v-14h59v-9h71v102H0Z" fill="#30343e" />
+  <rect x="0" y="196" width="1120" height="92" fill="#283641" />
+  <rect x="0" y="196" width="1120" height="92" fill="url(#water-lines)" />
+  <g stroke="#e4a084" stroke-width="2" stroke-linecap="square"><path d="M252 211h47" opacity="0.21" /><path d="M305 224h31" opacity="0.19" /><path d="M371 247h46" opacity="0.48" /><path d="M479 220h70" opacity="0.21" /><path d="M447 234h56" opacity="0.37" /><path d="M561 257h83" opacity="0.52" /><path d="M670 243h50" opacity="0.31" /><path d="M571 214h61" opacity="0.27" /><path d="M604 230h72" opacity="0.44" /><path d="M687 262h47" opacity="0.22" /><path d="M921 248h41" opacity="0.22" /><path d="M72 236h66" opacity="0.27" /><path d="M94 254h55" opacity="0.23" /><path d="M189 256h49" opacity="0.38" /><path d="M724 223h48" opacity="0.25" /></g>
+  <path d="M729 197h41v-9h47v-19h43v-12h63v9h66v14h65v17h66v91H679v-28h25v-24h25Z" fill="#1c2d34" />
+  <path d="M697 257h71v-12h60v-14h48v-10h80v-17h95v-12h69v96H697Z" fill="#17252d" />
+  <path d="M901 162l-1-84h27l8 96h-34Z" fill="#111f29" />
+  <path d="M904 160h29l-5-73h-18Z" fill="#e4bb98" />
+  <path d="M906 143h25l-1-14h-23Zm2-31h21l-1-12h-19Z" fill="#986158" />
+  <path d="M895 92h46v-6h-46Zm7-29h33v23h-33Z" fill="#252832" />
+  <path d="M909 68h20v14h-20Z" fill="#ffe2a5" />
+  <path d="M899 63h39v-4h-7v-5h-7v-5h-11v5h-7v5h-7Z" fill="#1c2b33" />
+  <path class="lantern" d="M926 69 1077 49v49L926 80Z" fill="url(#beam)" opacity=".21" />
+  <g fill="#d6ab82">
+   <path d="M806 184h6v8h-6Zm15-9h5v8h-5Zm156 9h6v8h-6Zm29 13h5v7h-5Z" />
+   <path d="M1072 208h5v7h-5Zm-332 20h6v8h-6Z" />
+  </g>
+  <rect x="15" y="15" width="1090" height="258" fill="none" stroke="#e9c8a5" stroke-opacity=".28" />
+  <path d="M15 35V15h22m1046 0h22v20M15 252v21h22m1046 0h22v-21" fill="none" stroke="#f0ccaa" stroke-opacity=".72" />
+  <text x="43" y="211" font-family="Georgia,DejaVu Serif,serif" font-weight="700" font-size="74" fill="#f1e9d6">Lumina</text>
+  <text x="46" y="241" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="18" letter-spacing="3.0" fill="#edba91">RPG-ON</text>
+<g transform="translate(390 -6)"><g class="boat">
+    <path class="wake" d="M324 243h17m6 3h19m-42 1h8" stroke="#c3a59b" stroke-width="1.2" opacity=".4" />
+    <path d="M337 235h42l-7 7h-27Z" fill="#181f29" />
+    <path d="M354 216v18m0-16 14 11h-14" fill="#e1b7a3" stroke="#e1b7a3" stroke-width="1" />
+  </g>
+  </g></g>
+</svg></g>
+      <text x="13" y="190" font-family="Consolas,Liberation Mono,monospace" font-size="15" letter-spacing=".8" fill="#ebc197">RPG-ON</text>
+      <text x="11" y="226" font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-size="33" font-weight="700" fill="#f6e9ce">Lumina</text>
+      <circle cx="329" cy="209" r="13" fill="none" stroke="#ebc197"/>
+      <path d="m324 214 10-10m-8 0h8v8" fill="none" stroke="#ebc197" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

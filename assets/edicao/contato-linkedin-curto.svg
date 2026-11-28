@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="140" height="48" viewBox="0 0 140 48" role="img" aria-labelledby="title desc">
+<title id="title">LinkedIn</title>
+<desc id="desc">Estevão Silva</desc>
+
+<path d="M7 1h126l6 6v12.0q-6 5 0 10V41l-6 6H7l-6-6V7Z" fill="#294752" stroke="#c5b48c" stroke-width="1.6"/>
+              <path d="M4 8v32" stroke="#c5b48c" stroke-width="2.3"/>
+              <g transform="translate(8 12) scale(0.82)" fill="none" stroke="#fff3df"><rect xmlns="http://www.w3.org/2000/svg" width="24" height="24" rx="3.8" stroke-width="1.7" />
+      <circle xmlns="http://www.w3.org/2000/svg" cx="6.5" cy="6.6" r="1.5" fill="currentColor" color="#fff3df" stroke="none" />
+      <path xmlns="http://www.w3.org/2000/svg" d="M6.5 10v8m5-8v8m0-4.7q0-4 3.4-4 3.4 0 3.4 3.8V18" stroke-width="2.8" stroke-linecap="round" /></g>
+              <text x="36" y="21" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="700" fill="#fff3df">LinkedIn</text>
+              <text x="36" y="39" font-family="Arial,Liberation Sans,sans-serif" font-size="13" fill="#fff3df">Estevão Silva</text>
+              
+</svg>

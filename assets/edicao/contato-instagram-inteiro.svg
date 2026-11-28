@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="272" height="58" viewBox="0 0 272 58" role="img" aria-labelledby="title desc">
+<title id="title">Instagram</title>
+<desc id="desc">@stevin_yo</desc>
+
+<path d="M7 1h258l6 6v17.0q-6 5 0 10V51l-6 6H7l-6-6V7Z" fill="#f4e8d0" stroke="#b27d66" stroke-width="1.6"/>
+              <path d="M4 8v42" stroke="#b27d66" stroke-width="2.3"/>
+              <g transform="translate(15 16) scale(1)" fill="none" stroke="#702e30"><rect xmlns="http://www.w3.org/2000/svg" x=".8" y=".8" width="22.4" height="22.4" rx="6.1" stroke-width="2.2" />
+      <circle xmlns="http://www.w3.org/2000/svg" cx="12" cy="12" r="5.2" stroke-width="2.1" />
+      <circle xmlns="http://www.w3.org/2000/svg" cx="18.2" cy="5.9" r="1.45" fill="#702e30" stroke="none" /></g>
+              <text x="51" y="25" font-family="Arial,Liberation Sans,sans-serif" font-size="20" font-weight="700" fill="#702e30">Instagram</text>
+              <text x="51" y="43" font-family="Arial,Liberation Sans,sans-serif" font-size="15" fill="#702e30">@stevin_yo</text>
+              <path d="M228 5v48" stroke="#b27d66" stroke-dasharray="2 3"/>
+              <circle cx="248" cy="29.0" r="11.5" fill="none" stroke="#b27d66"/>
+              <path d="m244 33.0 8-8m-7 0h7v7" fill="none" stroke="#702e30" stroke-linecap="round" stroke-width="1.8"/>
+</svg>

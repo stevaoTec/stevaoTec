@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="32" height="44" viewBox="0 0 32 44" role="img" aria-labelledby="title desc">
+<title id="title">Câmera</title>
+<desc id="desc">Câmera</desc>
+
+<circle cx="16" cy="22" r="13.5" fill="#efe4cf" stroke="#ac8b72"/>
+      <g transform="translate(4 10)" fill="none" stroke="#384e54" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3Z"/><circle cx="12" cy="13" r="3.3"/></g>
+</svg>

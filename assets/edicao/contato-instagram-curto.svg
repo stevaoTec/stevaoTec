@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="140" height="48" viewBox="0 0 140 48" role="img" aria-labelledby="title desc">
+<title id="title">Instagram</title>
+<desc id="desc">@stevin_yo</desc>
+
+<path d="M7 1h126l6 6v12.0q-6 5 0 10V41l-6 6H7l-6-6V7Z" fill="#f4e8d0" stroke="#b27d66" stroke-width="1.6"/>
+              <path d="M4 8v32" stroke="#b27d66" stroke-width="2.3"/>
+              <g transform="translate(8 12) scale(0.82)" fill="none" stroke="#702e30"><rect xmlns="http://www.w3.org/2000/svg" x=".8" y=".8" width="22.4" height="22.4" rx="6.1" stroke-width="2.2" />
+      <circle xmlns="http://www.w3.org/2000/svg" cx="12" cy="12" r="5.2" stroke-width="2.1" />
+      <circle xmlns="http://www.w3.org/2000/svg" cx="18.2" cy="5.9" r="1.45" fill="#702e30" stroke="none" /></g>
+              <text x="36" y="21" font-family="Arial,Liberation Sans,sans-serif" font-size="17" font-weight="700" fill="#702e30">Instagram</text>
+              <text x="36" y="39" font-family="Arial,Liberation Sans,sans-serif" font-size="13" fill="#702e30">@stevin_yo</text>
+              
+</svg>
