@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="408" height="229" viewBox="0 0 408 229" role="img" aria-labelledby="title desc">
 <title id="title">Contribuições por mês no GitHub</title>
-<desc id="desc">01/09/2026 a 28/11/2026. Setembro de 2026, 2 contribuições. Outubro de 2026, 46 contribuições. Novembro de 2026, 84 contribuições.</desc>
+<desc id="desc">01/09/2026 a 28/11/2026. Setembro de 2026, 2 contribuições. Outubro de 2026, 46 contribuições. Novembro de 2026, 88 contribuições.</desc>
 <style>@media (prefers-reduced-motion: no-preference) {
   .bar { transform-origin:128px 0; animation:ink .8s ease-out both; }
   @keyframes ink { from { transform:scaleX(.05) } to { transform:scaleX(1) } }
@@ -18,19 +18,19 @@
   <title>Setembro de 2026, 2 contribuições</title>
   <text x="18" y="114" fill="#f5e9d4" font-family="Arial,sans-serif" font-size="18">Setembro</text>
   <rect x="128" y="103" width="178" height="11" rx="5.5" fill="#52464a"/>
-  <rect class="bar" x="128" y="103" width="4.24" height="11" rx="5.5" fill="#e99d80"/>
+  <rect class="bar" x="128" y="103" width="4.05" height="11" rx="5.5" fill="#e99d80"/>
   <text x="388" y="115" text-anchor="end" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#fff1d7">2</text>
 </g><g>
   <title>Outubro de 2026, 46 contribuições</title>
   <text x="18" y="158" fill="#f5e9d4" font-family="Arial,sans-serif" font-size="18">Outubro</text>
   <rect x="128" y="147" width="178" height="11" rx="5.5" fill="#52464a"/>
-  <rect class="bar" x="128" y="147" width="97.48" height="11" rx="5.5" fill="#e99d80"/>
+  <rect class="bar" x="128" y="147" width="93.05" height="11" rx="5.5" fill="#e99d80"/>
   <text x="388" y="159" text-anchor="end" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#fff1d7">46</text>
 </g><g>
-  <title>Novembro de 2026, 84 contribuições</title>
+  <title>Novembro de 2026, 88 contribuições</title>
   <text x="18" y="202" fill="#f5e9d4" font-family="Arial,sans-serif" font-size="18">Novembro</text>
   <rect x="128" y="191" width="178" height="11" rx="5.5" fill="#52464a"/>
   <rect class="bar" x="128" y="191" width="178.00" height="11" rx="5.5" fill="#e99d80"/>
-  <text x="388" y="203" text-anchor="end" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#fff1d7">84</text>
+  <text x="388" y="203" text-anchor="end" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#fff1d7">88</text>
 </g>
 </svg>
