@@ -2,13 +2,13 @@
 <a name="estevão-silva"></a>
 
 <h1><a href="#kumo"><picture>
-  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/kumo-correio-mobile.svg">
-  <img src="./assets/edicao/kumo-correio.svg" width="100%" alt="Estevão Silva. Conheça Kumo, o robô-raposa que acena para uma dobradura.">
+  <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/kumo-kanagawa-mobile.svg">
+  <img src="./assets/edicao/kumo-kanagawa.svg" width="100%" alt="Estevão Silva. Chame o Kumo, o robô-raposa com uma lanterna diante da Grande Onda de Kanagawa.">
 </picture></a></h1>
 
 **Desenvolvedor criativo · Web, mobile, UI/UX e jogos**
 
-Faço sites, apps e jogos. Da fotografia, trago o cuidado com o que entra no quadro. Dos RPGs, a vontade de deixar alguma coisa para quem gosta de explorar.
+Gosto de colocar um pouco do que fotografo e do que jogo nas interfaces que desenho. Por aqui, isso virou um farol em pixel art, um atlas do Japão e uma raposa mecânica que carrega uma câmera no bolso.
 
 **Web** · `React` `HTML5` `CSS3` `JavaScript` `Tailwind CSS`  
 **Mobile** · `React Native` &nbsp; **Linguagem** · `Python` &nbsp; **Banco de dados** · `SQL`
@@ -26,11 +26,55 @@ Faço sites, apps e jogos. Da fotografia, trago o cuidado com o que entra no qua
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><img src="./assets/edicao/linkedin.svg" width="156" height="47" alt="LinkedIn de Estevão Silva"></a>
-  <a href="https://www.instagram.com/stevin_yo/"><img src="./assets/edicao/instagram.svg" width="156" height="47" alt="Instagram de Estevão, @stevin_yo"></a>
+  <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><img src="./assets/edicao/bilhete-linkedin.svg" width="158" height="46" alt="LinkedIn de Estevão Silva"></a>
+  <a href="https://www.instagram.com/stevin_yo/"><img src="./assets/edicao/bilhete-instagram.svg" width="158" height="46" alt="Instagram de Estevão, @stevin_yo"></a>
 </p>
 
-**[Ver projetos](#projetos)** · [Chamar o Kumo](#kumo) · [Sobre mim](#sobre-mim) · [Atividade](#atividade)
+**[Ver projetos](#projetos)** · [Chamar o Kumo](#kumo) · [Sobre mim](#sobre-mim) · [Atividade](#atividade) · [Contato](#contato)
+
+<a name="kumo"></a>
+<a name="no-bolso-do-kumo"></a>
+
+## Por onde vamos, Kumo?
+
+Kumo ergue a lanterna quando um vaga-lume se aproxima. Abra um dos bilhetes e ele indica o caminho.
+
+<details>
+<summary><strong>Quero jogar. Cadê o mapa?</strong></summary>
+
+<a href="https://rpg-on.vercel.app"><img src="./assets/edicao/mapa-do-farol.svg" width="580" alt="Um marcador em forma de raposa percorre a trilha pontilhada até o farol de Lumina."></a>
+
+“Leva meu mapa. Quando avistar o farol, já está em Lumina.”
+
+**[Entrar em RPG-ON](https://rpg-on.vercel.app)** · Dá para explorar o vale pelo teclado ou pelo toque.
+
+</details>
+
+<details>
+<summary><strong>Hoje eu quero fotografar. Aonde você me leva?</strong></summary>
+
+<a href="https://japan-six-coral.vercel.app/"><img src="./assets/edicao/postal-toquio.svg" width="580" alt="Kumo fecha um olho atrás da câmera. O postal mostra os letreiros de Shinjuku e o portão vermelho de Kabukichō, em Tóquio."></a>
+
+“Shinjuku depois que escurece. Olha quantos vermelhos cabem numa foto só.”
+
+**[Explorar o Japão em Yūgen](https://japan-six-coral.vercel.app/)** · [Ver o portfólio de fotografia Olhar Omega](https://olhar-omega.vercel.app)
+
+<sub>Foto de Basile Morin, CC BY-SA 4.0. [Créditos do postal](./assets/edicao/creditos.md)</sub>
+
+</details>
+
+<details>
+<summary><strong>O que mudou no código, Kumo?</strong></summary>
+
+Todos os dias, Kumo compara o último commit público de **Japan · Yūgen** com o de **Lume Studio** e guarda aqui o mais recente.
+
+<!-- kumo:correio:inicio -->
+
+Encontrei a revisão mais recente em **Lume Studio**, em 30/10/2026 às 15h23 (Brasília). [Ver o que mudou](https://github.com/stevaoTec/lume-studio/commit/9b271bc59719ddcf28de89a99a79eaff4c887179)
+
+<!-- kumo:correio:fim -->
+
+</details>
 
 <a name="mundos-que-estou-criando"></a>
 
@@ -38,71 +82,53 @@ Faço sites, apps e jogos. Da fotografia, trago o cuidado com o que entra no qua
 
 ### RPG-ON · Lumina
 
-<a href="https://rpg-on.vercel.app"><img src="./assets/edicao/lumina.svg" width="100%" alt="Jogar RPG-ON. Ilustração em pixel art do farol de Lumina à beira do vale."/></a>
+<a href="https://rpg-on.vercel.app"><img src="./assets/edicao/lumina.svg" width="100%" alt="Jogar RPG-ON. Um barco passa diante do farol de Lumina numa paisagem em pixel art."/></a>
 
-Em Lumina, você explora o vale e restaura seus faróis. Dei destaque à partida salva na abertura para quem quer voltar direto à aventura. Dá para jogar com teclado ou toque.
+Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à partida salva um lugar de destaque para quem quer voltar direto à aventura.
 
 **[Jogar RPG-ON](https://rpg-on.vercel.app)**
 
 <div align="center">
 
-<a href="https://github.com/stevaoTec/japan"><img src="./assets/edicao/yugen.svg" width="392" alt="Abrir Japan · Yūgen. Fotografia do pagode de Yasaka, em Kyoto."/></a>
-<a href="https://github.com/stevaoTec/lume-studio"><img src="./assets/edicao/lume.svg" width="392" alt="Abrir Lume Studio. O emblema original do projeto sobre uma composição de luz."/></a>
+<a href="https://japan-six-coral.vercel.app/"><img src="./assets/edicao/yugen.svg" width="392" alt="Entrar em Japan · Yūgen. Vista do pagode de Yasaka sobre os telhados de Kyoto."/></a>
+<a href="https://lume-studio-wheat.vercel.app/"><img src="./assets/edicao/lume.svg" width="392" alt="Visitar Lume Studio. O emblema prateado do estúdio recorta uma órbita de luz."/></a>
 
 </div>
 
-- **[Japan · Yūgen](https://github.com/stevaoTec/japan)** reúne história, cidades e cultura japonesa. O atlas pesquisável ajuda a encontrar temas, e o caderno guarda favoritos e anotações.
-- **[Lume Studio](https://github.com/stevaoTec/lume-studio)** é um estudo de direção de arte para um estúdio digital, com uma escultura interativa e dois acabamentos, prata e obsidiana.
+- **[Japan · Yūgen](https://japan-six-coral.vercel.app/)**. Um atlas para passear por cidades, arte e história do Japão. Dá para guardar favoritos e escrever no próprio caderno. [Abrir o código de Japan](https://github.com/stevaoTec/japan)
+- **[Lume Studio](https://lume-studio-wheat.vercel.app/)**. Um estudo de luz e direção de arte. Na escultura interativa, dá para alternar entre prata e obsidiana. [Abrir o código de Lume](https://github.com/stevaoTec/lume-studio)
 
-<sub>Fotografia de Kyoto por [Josep M. Gracia](./assets/edicao/creditos.md), CC BY-SA 4.0.</sub>
+<sub>Foto de Kyoto por Josep M. Gracia, CC BY-SA 4.0. [Créditos da fotografia](./assets/edicao/creditos.md)</sub>
 
-### Mais trabalhos
+<a name="mais-trabalhos"></a>
 
-- **[Angélica](https://angelica-bice.vercel.app)** — portfólio de filmes com um painel para organizar a vitrine, preparar rascunhos e publicar.
-- **[Frieren](https://frierenss.vercel.app)** — galeria inspirada no anime, com foco nas imagens e na atmosfera da série.
-- **[Olhar Omega](https://olhar-omega.vercel.app)** — portfólio de fotografia pensado para explorar o trabalho pelas imagens.
+### Cinema, anime e fotografia
+
+<p align="center">
+  <a href="https://angelica-bice.vercel.app"><img src="./assets/edicao/angelica-filme.svg" width="250" alt="Angélica, portfólio de filmes. Três fotogramas mostram o sol atravessando uma paisagem."></a>
+  <a href="https://frierenss.vercel.app"><img src="./assets/edicao/frieren-travessia.svg" width="250" alt="Frieren, galeria de anime. Duas aves cruzam um vale enluarado de flores lilases."></a>
+  <a href="https://olhar-omega.vercel.app"><img src="./assets/edicao/olhar-omega.svg" width="250" alt="Olhar Omega, portfólio de fotografia. Um diafragma de cobre gira dentro da objetiva."></a>
+</p>
+
+Em **[Angélica](https://angelica-bice.vercel.app)**, a realizadora escolhe e publica os filmes da vitrine. Em **[Frieren](https://frierenss.vercel.app)**, a galeria acompanha a atmosfera do anime. **[Olhar Omega](https://olhar-omega.vercel.app)** é o espaço que desenhei para a fotografia ocupar o primeiro plano.
 
 <details>
-<summary>Ver o mapa dos seis projetos</summary>
+<summary>Desdobrar o mapa dos seis projetos</summary>
 
-<img src="./assets/motion/atlas.svg" width="100%" alt="Mapa ilustrado dos seis projetos, com uma rota ligando os destinos."/>
+<img src="./assets/motion/atlas.svg" width="100%" alt="Mapa ilustrado com uma rota que liga os seis projetos."/>
 
-[RPG-ON](https://rpg-on.vercel.app) · [Japan](https://github.com/stevaoTec/japan) · [Lume Studio](https://github.com/stevaoTec/lume-studio) · [Angélica](https://angelica-bice.vercel.app) · [Frieren](https://frierenss.vercel.app) · [Olhar Omega](https://olhar-omega.vercel.app)
+[RPG-ON](https://rpg-on.vercel.app) · [Japan](https://japan-six-coral.vercel.app/) · [Lume Studio](https://lume-studio-wheat.vercel.app/) · [Angélica](https://angelica-bice.vercel.app) · [Frieren](https://frierenss.vercel.app) · [Olhar Omega](https://olhar-omega.vercel.app)
 
 </details>
 
 [Ver todos os repositórios](https://github.com/stevaoTec?tab=repositories)
-
-<a name="kumo"></a>
-
-## No bolso do Kumo
-
-O robô-raposa da capa tem um fraco por luzes. Com uma câmera na mão, ele vai atrás dos letreiros de Tóquio. Com um mapa, procura o farol de Lumina. Escolha o que entregar a ele.
-
-<details>
-<summary><strong>Entregar a câmera ao Kumo</strong></summary>
-
-<a href="https://github.com/stevaoTec/japan"><img src="./assets/edicao/postal-toquio.svg" width="580" alt="Kumo segura sua câmera. No visor, o portão vermelho de Kabukichō entre os letreiros de Shinjuku, em Tóquio."></a>
-
-**[Explorar o atlas Japan](https://github.com/stevaoTec/japan)** · Fotografia de [Basile Morin](./assets/edicao/creditos.md), CC BY-SA 4.0.
-
-</details>
-
-<details>
-<summary><strong>Entregar o mapa de Lumina</strong></summary>
-
-<a href="https://rpg-on.vercel.app"><img src="./assets/edicao/mapa-do-farol.svg" width="580" alt="Croqui do litoral de Lumina com o marcador de raposa seguindo a trilha até o farol."></a>
-
-**[Jogar RPG-ON](https://rpg-on.vercel.app)**
-
-</details>
 
 <a name="a-jornada"></a>
 <a name="o-dojo"></a>
 
 ## Sobre mim
 
-Estudo Desenvolvimento de Sistemas. Gosto de começar pela primeira ação de quem chega ao projeto. Num portfólio de filmes, é dar o play. Num jogo, é entrar na história ou retomar de onde parou. Depois eu desenho e ajusto a interface em torno dessa ação.
+Sou o Estevão e estudo Desenvolvimento de Sistemas. Antes de abrir o editor, gosto de pensar na primeira ação de quem vai usar o projeto. Em Angélica, é escolher um filme e dar o play. Em Lumina, é reencontrar a partida de ontem. Essas duas telas pedem desenhos bem diferentes.
 
 Uso o **Figma** para experimentar composições e o **Git** e o **GitHub** para acompanhar o que muda entre uma versão e outra.
 
@@ -120,10 +146,10 @@ Uso o **Figma** para experimentar composições e o **Git** e o **GitHub** para 
 ## Contato
 
 <p>
-  <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><img src="./assets/edicao/linkedin.svg" width="156" height="47" alt="Conversar com Estevão Silva pelo LinkedIn"></a>
-  <a href="https://www.instagram.com/stevin_yo/"><img src="./assets/edicao/instagram.svg" width="156" height="47" alt="Me encontrar no Instagram, @stevin_yo"></a>
+  <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><img src="./assets/edicao/bilhete-linkedin.svg" width="158" height="46" alt="Conversar com Estevão Silva pelo LinkedIn"></a>
+  <a href="https://www.instagram.com/stevin_yo/"><img src="./assets/edicao/bilhete-instagram.svg" width="158" height="46" alt="Me encontrar no Instagram, @stevin_yo"></a>
 </p>
 
 <img src="./assets/edicao/assinatura.svg" width="100%" alt="Assinatura em vermelho com a raposa do perfil."/>
 
-[Voltar ao início](#inicio)
+[Voltar ao início](#inicio) · [Créditos da gravura de Hokusai e das fotografias](./assets/edicao/creditos.md)

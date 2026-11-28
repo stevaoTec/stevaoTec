@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="310" height="170" viewBox="0 0 310 170" role="img" aria-labelledby="title desc">
+<title id="title">Frieren</title>
+<desc id="desc">A lua nasce sobre um vale de flores lilases. Duas andorinhas passam acima das montanhas.</desc>
+<style>@media (prefers-reduced-motion: no-preference) {.swallows{animation:soar 13s ease-in-out infinite}@keyframes soar{0%,100%{transform:translate(0,0)}55%{transform:translate(13px,-5px)}}}</style>
+<rect x="1" y="1" width="308" height="168" rx="4" fill="#eae4e7" stroke="#746680" stroke-width="1.6"/>
+      <defs>
+        <clipPath id="land"><rect x="9" y="9" width="292" height="99"/></clipPath>
+        <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#494b6c"/><stop offset="1" stop-color="#afa5ac"/></linearGradient>
+        <g id="bell"><path d="M0 12q-4-15 3-31m-3 15q-11-5-9-11 7 3 8 8" fill="#435a53" stroke="#293e40" stroke-width="1.1"/>
+          <path d="m1-13 1-6 4-1 4 5-4 .2-1 2Zm-5 7 .3-6 3-2 5 4-3.6 1.2-1 2.3Z" fill="#baaacf"/>
+        </g></defs>
+      <g clip-path="url(#land)">
+        <rect x="8" y="8" width="295" height="101" fill="url(#dusk)"/>
+        <circle cx="192" cy="40" r="18.5" fill="#f2dcb4"/>
+        <path d="M0 86 43 63l16 5 43-32 19 11 22-12 37 31 22-12 18 8 23-22 38 26 38-5v50H0Z" fill="#838092"/>
+        <path d="m76 57 26-21 19 11 21-12-18 18-9-2-9-6-9 5 8-10Z" fill="#c8bfc2"/>
+        <path d="M0 86q34-15 60-8t54-3l44-20 24 9 16-4 30 10 47-11 36 7v43H0Z" fill="#5c7072"/>
+        <path d="M0 100q41-19 78-12t68-1q34-15 66-9t47-1l46-4v38H0Z" fill="#41565b"/>
+        <path d="M155 109q-6-5 8-9t25-10q4-3-3-4 13 1 10 6-3 4-18 9t-7 8Z" fill="#b8ab9b"/>
+        <g class="swallows" fill="none" stroke="#31394b" stroke-linecap="round" stroke-width="1.7">
+          <path d="M56 31q4-2 8 3 2-5 7-6m2 8q3-1 6 2 2-4 5-4"/>
+        </g><use xlink:href="#bell" transform="translate(18 94) rotate(-15) scale(1)"/><use xlink:href="#bell" transform="translate(35 98) rotate(12) scale(0.8)"/><use xlink:href="#bell" transform="translate(62 105) rotate(-11) scale(0.7)"/><use xlink:href="#bell" transform="translate(251 100) rotate(-7) scale(0.9)"/><use xlink:href="#bell" transform="translate(280 99) rotate(7) scale(1.08)"/><use xlink:href="#bell" transform="translate(296 104) rotate(8) scale(0.75)"/></g>
+      <text x="12" y="127" font-family="Consolas,Liberation Mono,monospace" font-size="12" letter-spacing="1.3" fill="#393d55">GALERIA DE ANIME</text>
+      <text x="10" y="158" font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-size="32" font-weight="bold" fill="#393d55">Frieren</text>
+      <circle cx="284" cy="144" r="12" fill="none" stroke="#746680" stroke-width="1.3"/>
+      <path d="m279 149 10-10m-8 0h8v8" fill="none" stroke="#746680" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

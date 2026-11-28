@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="192" height="56" viewBox="0 0 192 56" role="img" aria-labelledby="title desc">
+<title id="title">LinkedIn de Estevão Silva</title>
+<desc id="desc">Estevão Silva</desc>
+<style>@media (prefers-reduced-motion: no-preference) {.arrow{animation:depart 9s ease-in-out infinite}@keyframes depart{0%,68%,90%,100%{transform:translate(0,0)}78%{transform:translate(1.8px,-1.8px)}}}</style>
+<defs><clipPath id="ticket"><path d="M8 1h178l5 6v15q-7 5.5 0 11V49l-5 6H8l-7-7V8Z"/></clipPath></defs>
+    <path d="M8 1h178l5 6v15q-7 5.5 0 11V49l-5 6H8l-7-7V8Z" fill="#294752" stroke="#bfaf8e" stroke-width="1.6"/>
+    <g clip-path="url(#ticket)">
+      <g stroke="#fff3df" fill="none" opacity=".17" stroke-width="1.4">
+        <path d="M150 17q16-30 32 0t32 0m-61 0q13-23 26 0t26 0m-49 0q10-17 20 0t20 0m-36 0q6-10 13 0t13 0"/>
+        <path d="M154 58q16-30 32 0t32 0m-61 0q13-23 26 0t26 0m-49 0q10-17 20 0t20 0"/>
+      </g>
+      <path d="M4 6v44" stroke="#bfaf8e" stroke-width="4"/>
+    </g>
+    <circle cx="27" cy="28" r="18" fill="none" stroke="#bfaf8e"/>
+    <g transform="translate(15 16)" fill="none" stroke="#fff3df"><rect width="24" height="24" rx="3.8" stroke-width="1.7"/>
+      <circle cx="6.5" cy="6.6" r="1.5" fill="currentColor" color="#fff3df" stroke="none"/>
+      <path d="M6.5 10v8m5-8v8m0-4.7q0-4 3.4-4 3.4 0 3.4 3.8V18" stroke-width="2.8" stroke-linecap="round"/></g>
+    <text x="53" y="25" font-family="Arial,Liberation Sans,sans-serif" font-size="18.5" font-weight="700" fill="#fff3df">LinkedIn</text>
+    <text x="53" y="43" font-family="Arial,Liberation Sans,sans-serif" font-size="14" fill="#fff3df">Estevão Silva</text>
+    <path d="M150 5v46" stroke="#fff3df" stroke-opacity=".45" stroke-dasharray="2 3"/>
+    <circle cx="170" cy="28" r="10.5" fill="#294752" stroke="#bfaf8e"/>
+    <path class="arrow" d="m166 32 8-8m-6.7 0h6.7v6.7" fill="none" stroke="#fff3df" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+</svg>

@@ -1,4 +1,4 @@
-"""Desenha o mesmo Kumo nas capas e nos dois bilhetes do perfil."""
+"""Desenha Kumo, suas cenas e os selos do perfil."""
 
 from base64 import b64encode
 from html import escape
@@ -30,180 +30,214 @@ def save(name, width, height, title, description, body, motion=""):
 
 
 def character(pose):
-    """Todas as articulações usam o mesmo sistema de coordenadas, com o visor em (0,-18)."""
+    """Desenho articulado do guia. As mãos mudam conforme o objeto da cena."""
     if pose == "camera":
-        hands = '''<path d="M-33 39q-10 0-10 12t18 12l12-7m46-17q12 3 11 13t-21 11" fill="#c9ae91" stroke="#2c2929" stroke-width="4"/>
-        <g class="camera">
-          <path d="M-23 29h8l4-6H6l4 6h14v24h-47Z" fill="#3e4c4c" stroke="#252729" stroke-width="3" stroke-linejoin="round"/>
-          <circle cx="1" cy="41" r="10" fill="#e4c9a1" stroke="#26272a" stroke-width="2.5"/>
-          <circle cx="1" cy="41" r="6" fill="#344348"/><path d="M-2 40q0-3 4-3" fill="none" stroke="#bcd0bf" stroke-width="2"/>
-          <path d="M-18 34h5m24-2h5" stroke="#f2d6ab" stroke-width="2.5"/>
-          <path d="M-26 41q7-4 9 1l3 7-5 7q-7 0-10-6Zm49-2q-7-3-9 3l-2 7 5 5q9-2 10-8Z" fill="#f7ecda" stroke="#30272b" stroke-width="2.4"/>
+        eyes = '''<path d="M-36-21q5-11 12-8 7 4 4 13-3 7-9 6-9-2-7-11Z"/>
+            <path d="M11-18q7-11 16-3" stroke="#ffe2a5" stroke-width="4.5" fill="none" stroke-linecap="round"/>'''
+        hands = '''<g class="camera">
+          <path d="M-29 36h13l6-7H6l6 6h15v27h-56Z" fill="#425155" stroke="#20313a" stroke-width="3"/>
+          <path d="M-25 39h13m24-1h10" stroke="#d2bc95" stroke-width="2.5"/>
+          <circle cx="1" cy="48" r="12" fill="#cfa976" stroke="#213440" stroke-width="2.5"/>
+          <circle cx="1" cy="48" r="8" fill="#243f4a"/><path d="M-3 48q1-4 6-4" stroke="#b8dbd0" fill="none" stroke-width="2"/>
+          <path d="M-30 44q7-4 10 1l3 7-4 8q-9-1-12-8Zm58-2q-6-3-9 3l-3 9 6 5q8-3 9-10Z" fill="#f8e5c6" stroke="#24353e" stroke-width="2.5"/>
         </g>'''
-        eye_marks = '''<rect x="-28" y="-26" width="12" height="15" rx="5"/>
-        <path d="M13-18q7-9 16-1" stroke="#ffe2a2" stroke-width="4.5" stroke-linecap="round" fill="none"/>'''
     else:
-        hands = '''<g class="wave">
-          <path d="M-33 39q-11 8-19 2l-12-12 6-8 14 9 6-7Z" fill="#be9f82" stroke="#30272b" stroke-width="3.3"/>
-          <circle cx="-52" cy="36" r="4" fill="#f7d5a7" stroke="#30272b" stroke-width="2"/>
-          <g class="palm" stroke="#30272b" stroke-width="2.7" stroke-linejoin="round">
-            <path d="M-65 31q-10-1-12-10l-4-11q0-5 4-4l5 8-3-15q1-5 5-2l5 15 1-13q2-4 5-1v14l4-4q4-2 5 3l-6 13q-3 6-9 7Z" fill="#f9efd8"/>
-            <path d="M-70 20q5-3 9 0" fill="none" stroke="#c38971" stroke-width="2"/>
+        eyes = '''<path d="M-36-21q5-11 12-8 7 4 4 13-3 7-9 6-9-2-7-11Z"/>
+            <path d="M9-23q5-10 12-8 7 3 5 13-2 8-9 8-9-1-8-13Z"/>
+            <g fill="#fffae0"><ellipse cx="-29" cy="-24" rx="2.1" ry="3"/><ellipse cx="17" cy="-26" rx="2.1" ry="3"/></g>'''
+        hands = '''<g class="arm">
+          <path d="M-36 35q-5 4-10 6l-11-6-6 8 13 11q7 3 15-2l10-7" fill="#a2ac9c" stroke="#233640" stroke-width="3.1"/>
+          <circle cx="-48" cy="48" r="3.6" fill="#dbb77d" stroke="#37414a" stroke-width="1.7"/>
+          <g class="lamp" transform-origin="-60 37">
+            <ellipse class="glow" cx="-62" cy="67" rx="40" ry="42" fill="url(#lamplight)" opacity=".68"/>
+            <path d="M-71 55q1-15 10-17t8 17" fill="none" stroke="#27363b" stroke-width="2.4"/>
+            <path d="M-74 55q-7 5-6 16t8 16q10 4 21-1 7-4 7-16t-8-16Z" fill="url(#silk)" stroke="#3e3432" stroke-width="2.6"/>
+            <path d="M-78 61q16 5 30 0m-32 7q15 5 35 0m-34 7q15 5 34 0m-32 6q14 5 29 0" fill="none" stroke="#9b603d" stroke-width="1.25"/>
+            <path d="M-69 60q-4 10 0 17" fill="none" stroke="#fff5bf" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M-73 53h22v4h-22Zm3 32h17v4h-17Z" fill="#554135"/>
+            <path d="M-62 89v5m0 0-3 6m3-6 3 6" stroke="#d88a56" stroke-width="1.6" stroke-linecap="round"/>
           </g>
+          <path d="M-62 31q6-3 10 2l2 5-5 6-8-1-5-6q0-5 6-6Z" fill="#f5dfbc" stroke="#2b3a40" stroke-width="2.7"/>
+          <path d="m-62 35 5 1m-7 2 5 2" fill="none" stroke="#a17b64" stroke-width="1.4" stroke-linecap="round"/>
         </g>
-        <path d="M33 37q11 0 14 10l1 16-10 2-7-12Z" fill="#c2a48a" stroke="#30272b" stroke-width="3"/>
-        <path d="M39 57q6-4 10 0l2 7q-1 8-6 10l-5-1-3-4-1-7Z" fill="#f7ecd8" stroke="#30272b" stroke-width="3"/>
-        <path d="M43 63v5m4-6v5" stroke="#8b675a" stroke-width="1.8" stroke-linecap="round"/>'''
-        eye_marks = '''<rect x="-29" y="-26" width="12" height="15" rx="5"/>
-        <rect x="15" y="-26" width="12" height="15" rx="5"/>'''
-    return f'''<g class="float">
-  <g class="tail" stroke="#352a2d" stroke-width="3.3" stroke-linejoin="round">
-    <path d="M23 61q24 15 39 5 14-9 12-23l-5 5q5-15 1-29 19 4 29 25l-1 20-6-4q-8 25-34 31-21 4-39-8Z" fill="#d77b56"/>
-    <path d="M74 43l-5 5q5-15 1-29 19 4 29 25l-1 20-6-4-6-10-5 6Z" fill="#f9e9c9"/>
-    <path d="M54 73q9 3 13 11m-22-8 5 11" fill="none" stroke="#93564b" stroke-width="2.5"/>
-  </g>
-  <g fill="#373537" stroke="#30292d" stroke-width="3">
-    <path d="M-23 72h13l-1 17-14 1Z"/><path d="M9 73h14l4 17-15-1Z"/>
-    <path d="M-27 84q7-4 16 0l2 10q-11 5-25 2-1-7 7-12Z" fill="#eddfc3"/>
-    <path d="M12 84q8-4 15 1 8 6 7 12-14 3-24-3Z" fill="#eddfc3"/>
-  </g>
-  <path d="M-31 29q3-10 18-13h26q15 3 19 13l5 30-11 17q-24 8-50 0l-12-17Z" fill="#eee2c8" stroke="#30292d" stroke-width="3.6"/>
-  <path d="M-32 51q5 21 20 23m40-24-3 12-5 6" fill="none" stroke="#b89c80" stroke-width="3"/>
-  <path d="M-18 49h36l-4 15h-28Z" fill="#555558" stroke="#30292d" stroke-width="2"/>
-  <path d="M-10 55h12m4 0h3" stroke="#f4cc91" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M18 28q-13 16-39 34" fill="none" stroke="#705248" stroke-width="3.7"/>
-  <g transform="rotate(-8 -20 64)">
-    <rect x="-31" y="59" width="23" height="17" rx="3" fill="#ae6951" stroke="#392d30" stroke-width="2.4"/>
-    <path d="m-30 60 10 7 11-6" fill="#e0a777" stroke="#643e35" stroke-width="1.6"/>
-    <circle cx="-20" cy="66" r="1.6" fill="#f5d094"/>
-  </g>
-  <g class="scarf"><path d="M19 19q18 5 31-4-2 10-13 18l10 3q-14 7-29-1Z" fill="#ad3638" stroke="#3b292c" stroke-width="2.6"/></g>
-  <path d="M-29 18q25 12 57-1l1 11q-27 13-57 1Z" fill="#cc5347" stroke="#35282c" stroke-width="2.8"/>
-  <path d="M-24 24q13 6 23 5" fill="none" stroke="#f2a074" stroke-width="2"/>
-  <g class="neck">
-    <g class="antenna">
-      <path d="M3-58q5-17 18-23" fill="none" stroke="#35292c" stroke-width="3.8"/>
-      <circle cx="23" cy="-82" r="5.2" fill="#ffe0a3" stroke="#34282b" stroke-width="2.8"/>
-      <circle class="radio" cx="23" cy="-82" r="9.5" fill="none" stroke="#ffdfae" stroke-width="1.7" opacity=".55"/>
-    </g>
-    <path d="M-47-34q-6-20-5-35 15 4 29 17 22-6 43 0 15-15 31-20 3 21-4 38 9 9 9 25-1 23-24 32-28 9-62 1-26-7-27-32 0-16 10-26Z"
-      fill="#f9ecd4" stroke="#30272b" stroke-width="3.8" stroke-linejoin="round"/>
-    <path d="M-46-60q9 5 17 13l-14 7ZM29-47q8-9 16-14l-2 21Z" fill="#cb5b50"/>
-    <path d="M-39-38q10-8 22-9m51 8-10-4" fill="none" stroke="#ddc5a4" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M0-51l7 7-7 6-7-6Z" fill="#bf4641"/>
-    <path d="M-40-33q19-6 39-4 21-3 40 3 9 6 9 18v5q-1 13-17 17-30 7-62 0-15-4-15-17v-6q0-10 6-16Z"
-      fill="#2c2d32" stroke="#382c30" stroke-width="2.4"/>
-    <path d="M-39-23q2-6 10-7l19-1" fill="none" stroke="#b6aaa0" stroke-opacity=".55" stroke-width="1.8" stroke-linecap="round"/>
-    <g class="gaze"><g class="lids" fill="#ffe2a2">{eye_marks}</g></g>
-    <path d="M-5-4q5 5 10-1" fill="none" stroke="#f8cd9d" stroke-width="2.6" stroke-linecap="round"/>
-    <path d="M-44 3l10 5-6 1-8-4Zm88 0L34 8l6 1 8-4Z" fill="#c65b4f"/>
-    <path d="M-31 17q11 4 21 4" stroke="#dcc3a4" fill="none" stroke-width="2.1" stroke-linecap="round"/>
-  </g>
-  {hands}
-</g>'''
-
-
-CHARACTER_MOTION = '''
-.float { animation: hoverbody 5s ease-in-out infinite; }
-.neck { transform-origin: 0px 20px; animation: follow 9s ease-in-out infinite; }
-.tail { transform-origin: 24px 62px; animation: swish 5s ease-in-out infinite; }
-.wave { transform-origin: -33px 35px; animation: greet 9s ease-in-out infinite; }
-.scarf { transform-origin: 19px 23px; animation: cloth 3.5s ease-in-out infinite; }
-.gaze { animation: glance 9s ease-in-out infinite; }
-.lids { transform-origin: 0px -18px; animation: blink 7.8s ease-in-out infinite; }
-.radio { transform-origin: 23px -82px; animation: listen 5s ease-out infinite; }
-@keyframes hoverbody { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-5px)} }
-@keyframes follow { 0%,36%,85%,100% {transform:rotate(0)} 48%,70% {transform:rotate(-6deg)} }
-@keyframes swish { 0%,100% {transform:rotate(-3deg)} 50% {transform:rotate(9deg)} }
-@keyframes greet { 0%,10%,58%,100% {transform:rotate(0)} 18%,34% {transform:rotate(18deg)} 26%,43% {transform:rotate(-8deg)} }
-@keyframes cloth { 0%,100% {transform:rotate(-2deg)} 50% {transform:rotate(7deg)} }
-@keyframes glance { 0%,36%,88%,100% {transform:translate(0,0)} 47%,68% {transform:translate(-5px,-2px)} }
-@keyframes blink { 0%,41%,46%,70%,74%,100% {transform:scaleY(1)} 43%,72% {transform:scaleY(.12)} }
-@keyframes listen { 0%,18% {transform:scale(.75);opacity:.55} 66%,100% {transform:scale(1.72);opacity:0} }
-'''
-
-
-def crane():
-    return '''<g class="crane" stroke="#542f31" stroke-width="1.65" stroke-linejoin="round">
-    <path d="M-25-6-7-2 9-24l-1 17 21-5-11 8-5 11-7 2-7-4-13 3Z" fill="#f9e6c5"/>
-    <path d="M-25-6-4 4l12-11-2 14-7-4-13 3Z" fill="#ce5b47"/>
-    <path d="M-4 4 9-24 3-8Zm12-11 21-5-10 5" fill="none"/>
+        <path d="M36 53q5-4 11-1l5 8-3 10-6 3-6-5-3-8Z" fill="#f7e8cf" stroke="#29383d" stroke-width="3"/>
+        <path d="m42 61 2 6m2-7 2 5" stroke="#a78470" stroke-width="1.6"/>'''
+    return f'''<defs>
+      <linearGradient id="shell" x2=".85" y2="1"><stop stop-color="#fff4d9"/><stop offset=".47" stop-color="#fff1d4"/><stop offset="1" stop-color="#cdb497"/></linearGradient>
+      <linearGradient id="glass" x2=".9" y2="1"><stop stop-color="#415a60"/><stop offset=".45" stop-color="#293e49"/><stop offset="1" stop-color="#172a35"/></linearGradient>
+      <linearGradient id="coat" x2=".9" y2="1"><stop stop-color="#436778"/><stop offset=".55" stop-color="#315165"/><stop offset="1" stop-color="#203a50"/></linearGradient>
+      <linearGradient id="silk" x2="1" y2=".18"><stop stop-color="#d47a4a"/><stop offset=".48" stop-color="#ffdfa0"/><stop offset="1" stop-color="#db8957"/></linearGradient>
+      <radialGradient id="lamplight"><stop stop-color="#ffde8c" stop-opacity=".94"/><stop offset=".35" stop-color="#ffcb72" stop-opacity=".38"/><stop offset="1" stop-color="#ffc977" stop-opacity="0"/></radialGradient>
+    </defs>
+    <g class="float" stroke-linejoin="round" stroke-linecap="round">
+      <g class="tail" stroke="#263641" stroke-width="3.3">
+        <path d="M22 69q20 13 37 3 16-9 17-27l-7 7q6-14 4-33 10 5 18 19 5-13 4-20 20 24 14 45l-7-5q-4 25-27 36-25 13-54-1Z" fill="#ca7957"/>
+        <path d="M73 19q10 5 18 19 5-13 4-20 20 24 14 45l-7-5-7 7-8-16-7 6-4-10-7 7q6-15 4-33Z" fill="url(#shell)"/>
+        <path d="M43 81q11 4 18 16m-8-17q12 3 16 12m-1-18q12-1 18 7" fill="none" stroke="#875344" stroke-width="1.9"/>
+      </g>
+      <g stroke="#233640" stroke-width="3">
+        <path d="M-26 72h16l1 19-17 3Zm35 0h15l5 20-16-2Z" fill="#607177"/>
+        <path d="M-26 84q7-4 15-1l2 11q-12 7-29 4 0-9 12-14Zm38-2q7-3 15 2 9 5 11 13-14 5-28-3Z" fill="url(#shell)"/>
+        <path d="M-37 98q13 2 27-4m21 1q13 5 26 2" fill="none" stroke="#a0795c" stroke-width="2.2"/>
+      </g>
+      <path d="M-20 18q6-5 17-4h12q17 0 25 13l18 24-15 10-7-8 1 19-9 11q-29 8-55-1l-5-11 4-16-11 5-11-13 19-19Z" fill="url(#coat)" stroke="#233640" stroke-width="3.6"/>
+      <path d="m-16 19 17 16 20-17 5 6L6 44l-5 16-8-2 4-20-19-14Z" fill="#e3c9a1" stroke="#324552" stroke-width="1.7"/>
+      <path d="m-40 47 7 9m69-8 11 8M-33 72q12 6 29 6m10 0q14-1 25-6" fill="none" stroke="#c4c1a2" stroke-width="2"/>
+      <g fill="none" stroke="#97b6ae" stroke-width="1" opacity=".9">
+        <path d="m-28 64 6-4 6 4-6 4Zm1 0h10m-5-3v6m28-2 6-4 6 4-6 4Zm1 0h10m-5-3v6"/>
+      </g>
+      <path d="M-33 55q26 8 62-2l1 7q-30 10-63 3Z" fill="#ae5948" stroke="#382e32" stroke-width="1.7"/>
+      <path d="M20 20q-10 19-44 48" fill="none" stroke="#24323a" stroke-width="6"/>
+      <path d="M20 20q-10 19-44 48" fill="none" stroke="#b48a60" stroke-width="3.5"/>
+      <g transform="rotate(-8 -22 67)">
+        <path d="M-33 61h23l-1 15q-10 5-23-1Z" fill="#a16950" stroke="#30383a" stroke-width="2.5"/>
+        <path d="m-33 61 12 7 11-7" fill="#dfab75" stroke="#624939" stroke-width="1.5"/><circle cx="-21" cy="68" r="1.8" fill="#fce4a8"/>
+        <path d="m-31 59 6-6 6 4 7-6-3 10Z" fill="#f4ddbe" stroke="#705f52" stroke-width="1"/>
+      </g>
+      <g class="scarf">
+        <path d="M17 19q17 8 31 1t26-4q-11 4-17 14l8 4q-21 9-43-2Z" fill="#b94840" stroke="#493238" stroke-width="2.6"/>
+        <path d="M28 26q15 4 29-3" fill="none" stroke="#ec9b70" stroke-width="1.7"/>
+      </g>
+      <path d="M-27 15q24 11 55 0l1 10q-23 11-52 3Z" fill="#d2624d" stroke="#3b3436" stroke-width="2.6"/>
+      <path d="m-18 20 13 3" fill="none" stroke="#f4b082" stroke-width="1.9"/>
+      <g class="neck">
+        <path d="M6-55q1-18 14-27" fill="none" stroke="#35464a" stroke-width="3"/>
+        <circle cx="22" cy="-84" r="4" fill="#f4c886" stroke="#34414a" stroke-width="2"/>
+        <g class="ear">
+          <path d="M-47-34q-13-23-11-46 23 8 38 27Z" fill="url(#shell)" stroke="#283842" stroke-width="3.8"/>
+          <path d="M-51-69q14 8 23 18l-16 8Z" fill="#bd594e"/><path d="m-48-60 11 8" stroke="#eed1aa" stroke-width="1.7"/>
+        </g>
+        <path d="M18-52q17-20 37-28 3 24-10 47Z" fill="url(#shell)" stroke="#283842" stroke-width="3.8"/>
+        <path d="m28-51 21-18-6 24Z" fill="#b55a4f"/><path d="m35-51 9-9" stroke="#f0d1a8" stroke-width="1.7"/>
+        <path d="M-51-39q10-18 33-18 20-5 42 0 25 2 30 24 10 11 6 31-4 17-26 26-30 9-56-1-25-8-34-24-5-13 5-38Z"
+          fill="url(#shell)" stroke="#263843" stroke-width="3.7"/>
+        <path d="M-54-29q3-8 9-13m87-4q11 9 13 25M-36 14q9 6 24 8" fill="none" stroke="#c7ac8c" stroke-width="2"/>
+        <path d="M-43-36q12-9 24-10l-6 6-18 7Zm51-10q16-1 30 7l-2 3-21-4Z" fill="#bd564a"/>
+        <path d="M-49-29q8-9 24-9 14 0 25 3 12-6 30-5 19 2 22 15 5 17-7 25-9 7-25 10-16 3-28 0-29-2-39-13-8-10-2-26Z"
+          fill="url(#glass)" stroke="#29383f" stroke-width="2.6"/>
+        <path d="M-43-23q4-9 16-10m9-1 7 1m24-1 12-2" fill="none" stroke="#b6c8b9" stroke-width="1.7" opacity=".7"/>
+        <g class="gaze"><g class="lids" fill="#ffdb93">{eyes}</g></g>
+        <path d="M-6-2q5 6 13-1" fill="none" stroke="#f6c28a" stroke-width="2.4"/>
+        <g fill="#bc5147"><path d="m-46 3 11 5-5 2-10-6Zm4 7 10 4-5 1-8-4Zm84-9L30 8l6 1 12-7Zm2 6-11 6 6-1 7-4Z"/></g>
+        <path d="M-8-48q-5-1-4-5 1-3 5-3 3-6 8-4 4 1 4 4 5-1 7 2 2 4-4 5Z" fill="#c58b57" stroke="#8c604c" stroke-width="1.3"/>
+        <g fill="#d2b081" stroke="#776d62" stroke-width="1.4"><circle cx="54" cy="-12" r="4.6"/><path d="m52-12 4-1"/></g>
+      </g>
+      {hands}
     </g>'''
 
 
-def sun_and_robot(x, y, scale):
-    return f'''<g transform="translate({x} {y}) scale({scale})">
-    <defs>
-      <clipPath id="sun"><circle r="113"/></clipPath>
-      <pattern id="waves" width="42" height="20" patternUnits="userSpaceOnUse">
-        <g fill="none" stroke="#f5c59d" stroke-width=".9">
-        <path d="M-21 20a21 21 0 0 1 42 0m-36 0a15 15 0 0 1 30 0m-24 0a9 9 0 0 1 18 0M21 20a21 21 0 0 1 42 0m-36 0a15 15 0 0 1 30 0m-24 0a9 9 0 0 1 18 0"/>
-        </g>
-      </pattern>
+CHARACTER_MOTION = '''
+.float {animation:breathe 6s ease-in-out infinite}
+.neck {transform-origin:0px 17px;animation:notice 12s ease-in-out infinite}
+.ear {transform-origin:-38px -44px;animation:ear 12s ease-in-out infinite}
+.gaze {animation:glance 12s ease-in-out infinite}
+.lids {transform-origin:0px -20px;animation:blink 8s ease-in-out infinite}
+.arm {transform-origin:-32px 35px;animation:raise 12s ease-in-out infinite}
+.lamp {transform-origin:-60px 37px;animation:sway 6s ease-in-out infinite}
+.glow {animation:answer 12s ease-in-out infinite}
+.tail {transform-origin:24px 66px;animation:sweep 6s ease-in-out infinite}
+.scarf {transform-origin:19px 23px;animation:cloth 4s ease-in-out infinite}
+@keyframes breathe {50% {transform:translateY(-2.2px)}}
+@keyframes notice {0%,20%,78%,100% {transform:rotate(0)} 36%,55% {transform:rotate(-6deg)}}
+@keyframes ear {0%,21%,61%,100% {transform:rotate(0)} 31%,42% {transform:rotate(-9deg)}}
+@keyframes glance {0%,18%,78%,100% {transform:translate(0,0)} 29%,54% {transform:translate(-4px,2px)}}
+@keyframes blink {0%,37%,43%,78%,83%,100% {transform:scaleY(1)} 40%,81% {transform:scaleY(.14)}}
+@keyframes raise {0%,32%,83%,100% {transform:rotate(0)} 48%,63% {transform:rotate(15deg)}}
+@keyframes sway {0%,100% {transform:rotate(-5deg)} 50% {transform:rotate(6deg)}}
+@keyframes answer {0%,30%,82%,100% {opacity:.56} 46%,65% {opacity:1}}
+@keyframes sweep {0%,100% {transform:rotate(-3deg)} 50% {transform:rotate(6deg)}}
+@keyframes cloth {0%,100% {transform:rotate(-2deg)} 50% {transform:rotate(5deg)}}
+'''
+
+
+def wave_scene(width, height, mobile):
+    bitmap = b64encode((ART / "kanagawa.jpg").read_bytes()).decode("ascii")
+    scale = .95 if mobile else 1.44
+    cx = width * (.755 if mobile else .725)
+    cy = height * .49
+    foot = cy + 99 * scale
+    return f'''<defs>
+      <clipPath id="print"><rect width="{width}" height="{height}"/></clipPath>
+      <linearGradient id="sea-ink" x1="0" x2="1" y1="0" y2=".86"><stop offset=".33" stop-color="#24445b" stop-opacity="0"/><stop offset="1" stop-color="#233f53" stop-opacity=".38"/></linearGradient>
     </defs>
-    <circle r="120" fill="none" stroke="#9d6559" stroke-width=".9" stroke-dasharray="1.8 4.8"/>
-    <circle r="113" fill="#b43e40"/>
-    <g clip-path="url(#sun)">
-      <path d="M-125 47Q-56 22-6 42q56 20 131-13v91h-250Z" fill="#98343b"/>
-      <path d="M-125 54Q-56 29-6 49q56 21 131-13v89h-250Z" fill="url(#waves)" opacity=".48"/>
-      <path d="M-119-45h44q9 0 12-5m114 0h62m-51-6h50" fill="none" stroke="#ffccab" stroke-width="1.3" opacity=".6"/>
-    </g>
-    <ellipse cx="2" cy="103" rx="39" ry="5.2" fill="#642f38" opacity=".67"/>
-    {character("wave")}
+    <g clip-path="url(#print)">
+      <image width="{width}" height="{height}" preserveAspectRatio="xMidYMin slice" xlink:href="data:image/jpeg;base64,{bitmap}"/>
+      <rect width="{width}" height="{height}" fill="url(#sea-ink)"/>
+      <g transform="translate({cx:.1f} {foot:.1f}) scale({scale})">
+        <path d="M-175 13q97-16 165-13 53 1 136-30l21-11-4 22Q100 27-1 45l-159 6Z" fill="#233e4a" stroke="#23333e" stroke-width="2.4"/>
+        <path d="M-168 12q83-17 158-13 56 0 135-30l22-11-3 8Q64 7-10 8q-91-3-149 10Z" fill="#bd9269" stroke="#454a46" stroke-width="1.7"/>
+        <path d="M-141 14q71-11 130-8 77-1 143-31M-75 23q104-5 156-25" fill="none" stroke="#b2a080" stroke-width="1.25" opacity=".8"/>
+      </g>
+      <g transform="translate({cx:.1f} {cy:.1f}) scale({scale})">
+        {character("lantern")}
+        <g transform="translate(-86 14)"><g class="firefly">
+          <circle r="7" fill="#b35e3c" opacity=".38"/><circle r="4" fill="#ffdd89" stroke="#785638" stroke-width="1.2"/>
+          <path d="m-5-3-3-4m12 3 2-3" fill="none" stroke="#fff4c2" stroke-width="1.4" stroke-linecap="round"/>
+        </g></g>
+      </g>
+    </g>'''
+
+
+def seal(x, y, scale=1):
+    return f'''<g transform="translate({x} {y}) scale({scale}) rotate(-4 12 12)">
+      <path d="m1 2 22-1 1 21-23 2Z" fill="#a43e39"/><path d="m4 5 16-1 1 15-17 2Z" fill="none" stroke="#f0d9af" stroke-width=".8"/>
+      <path d="M6 15q-2-4 2-5 1-4 5-3 3 0 3 3 4-1 4 3-1 3-5 2Z" fill="none" stroke="#fae7bc" stroke-width="1.3"/>
     </g>'''
 
 
 def cover(mobile):
     if mobile:
-        width, height = 540, 292
-        tag_x, split, bottom = 18, 310, 271
-        first = '<text x="15" y="149" font-size="73" textLength="265" lengthAdjust="spacingAndGlyphs">ESTEVÃO</text>'
-        last = '<text x="18" y="221" font-size="85" textLength="180" lengthAdjust="spacingAndGlyphs">Silva.</text>'
-        stage = sun_and_robot(406, 141, .96)
-        flight = '<g transform="translate(288 88) scale(.60)">'
-        label_x, label_y = 409, 279
+        width, height = 540, 342
+        scene = f'<g transform="translate(9 9)">{wave_scene(522,207,True)}</g>'
+        type_block = f'''<text x="19" y="240" font-family="{MONO}" font-size="15" letter-spacing="1" fill="#92433c">@stevaoTec</text>
+        <text x="16" y="298" font-family="{SERIF}" font-weight="700" font-size="66" textLength="256" lengthAdjust="spacingAndGlyphs" fill="#223944">Estevão</text>
+        <text x="284" y="298" font-family="{SERIF}" font-style="italic" font-size="68" textLength="165" lengthAdjust="spacingAndGlyphs" fill="#963f38">Silva.</text>
+        {seal(478,252,1.65)}
+        <path d="M19 310h501" stroke="#bca686"/>
+        <text x="20" y="330" font-family="{SANS}" font-weight="700" font-size="16" fill="#374f5b">Chamar o Kumo</text>
+        <path d="M147 325h22m-6-4 6 4-6 4" fill="none" stroke="#934139" stroke-width="1.7"/>'''
     else:
-        width, height = 1120, 312
-        tag_x, split, bottom = 40, 615, 283
-        first = '<text x="34" y="164" font-size="139" textLength="550" lengthAdjust="spacingAndGlyphs">ESTEVÃO</text>'
-        last = '<text x="40" y="267" font-size="131" textLength="339" lengthAdjust="spacingAndGlyphs">Silva.</text>'
-        stage = sun_and_robot(860, 150, 1.15)
-        flight = '<g transform="translate(667 122) scale(.94)">'
-        label_x, label_y = 1019, 279
-    handle_y = 45 if mobile else 42
-    handle_size = 18 if mobile else 20
-    rule_y = handle_y + 11
-    body = f'''<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="7" fill="{PAPER}" stroke="#b6a58c" stroke-width="2"/>
-    <path d="M{tag_x} {rule_y}H{int(split * .58)}M{tag_x} {bottom}H{split-15}" fill="none" stroke="#b5a595" stroke-width="1"/>
-    <path d="M{tag_x} {rule_y}h38" stroke="{RED}" stroke-width="2.6"/>
-    <text x="{tag_x}" y="{handle_y}" fill="{RED}" font-family="{MONO}" font-weight="700" font-size="{handle_size}" letter-spacing="1.4">@stevaoTec</text>
-    <g font-family="{SANS}" font-weight="900" fill="{INK}">{first}</g>
-    <g font-family="{SERIF}" font-style="italic" font-weight="700" fill="{INK}">{last}</g>
-    {stage}
-    {flight}
-       <path d="M-48 14q-11 5-17 17t-17 11" stroke="#a34a43" stroke-width="1.5" stroke-dasharray="3 4" fill="none"/>
-       {crane()}
-    </g>
-    <g transform="translate({label_x} {label_y})" fill="{RED}"><path d="M-25-6h17" stroke="{RED}" stroke-width="1.6"/>
-      <text font-family="{MONO}" font-size="15" font-weight="700" letter-spacing="1.7">KUMO</text>
-    </g>'''
-    flight_motion = '''
-    .crane { animation: drift 9s ease-in-out infinite; }
-    @keyframes drift { 0%,100% {transform:translate(0,0) rotate(-4deg)} 25% {transform:translate(11px,-7px) rotate(3deg)} 52% {transform:translate(23px,0) rotate(9deg)} 75% {transform:translate(10px,5px) rotate(-3deg)} }
+        width, height = 1120, 352
+        scene = f'<g transform="translate(480 10)">{wave_scene(630,332,False)}</g>'
+        type_block = f'''<path d="M20 17v318" fill="none" stroke="#b7a88c"/><path d="M0 61h22M0 170h22M0 281h22" stroke="#385563" stroke-width="2.6"/>
+        <text x="44" y="48" font-family="{MONO}" font-size="18" letter-spacing="1.5" fill="#92433c">@stevaoTec</text>
+        <path d="M44 62h83m8 0h13" fill="none" stroke="#a2493e" stroke-width="2"/>
+        <text x="35" y="176" font-family="{SERIF}" font-weight="700" font-size="114" textLength="407" lengthAdjust="spacingAndGlyphs" fill="#223944">Estevão</text>
+        <text x="41" y="270" font-family="{SERIF}" font-style="italic" font-size="114" textLength="269" lengthAdjust="spacingAndGlyphs" fill="#963f38">Silva.</text>
+        {seal(363,224,1.65)}
+        <path d="M43 292h395" fill="none" stroke="#bca686"/>
+        <text x="44" y="323" font-family="{SANS}" font-size="20" font-weight="700" fill="#374f5b">Chamar o Kumo</text>
+        <path d="M210 316h37m-7-5 7 5-7 5" fill="none" stroke="#934139" stroke-width="1.8"/>'''
+    body = f'''<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="4" fill="#f3e9d4" stroke="#baaa90" stroke-width="2"/>
+    {scene}{type_block}'''
+    firefly_motion = '''
+    .firefly {animation:approach 12s ease-in-out infinite}
+    @keyframes approach {0%,100% {transform:translate(-10px,-12px);opacity:.7} 30% {transform:translate(17px,1px);opacity:1} 52% {transform:translate(21px,10px);opacity:.9} 77% {transform:translate(2px,-6px);opacity:.64}}
     '''
-    filename = "kumo-correio-mobile.svg" if mobile else "kumo-correio.svg"
-    save(filename, width, height, "Estevão Silva e Kumo", "O robô de orelhas de raposa acena e acompanha o voo de uma dobradura.", body, CHARACTER_MOTION + flight_motion)
+    filename = "kumo-kanagawa-mobile.svg" if mobile else "kumo-kanagawa.svg"
+    save(filename, width, height, "Estevão Silva e o guia Kumo", "Kumo usa um casaco índigo e ergue a lanterna ao avistar um vaga-lume diante da Grande Onda de Kanagawa.", body, CHARACTER_MOTION + firefly_motion)
 
 
 def social_button(network, subtitle, bg, ink, line, icon):
-    outline = "M9 1H177L185 9V21Q177 27.5 185 34V46L177 54H9L1 46V9Z"
-    body = f'''<path d="{outline}" fill="{bg}" stroke="{line}" stroke-width="1.7"/>
-    <g transform="translate(14 15)" fill="none" stroke="{ink}">{icon}</g>
-    <text x="49" y="25" font-family="{SANS}" font-size="18.5" font-weight="700" fill="{ink}">{network}</text>
-    <text x="49" y="42" font-family="{SANS}" font-size="14" fill="{ink}">{subtitle}</text>
-    <path d="M151 5v45" stroke="{ink}" stroke-opacity=".55" stroke-dasharray="2 3"/>
-    <path d="m161 32 10-10m-8 0h8v8" fill="none" stroke="{ink}" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>'''
-    save(f"{network.lower()}.svg", 186, 55, f"{network} de Estevão Silva", subtitle, body)
+    outline = "M8 1h178l5 6v15q-7 5.5 0 11V49l-5 6H8l-7-7V8Z"
+    body = f'''<defs><clipPath id="ticket"><path d="{outline}"/></clipPath></defs>
+    <path d="{outline}" fill="{bg}" stroke="{line}" stroke-width="1.6"/>
+    <g clip-path="url(#ticket)">
+      <g stroke="{ink}" fill="none" opacity=".17" stroke-width="1.4">
+        <path d="M150 17q16-30 32 0t32 0m-61 0q13-23 26 0t26 0m-49 0q10-17 20 0t20 0m-36 0q6-10 13 0t13 0"/>
+        <path d="M154 58q16-30 32 0t32 0m-61 0q13-23 26 0t26 0m-49 0q10-17 20 0t20 0"/>
+      </g>
+      <path d="M4 6v44" stroke="{line}" stroke-width="4"/>
+    </g>
+    <circle cx="27" cy="28" r="18" fill="none" stroke="{line}"/>
+    <g transform="translate(15 16)" fill="none" stroke="{ink}">{icon}</g>
+    <text x="53" y="25" font-family="{SANS}" font-size="18.5" font-weight="700" fill="{ink}">{network}</text>
+    <text x="53" y="43" font-family="{SANS}" font-size="14" fill="{ink}">{subtitle}</text>
+    <path d="M150 5v46" stroke="{ink}" stroke-opacity=".45" stroke-dasharray="2 3"/>
+    <circle cx="170" cy="28" r="10.5" fill="{bg}" stroke="{line}"/>
+    <path class="arrow" d="m166 32 8-8m-6.7 0h6.7v6.7" fill="none" stroke="{ink}" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>'''
+    motion = ".arrow{animation:depart 9s ease-in-out infinite}@keyframes depart{0%,68%,90%,100%{transform:translate(0,0)}78%{transform:translate(1.8px,-1.8px)}}"
+    save(f"bilhete-{network.lower()}.svg", 192, 56, f"{network} de Estevão Silva", subtitle, body, motion)
 
 
 def buttons():
@@ -213,8 +247,8 @@ def buttons():
     ig = '''<rect x=".8" y=".8" width="22.4" height="22.4" rx="6.1" stroke-width="2.2"/>
       <circle cx="12" cy="12" r="5.2" stroke-width="2.1"/>
       <circle cx="18.2" cy="5.9" r="1.45" fill="#702e30" stroke="none"/>'''
-    social_button("LinkedIn", "Estevão Silva", "#95323a", "#fff3df", "#c98d81", linkedin)
-    social_button("Instagram", "@stevin_yo", "#f4e8d0", "#702e30", "#b99f84", ig)
+    social_button("LinkedIn", "Estevão Silva", "#294752", "#fff3df", "#bfaf8e", linkedin)
+    social_button("Instagram", "@stevin_yo", "#f4e8d0", "#702e30", "#ae7861", ig)
 
 
 def tool_stamps():
@@ -348,6 +382,88 @@ def map_card():
     save("mapa-do-farol.svg", 686, 248, "O caminho do farol de Lumina", "Num croqui do litoral, o marcador de raposa acompanha uma trilha pontilhada até o farol.", body, motion)
 
 
+def gallery_prints():
+    # Cada estampa tem sua própria cena e um rodapé comum que permanece imóvel.
+    frames = []
+    for i, x in enumerate((21, 112, 203)):
+        frames.append(f'''<g transform="translate({x} 23)">
+          <rect width="86" height="68" fill="#dfcba7"/>
+          <circle cx="{56-i*13}" cy="{21+i*2}" r="12" fill="#bb6852"/>
+          <path d="M0 53q19-16 38-11t48-9v35H0Z" fill="#b0a38a"/>
+          <path d="M0 61q23-8 39-4t47-8v19H0Z" fill="#6b7872"/>
+          <path d="M0 65q23-2 44-5t42-3" fill="none" stroke="#e4c9a8" stroke-width="1.2"/>
+          <path d="M{12+i*7} 68q6-22 8-38m-8 28q-3-12-8-16m13 2q5-10 10-15" fill="none" stroke="#444e4c" stroke-width="1.4"/>
+        </g>''')
+    film = '''<defs><pattern id="perf" width="13" height="6" patternUnits="userSpaceOnUse">
+      <rect x="2" y="1" width="6.5" height="3.5" rx=".8" fill="#c6b99c"/></pattern></defs>
+      <rect x="9" y="9" width="292" height="99" fill="#303733"/>
+      <path d="M15 13h280v6H15Zm0 83h280v6H15Z" fill="url(#perf)"/>''' + ''.join(frames) + '''
+      <path class="light-leak" d="M218 23h12v68h-12Z" fill="#fff0ba" opacity=".13"/>
+      <path d="M6 15v10m0 64v11m299-85v10m0 64v11" stroke="#a85343" stroke-width="2"/>'''
+    project_print("angelica-filme", "Angélica", "PORTFÓLIO DE FILMES", "#f0e4cd", "#323e3d", "#a35643", film,
+                  "Uma tira de filme mostra o sol atravessando três quadros de uma mesma paisagem.",
+                  ".light-leak{animation:projector 9s ease-in-out infinite}@keyframes projector{0%,38%,90%,100%{opacity:0;transform:translateX(-6px)}58%{opacity:.25}74%{opacity:0;transform:translateX(43px)}}")
+
+    flowers = ""
+    for x, y, angle, scale in ((18,94,-15,1),(35,98,12,.8),(62,105,-11,.7),(251,100,-7,.9),(280,99,7,1.08),(296,104,8,.75)):
+        flowers += f'<use xlink:href="#bell" transform="translate({x} {y}) rotate({angle}) scale({scale})"/>'
+    frieren = '''<defs>
+        <clipPath id="land"><rect x="9" y="9" width="292" height="99"/></clipPath>
+        <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#494b6c"/><stop offset="1" stop-color="#afa5ac"/></linearGradient>
+        <g id="bell"><path d="M0 12q-4-15 3-31m-3 15q-11-5-9-11 7 3 8 8" fill="#435a53" stroke="#293e40" stroke-width="1.1"/>
+          <path d="m1-13 1-6 4-1 4 5-4 .2-1 2Zm-5 7 .3-6 3-2 5 4-3.6 1.2-1 2.3Z" fill="#baaacf"/>
+        </g></defs>
+      <g clip-path="url(#land)">
+        <rect x="8" y="8" width="295" height="101" fill="url(#dusk)"/>
+        <circle cx="192" cy="40" r="18.5" fill="#f2dcb4"/>
+        <path d="M0 86 43 63l16 5 43-32 19 11 22-12 37 31 22-12 18 8 23-22 38 26 38-5v50H0Z" fill="#838092"/>
+        <path d="m76 57 26-21 19 11 21-12-18 18-9-2-9-6-9 5 8-10Z" fill="#c8bfc2"/>
+        <path d="M0 86q34-15 60-8t54-3l44-20 24 9 16-4 30 10 47-11 36 7v43H0Z" fill="#5c7072"/>
+        <path d="M0 100q41-19 78-12t68-1q34-15 66-9t47-1l46-4v38H0Z" fill="#41565b"/>
+        <path d="M155 109q-6-5 8-9t25-10q4-3-3-4 13 1 10 6-3 4-18 9t-7 8Z" fill="#b8ab9b"/>
+        <g class="swallows" fill="none" stroke="#31394b" stroke-linecap="round" stroke-width="1.7">
+          <path d="M56 31q4-2 8 3 2-5 7-6m2 8q3-1 6 2 2-4 5-4"/>
+        </g>''' + flowers + '</g>'
+    project_print("frieren-travessia", "Frieren", "GALERIA DE ANIME", "#eae4e7", "#393d55", "#746680", frieren,
+                  "A lua nasce sobre um vale de flores lilases. Duas andorinhas passam acima das montanhas.",
+                  ".swallows{animation:soar 13s ease-in-out infinite}@keyframes soar{0%,100%{transform:translate(0,0)}55%{transform:translate(13px,-5px)}}")
+
+    blades = ''.join(f'<use xlink:href="#blade" transform="rotate({60*i})"/>' for i in range(6))
+    omega = '''<defs>
+      <clipPath id="darkroom"><rect x="9" y="9" width="292" height="99"/></clipPath>
+      <path id="blade" d="M0-43a43 43 0 0 1 37.24 21.5L15.6 9 0 18 10-5Z" fill="#945843" stroke="#f2bb82" stroke-width="1.05"/>
+      <linearGradient id="redlight"><stop stop-color="#283a42"/><stop offset=".68" stop-color="#354046"/><stop offset="1" stop-color="#845044"/></linearGradient>
+      </defs><g clip-path="url(#darkroom)">
+        <rect x="9" y="9" width="292" height="99" fill="url(#redlight)"/>
+        <g fill="none" stroke="#ac8d73" stroke-width="1">
+          <path d="M23 45V22h25m213 0h25v20M23 75v19h25m211 0h27V75" opacity=".75"/>
+          <path d="M34 58h59m135 0h45" stroke-dasharray="3 5"/>
+          <path d="M46 53v10m19-8v6m180-9v11m17-8v6" opacity=".76"/>
+        </g>
+        <g transform="translate(158 58)">
+          <circle r="51" fill="#283039" stroke="#a58b6d" stroke-width="1.5"/>
+          <circle r="47" fill="#4b4845" stroke="#d7b28d" stroke-dasharray="1 3" stroke-width="2"/>
+          <circle r="43" fill="#202f39"/>
+          <g class="iris">''' + blades + '''</g>
+          <circle r="9" fill="#254858"/><path class="gleam" d="M-5 0q1-5 6-5" stroke="#ebc59e" stroke-width="1.7" fill="none"/>
+        </g>
+        <path d="m154 13 4-5 4 5Z" fill="#efbd8e"/>
+      </g>'''
+    project_print("olhar-omega", "Olhar Omega", "FOTOGRAFIA", "#e6ddcd", "#293b43", "#9d5842", omega,
+                  "Seis lâminas de cobre formam o diafragma de uma objetiva sob a luz da câmara escura.",
+                  ".iris,.gleam{transform-origin:0px 0px;animation:aperture 10s ease-in-out infinite}@keyframes aperture{0%,25%,78%,100%{transform:rotate(0)}48%,55%{transform:rotate(13deg)}}")
+
+
+def project_print(slug, title, category, paper, ink, accent, scene, description, motion):
+    body = f'''<rect x="1" y="1" width="308" height="168" rx="4" fill="{paper}" stroke="{accent}" stroke-width="1.6"/>
+      {scene}
+      <text x="12" y="127" font-family="{MONO}" font-size="12" letter-spacing="1.3" fill="{ink}">{category}</text>
+      <text x="10" y="158" font-family="{SERIF}" font-size="32" font-weight="bold" fill="{ink}">{title}</text>
+      <circle cx="284" cy="144" r="12" fill="none" stroke="{accent}" stroke-width="1.3"/>
+      <path d="m279 149 10-10m-8 0h8v8" fill="none" stroke="{accent}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'''
+    save(f"{slug}.svg", 310, 170, title, description, body, motion)
+
+
 if __name__ == "__main__":
     cover(mobile=False)
     cover(mobile=True)
@@ -355,3 +471,4 @@ if __name__ == "__main__":
     tool_stamps()
     photo_card()
     map_card()
+    gallery_prints()

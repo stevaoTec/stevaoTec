@@ -3,22 +3,26 @@
 <title id="title">Shinjuku, Tóquio</title>
 <desc id="desc">Kumo segura uma câmera ao lado da fotografia noturna de Kabukichō, de Basile Morin.</desc>
 <style>@media (prefers-reduced-motion: no-preference) {
-.float { animation: hoverbody 5s ease-in-out infinite; }
-.neck { transform-origin: 0px 20px; animation: follow 9s ease-in-out infinite; }
-.tail { transform-origin: 24px 62px; animation: swish 5s ease-in-out infinite; }
-.wave { transform-origin: -33px 35px; animation: greet 9s ease-in-out infinite; }
-.scarf { transform-origin: 19px 23px; animation: cloth 3.5s ease-in-out infinite; }
-.gaze { animation: glance 9s ease-in-out infinite; }
-.lids { transform-origin: 0px -18px; animation: blink 7.8s ease-in-out infinite; }
-.radio { transform-origin: 23px -82px; animation: listen 5s ease-out infinite; }
-@keyframes hoverbody { 0%,100% {transform:translateY(0)} 50% {transform:translateY(-5px)} }
-@keyframes follow { 0%,36%,85%,100% {transform:rotate(0)} 48%,70% {transform:rotate(-6deg)} }
-@keyframes swish { 0%,100% {transform:rotate(-3deg)} 50% {transform:rotate(9deg)} }
-@keyframes greet { 0%,10%,58%,100% {transform:rotate(0)} 18%,34% {transform:rotate(18deg)} 26%,43% {transform:rotate(-8deg)} }
-@keyframes cloth { 0%,100% {transform:rotate(-2deg)} 50% {transform:rotate(7deg)} }
-@keyframes glance { 0%,36%,88%,100% {transform:translate(0,0)} 47%,68% {transform:translate(-5px,-2px)} }
-@keyframes blink { 0%,41%,46%,70%,74%,100% {transform:scaleY(1)} 43%,72% {transform:scaleY(.12)} }
-@keyframes listen { 0%,18% {transform:scale(.75);opacity:.55} 66%,100% {transform:scale(1.72);opacity:0} }
+.float {animation:breathe 6s ease-in-out infinite}
+.neck {transform-origin:0px 17px;animation:notice 12s ease-in-out infinite}
+.ear {transform-origin:-38px -44px;animation:ear 12s ease-in-out infinite}
+.gaze {animation:glance 12s ease-in-out infinite}
+.lids {transform-origin:0px -20px;animation:blink 8s ease-in-out infinite}
+.arm {transform-origin:-32px 35px;animation:raise 12s ease-in-out infinite}
+.lamp {transform-origin:-60px 37px;animation:sway 6s ease-in-out infinite}
+.glow {animation:answer 12s ease-in-out infinite}
+.tail {transform-origin:24px 66px;animation:sweep 6s ease-in-out infinite}
+.scarf {transform-origin:19px 23px;animation:cloth 4s ease-in-out infinite}
+@keyframes breathe {50% {transform:translateY(-2.2px)}}
+@keyframes notice {0%,20%,78%,100% {transform:rotate(0)} 36%,55% {transform:rotate(-6deg)}}
+@keyframes ear {0%,21%,61%,100% {transform:rotate(0)} 31%,42% {transform:rotate(-9deg)}}
+@keyframes glance {0%,18%,78%,100% {transform:translate(0,0)} 29%,54% {transform:translate(-4px,2px)}}
+@keyframes blink {0%,37%,43%,78%,83%,100% {transform:scaleY(1)} 40%,81% {transform:scaleY(.14)}}
+@keyframes raise {0%,32%,83%,100% {transform:rotate(0)} 48%,63% {transform:rotate(15deg)}}
+@keyframes sway {0%,100% {transform:rotate(-5deg)} 50% {transform:rotate(6deg)}}
+@keyframes answer {0%,30%,82%,100% {opacity:.56} 46%,65% {opacity:1}}
+@keyframes sweep {0%,100% {transform:rotate(-3deg)} 50% {transform:rotate(6deg)}}
+@keyframes cloth {0%,100% {transform:rotate(-2deg)} 50% {transform:rotate(5deg)}}
 
     .camera {transform-origin:0px 45px;animation:shutter 8s ease-in-out infinite}
     .finder {transform-origin:470px 120px;animation:focus 8s ease-in-out infinite}
@@ -39,59 +43,75 @@
        <path d="M60 74h11m-17 7h13m116 68h12m-7-7h13"/>
        <circle cx="126" cy="106" r="60" stroke-dasharray="2 5"/>
     </g>
-    <g transform="translate(119 108) scale(.67)"><g class="float">
-  <g class="tail" stroke="#352a2d" stroke-width="3.3" stroke-linejoin="round">
-    <path d="M23 61q24 15 39 5 14-9 12-23l-5 5q5-15 1-29 19 4 29 25l-1 20-6-4q-8 25-34 31-21 4-39-8Z" fill="#d77b56"/>
-    <path d="M74 43l-5 5q5-15 1-29 19 4 29 25l-1 20-6-4-6-10-5 6Z" fill="#f9e9c9"/>
-    <path d="M54 73q9 3 13 11m-22-8 5 11" fill="none" stroke="#93564b" stroke-width="2.5"/>
-  </g>
-  <g fill="#373537" stroke="#30292d" stroke-width="3">
-    <path d="M-23 72h13l-1 17-14 1Z"/><path d="M9 73h14l4 17-15-1Z"/>
-    <path d="M-27 84q7-4 16 0l2 10q-11 5-25 2-1-7 7-12Z" fill="#eddfc3"/>
-    <path d="M12 84q8-4 15 1 8 6 7 12-14 3-24-3Z" fill="#eddfc3"/>
-  </g>
-  <path d="M-31 29q3-10 18-13h26q15 3 19 13l5 30-11 17q-24 8-50 0l-12-17Z" fill="#eee2c8" stroke="#30292d" stroke-width="3.6"/>
-  <path d="M-32 51q5 21 20 23m40-24-3 12-5 6" fill="none" stroke="#b89c80" stroke-width="3"/>
-  <path d="M-18 49h36l-4 15h-28Z" fill="#555558" stroke="#30292d" stroke-width="2"/>
-  <path d="M-10 55h12m4 0h3" stroke="#f4cc91" stroke-width="2.5" stroke-linecap="round"/>
-  <path d="M18 28q-13 16-39 34" fill="none" stroke="#705248" stroke-width="3.7"/>
-  <g transform="rotate(-8 -20 64)">
-    <rect x="-31" y="59" width="23" height="17" rx="3" fill="#ae6951" stroke="#392d30" stroke-width="2.4"/>
-    <path d="m-30 60 10 7 11-6" fill="#e0a777" stroke="#643e35" stroke-width="1.6"/>
-    <circle cx="-20" cy="66" r="1.6" fill="#f5d094"/>
-  </g>
-  <g class="scarf"><path d="M19 19q18 5 31-4-2 10-13 18l10 3q-14 7-29-1Z" fill="#ad3638" stroke="#3b292c" stroke-width="2.6"/></g>
-  <path d="M-29 18q25 12 57-1l1 11q-27 13-57 1Z" fill="#cc5347" stroke="#35282c" stroke-width="2.8"/>
-  <path d="M-24 24q13 6 23 5" fill="none" stroke="#f2a074" stroke-width="2"/>
-  <g class="neck">
-    <g class="antenna">
-      <path d="M3-58q5-17 18-23" fill="none" stroke="#35292c" stroke-width="3.8"/>
-      <circle cx="23" cy="-82" r="5.2" fill="#ffe0a3" stroke="#34282b" stroke-width="2.8"/>
-      <circle class="radio" cx="23" cy="-82" r="9.5" fill="none" stroke="#ffdfae" stroke-width="1.7" opacity=".55"/>
-    </g>
-    <path d="M-47-34q-6-20-5-35 15 4 29 17 22-6 43 0 15-15 31-20 3 21-4 38 9 9 9 25-1 23-24 32-28 9-62 1-26-7-27-32 0-16 10-26Z"
-      fill="#f9ecd4" stroke="#30272b" stroke-width="3.8" stroke-linejoin="round"/>
-    <path d="M-46-60q9 5 17 13l-14 7ZM29-47q8-9 16-14l-2 21Z" fill="#cb5b50"/>
-    <path d="M-39-38q10-8 22-9m51 8-10-4" fill="none" stroke="#ddc5a4" stroke-width="2.2" stroke-linecap="round"/>
-    <path d="M0-51l7 7-7 6-7-6Z" fill="#bf4641"/>
-    <path d="M-40-33q19-6 39-4 21-3 40 3 9 6 9 18v5q-1 13-17 17-30 7-62 0-15-4-15-17v-6q0-10 6-16Z"
-      fill="#2c2d32" stroke="#382c30" stroke-width="2.4"/>
-    <path d="M-39-23q2-6 10-7l19-1" fill="none" stroke="#b6aaa0" stroke-opacity=".55" stroke-width="1.8" stroke-linecap="round"/>
-    <g class="gaze"><g class="lids" fill="#ffe2a2"><rect x="-28" y="-26" width="12" height="15" rx="5"/>
-        <path d="M13-18q7-9 16-1" stroke="#ffe2a2" stroke-width="4.5" stroke-linecap="round" fill="none"/></g></g>
-    <path d="M-5-4q5 5 10-1" fill="none" stroke="#f8cd9d" stroke-width="2.6" stroke-linecap="round"/>
-    <path d="M-44 3l10 5-6 1-8-4Zm88 0L34 8l6 1 8-4Z" fill="#c65b4f"/>
-    <path d="M-31 17q11 4 21 4" stroke="#dcc3a4" fill="none" stroke-width="2.1" stroke-linecap="round"/>
-  </g>
-  <path d="M-33 39q-10 0-10 12t18 12l12-7m46-17q12 3 11 13t-21 11" fill="#c9ae91" stroke="#2c2929" stroke-width="4"/>
-        <g class="camera">
-          <path d="M-23 29h8l4-6H6l4 6h14v24h-47Z" fill="#3e4c4c" stroke="#252729" stroke-width="3" stroke-linejoin="round"/>
-          <circle cx="1" cy="41" r="10" fill="#e4c9a1" stroke="#26272a" stroke-width="2.5"/>
-          <circle cx="1" cy="41" r="6" fill="#344348"/><path d="M-2 40q0-3 4-3" fill="none" stroke="#bcd0bf" stroke-width="2"/>
-          <path d="M-18 34h5m24-2h5" stroke="#f2d6ab" stroke-width="2.5"/>
-          <path d="M-26 41q7-4 9 1l3 7-5 7q-7 0-10-6Zm49-2q-7-3-9 3l-2 7 5 5q9-2 10-8Z" fill="#f7ecda" stroke="#30272b" stroke-width="2.4"/>
+    <g transform="translate(119 108) scale(.67)"><defs>
+      <linearGradient id="shell" x2=".85" y2="1"><stop stop-color="#fff4d9"/><stop offset=".47" stop-color="#fff1d4"/><stop offset="1" stop-color="#cdb497"/></linearGradient>
+      <linearGradient id="glass" x2=".9" y2="1"><stop stop-color="#415a60"/><stop offset=".45" stop-color="#293e49"/><stop offset="1" stop-color="#172a35"/></linearGradient>
+      <linearGradient id="coat" x2=".9" y2="1"><stop stop-color="#436778"/><stop offset=".55" stop-color="#315165"/><stop offset="1" stop-color="#203a50"/></linearGradient>
+      <linearGradient id="silk" x2="1" y2=".18"><stop stop-color="#d47a4a"/><stop offset=".48" stop-color="#ffdfa0"/><stop offset="1" stop-color="#db8957"/></linearGradient>
+      <radialGradient id="lamplight"><stop stop-color="#ffde8c" stop-opacity=".94"/><stop offset=".35" stop-color="#ffcb72" stop-opacity=".38"/><stop offset="1" stop-color="#ffc977" stop-opacity="0"/></radialGradient>
+    </defs>
+    <g class="float" stroke-linejoin="round" stroke-linecap="round">
+      <g class="tail" stroke="#263641" stroke-width="3.3">
+        <path d="M22 69q20 13 37 3 16-9 17-27l-7 7q6-14 4-33 10 5 18 19 5-13 4-20 20 24 14 45l-7-5q-4 25-27 36-25 13-54-1Z" fill="#ca7957"/>
+        <path d="M73 19q10 5 18 19 5-13 4-20 20 24 14 45l-7-5-7 7-8-16-7 6-4-10-7 7q6-15 4-33Z" fill="url(#shell)"/>
+        <path d="M43 81q11 4 18 16m-8-17q12 3 16 12m-1-18q12-1 18 7" fill="none" stroke="#875344" stroke-width="1.9"/>
+      </g>
+      <g stroke="#233640" stroke-width="3">
+        <path d="M-26 72h16l1 19-17 3Zm35 0h15l5 20-16-2Z" fill="#607177"/>
+        <path d="M-26 84q7-4 15-1l2 11q-12 7-29 4 0-9 12-14Zm38-2q7-3 15 2 9 5 11 13-14 5-28-3Z" fill="url(#shell)"/>
+        <path d="M-37 98q13 2 27-4m21 1q13 5 26 2" fill="none" stroke="#a0795c" stroke-width="2.2"/>
+      </g>
+      <path d="M-20 18q6-5 17-4h12q17 0 25 13l18 24-15 10-7-8 1 19-9 11q-29 8-55-1l-5-11 4-16-11 5-11-13 19-19Z" fill="url(#coat)" stroke="#233640" stroke-width="3.6"/>
+      <path d="m-16 19 17 16 20-17 5 6L6 44l-5 16-8-2 4-20-19-14Z" fill="#e3c9a1" stroke="#324552" stroke-width="1.7"/>
+      <path d="m-40 47 7 9m69-8 11 8M-33 72q12 6 29 6m10 0q14-1 25-6" fill="none" stroke="#c4c1a2" stroke-width="2"/>
+      <g fill="none" stroke="#97b6ae" stroke-width="1" opacity=".9">
+        <path d="m-28 64 6-4 6 4-6 4Zm1 0h10m-5-3v6m28-2 6-4 6 4-6 4Zm1 0h10m-5-3v6"/>
+      </g>
+      <path d="M-33 55q26 8 62-2l1 7q-30 10-63 3Z" fill="#ae5948" stroke="#382e32" stroke-width="1.7"/>
+      <path d="M20 20q-10 19-44 48" fill="none" stroke="#24323a" stroke-width="6"/>
+      <path d="M20 20q-10 19-44 48" fill="none" stroke="#b48a60" stroke-width="3.5"/>
+      <g transform="rotate(-8 -22 67)">
+        <path d="M-33 61h23l-1 15q-10 5-23-1Z" fill="#a16950" stroke="#30383a" stroke-width="2.5"/>
+        <path d="m-33 61 12 7 11-7" fill="#dfab75" stroke="#624939" stroke-width="1.5"/><circle cx="-21" cy="68" r="1.8" fill="#fce4a8"/>
+        <path d="m-31 59 6-6 6 4 7-6-3 10Z" fill="#f4ddbe" stroke="#705f52" stroke-width="1"/>
+      </g>
+      <g class="scarf">
+        <path d="M17 19q17 8 31 1t26-4q-11 4-17 14l8 4q-21 9-43-2Z" fill="#b94840" stroke="#493238" stroke-width="2.6"/>
+        <path d="M28 26q15 4 29-3" fill="none" stroke="#ec9b70" stroke-width="1.7"/>
+      </g>
+      <path d="M-27 15q24 11 55 0l1 10q-23 11-52 3Z" fill="#d2624d" stroke="#3b3436" stroke-width="2.6"/>
+      <path d="m-18 20 13 3" fill="none" stroke="#f4b082" stroke-width="1.9"/>
+      <g class="neck">
+        <path d="M6-55q1-18 14-27" fill="none" stroke="#35464a" stroke-width="3"/>
+        <circle cx="22" cy="-84" r="4" fill="#f4c886" stroke="#34414a" stroke-width="2"/>
+        <g class="ear">
+          <path d="M-47-34q-13-23-11-46 23 8 38 27Z" fill="url(#shell)" stroke="#283842" stroke-width="3.8"/>
+          <path d="M-51-69q14 8 23 18l-16 8Z" fill="#bd594e"/><path d="m-48-60 11 8" stroke="#eed1aa" stroke-width="1.7"/>
         </g>
-</g></g>
+        <path d="M18-52q17-20 37-28 3 24-10 47Z" fill="url(#shell)" stroke="#283842" stroke-width="3.8"/>
+        <path d="m28-51 21-18-6 24Z" fill="#b55a4f"/><path d="m35-51 9-9" stroke="#f0d1a8" stroke-width="1.7"/>
+        <path d="M-51-39q10-18 33-18 20-5 42 0 25 2 30 24 10 11 6 31-4 17-26 26-30 9-56-1-25-8-34-24-5-13 5-38Z"
+          fill="url(#shell)" stroke="#263843" stroke-width="3.7"/>
+        <path d="M-54-29q3-8 9-13m87-4q11 9 13 25M-36 14q9 6 24 8" fill="none" stroke="#c7ac8c" stroke-width="2"/>
+        <path d="M-43-36q12-9 24-10l-6 6-18 7Zm51-10q16-1 30 7l-2 3-21-4Z" fill="#bd564a"/>
+        <path d="M-49-29q8-9 24-9 14 0 25 3 12-6 30-5 19 2 22 15 5 17-7 25-9 7-25 10-16 3-28 0-29-2-39-13-8-10-2-26Z"
+          fill="url(#glass)" stroke="#29383f" stroke-width="2.6"/>
+        <path d="M-43-23q4-9 16-10m9-1 7 1m24-1 12-2" fill="none" stroke="#b6c8b9" stroke-width="1.7" opacity=".7"/>
+        <g class="gaze"><g class="lids" fill="#ffdb93"><path d="M-36-21q5-11 12-8 7 4 4 13-3 7-9 6-9-2-7-11Z"/>
+            <path d="M11-18q7-11 16-3" stroke="#ffe2a5" stroke-width="4.5" fill="none" stroke-linecap="round"/></g></g>
+        <path d="M-6-2q5 6 13-1" fill="none" stroke="#f6c28a" stroke-width="2.4"/>
+        <g fill="#bc5147"><path d="m-46 3 11 5-5 2-10-6Zm4 7 10 4-5 1-8-4Zm84-9L30 8l6 1 12-7Zm2 6-11 6 6-1 7-4Z"/></g>
+        <path d="M-8-48q-5-1-4-5 1-3 5-3 3-6 8-4 4 1 4 4 5-1 7 2 2 4-4 5Z" fill="#c58b57" stroke="#8c604c" stroke-width="1.3"/>
+        <g fill="#d2b081" stroke="#776d62" stroke-width="1.4"><circle cx="54" cy="-12" r="4.6"/><path d="m52-12 4-1"/></g>
+      </g>
+      <g class="camera">
+          <path d="M-29 36h13l6-7H6l6 6h15v27h-56Z" fill="#425155" stroke="#20313a" stroke-width="3"/>
+          <path d="M-25 39h13m24-1h10" stroke="#d2bc95" stroke-width="2.5"/>
+          <circle cx="1" cy="48" r="12" fill="#cfa976" stroke="#213440" stroke-width="2.5"/>
+          <circle cx="1" cy="48" r="8" fill="#243f4a"/><path d="M-3 48q1-4 6-4" stroke="#b8dbd0" fill="none" stroke-width="2"/>
+          <path d="M-30 44q7-4 10 1l3 7-4 8q-9-1-12-8Zm58-2q-6-3-9 3l-3 9 6 5q8-3 9-10Z" fill="#f8e5c6" stroke="#24353e" stroke-width="2.5"/>
+        </g>
+    </g></g>
     <text x="15" y="215" font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-weight="700" font-size="39" fill="#f5ecda">Shinjuku</text>
     <text x="19" y="234" font-family="Consolas,Liberation Mono,monospace" font-size="13" letter-spacing="1.6" fill="#e0d0af">TÓQUIO À NOITE</text>
     <path d="M259 13h421v223H259Z" fill="#efe1c6"/>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="310" height="170" viewBox="0 0 310 170" role="img" aria-labelledby="title desc">
+<title id="title">Angélica</title>
+<desc id="desc">Uma tira de filme mostra o sol atravessando três quadros de uma mesma paisagem.</desc>
+<style>@media (prefers-reduced-motion: no-preference) {.light-leak{animation:projector 9s ease-in-out infinite}@keyframes projector{0%,38%,90%,100%{opacity:0;transform:translateX(-6px)}58%{opacity:.25}74%{opacity:0;transform:translateX(43px)}}}</style>
+<rect x="1" y="1" width="308" height="168" rx="4" fill="#f0e4cd" stroke="#a35643" stroke-width="1.6"/>
+      <defs><pattern id="perf" width="13" height="6" patternUnits="userSpaceOnUse">
+      <rect x="2" y="1" width="6.5" height="3.5" rx=".8" fill="#c6b99c"/></pattern></defs>
+      <rect x="9" y="9" width="292" height="99" fill="#303733"/>
+      <path d="M15 13h280v6H15Zm0 83h280v6H15Z" fill="url(#perf)"/><g transform="translate(21 23)">
+          <rect width="86" height="68" fill="#dfcba7"/>
+          <circle cx="56" cy="21" r="12" fill="#bb6852"/>
+          <path d="M0 53q19-16 38-11t48-9v35H0Z" fill="#b0a38a"/>
+          <path d="M0 61q23-8 39-4t47-8v19H0Z" fill="#6b7872"/>
+          <path d="M0 65q23-2 44-5t42-3" fill="none" stroke="#e4c9a8" stroke-width="1.2"/>
+          <path d="M12 68q6-22 8-38m-8 28q-3-12-8-16m13 2q5-10 10-15" fill="none" stroke="#444e4c" stroke-width="1.4"/>
+        </g><g transform="translate(112 23)">
+          <rect width="86" height="68" fill="#dfcba7"/>
+          <circle cx="43" cy="23" r="12" fill="#bb6852"/>
+          <path d="M0 53q19-16 38-11t48-9v35H0Z" fill="#b0a38a"/>
+          <path d="M0 61q23-8 39-4t47-8v19H0Z" fill="#6b7872"/>
+          <path d="M0 65q23-2 44-5t42-3" fill="none" stroke="#e4c9a8" stroke-width="1.2"/>
+          <path d="M19 68q6-22 8-38m-8 28q-3-12-8-16m13 2q5-10 10-15" fill="none" stroke="#444e4c" stroke-width="1.4"/>
+        </g><g transform="translate(203 23)">
+          <rect width="86" height="68" fill="#dfcba7"/>
+          <circle cx="30" cy="25" r="12" fill="#bb6852"/>
+          <path d="M0 53q19-16 38-11t48-9v35H0Z" fill="#b0a38a"/>
+          <path d="M0 61q23-8 39-4t47-8v19H0Z" fill="#6b7872"/>
+          <path d="M0 65q23-2 44-5t42-3" fill="none" stroke="#e4c9a8" stroke-width="1.2"/>
+          <path d="M26 68q6-22 8-38m-8 28q-3-12-8-16m13 2q5-10 10-15" fill="none" stroke="#444e4c" stroke-width="1.4"/>
+        </g>
+      <path class="light-leak" d="M218 23h12v68h-12Z" fill="#fff0ba" opacity=".13"/>
+      <path d="M6 15v10m0 64v11m299-85v10m0 64v11" stroke="#a85343" stroke-width="2"/>
+      <text x="12" y="127" font-family="Consolas,Liberation Mono,monospace" font-size="12" letter-spacing="1.3" fill="#323e3d">PORTFÓLIO DE FILMES</text>
+      <text x="10" y="158" font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-size="32" font-weight="bold" fill="#323e3d">Angélica</text>
+      <circle cx="284" cy="144" r="12" fill="none" stroke="#a35643" stroke-width="1.3"/>
+      <path d="m279 149 10-10m-8 0h8v8" fill="none" stroke="#a35643" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

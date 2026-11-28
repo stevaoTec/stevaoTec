@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="310" height="170" viewBox="0 0 310 170" role="img" aria-labelledby="title desc">
+<title id="title">Olhar Omega</title>
+<desc id="desc">Seis lâminas de cobre formam o diafragma de uma objetiva sob a luz da câmara escura.</desc>
+<style>@media (prefers-reduced-motion: no-preference) {.iris,.gleam{transform-origin:0px 0px;animation:aperture 10s ease-in-out infinite}@keyframes aperture{0%,25%,78%,100%{transform:rotate(0)}48%,55%{transform:rotate(13deg)}}}</style>
+<rect x="1" y="1" width="308" height="168" rx="4" fill="#e6ddcd" stroke="#9d5842" stroke-width="1.6"/>
+      <defs>
+      <clipPath id="darkroom"><rect x="9" y="9" width="292" height="99"/></clipPath>
+      <path id="blade" d="M0-43a43 43 0 0 1 37.24 21.5L15.6 9 0 18 10-5Z" fill="#945843" stroke="#f2bb82" stroke-width="1.05"/>
+      <linearGradient id="redlight"><stop stop-color="#283a42"/><stop offset=".68" stop-color="#354046"/><stop offset="1" stop-color="#845044"/></linearGradient>
+      </defs><g clip-path="url(#darkroom)">
+        <rect x="9" y="9" width="292" height="99" fill="url(#redlight)"/>
+        <g fill="none" stroke="#ac8d73" stroke-width="1">
+          <path d="M23 45V22h25m213 0h25v20M23 75v19h25m211 0h27V75" opacity=".75"/>
+          <path d="M34 58h59m135 0h45" stroke-dasharray="3 5"/>
+          <path d="M46 53v10m19-8v6m180-9v11m17-8v6" opacity=".76"/>
+        </g>
+        <g transform="translate(158 58)">
+          <circle r="51" fill="#283039" stroke="#a58b6d" stroke-width="1.5"/>
+          <circle r="47" fill="#4b4845" stroke="#d7b28d" stroke-dasharray="1 3" stroke-width="2"/>
+          <circle r="43" fill="#202f39"/>
+          <g class="iris"><use xlink:href="#blade" transform="rotate(0)"/><use xlink:href="#blade" transform="rotate(60)"/><use xlink:href="#blade" transform="rotate(120)"/><use xlink:href="#blade" transform="rotate(180)"/><use xlink:href="#blade" transform="rotate(240)"/><use xlink:href="#blade" transform="rotate(300)"/></g>
+          <circle r="9" fill="#254858"/><path class="gleam" d="M-5 0q1-5 6-5" stroke="#ebc59e" stroke-width="1.7" fill="none"/>
+        </g>
+        <path d="m154 13 4-5 4 5Z" fill="#efbd8e"/>
+      </g>
+      <text x="12" y="127" font-family="Consolas,Liberation Mono,monospace" font-size="12" letter-spacing="1.3" fill="#293b43">FOTOGRAFIA</text>
+      <text x="10" y="158" font-family="Georgia,Bitstream Charter,DejaVu Serif,serif" font-size="32" font-weight="bold" fill="#293b43">Olhar Omega</text>
+      <circle cx="284" cy="144" r="12" fill="none" stroke="#9d5842" stroke-width="1.3"/>
+      <path d="m279 149 10-10m-8 0h8v8" fill="none" stroke="#9d5842" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+ width="192" height="56" viewBox="0 0 192 56" role="img" aria-labelledby="title desc">
+<title id="title">Instagram de Estevão Silva</title>
+<desc id="desc">@stevin_yo</desc>
+<style>@media (prefers-reduced-motion: no-preference) {.arrow{animation:depart 9s ease-in-out infinite}@keyframes depart{0%,68%,90%,100%{transform:translate(0,0)}78%{transform:translate(1.8px,-1.8px)}}}</style>
+<defs><clipPath id="ticket"><path d="M8 1h178l5 6v15q-7 5.5 0 11V49l-5 6H8l-7-7V8Z"/></clipPath></defs>
+    <path d="M8 1h178l5 6v15q-7 5.5 0 11V49l-5 6H8l-7-7V8Z" fill="#f4e8d0" stroke="#ae7861" stroke-width="1.6"/>
+    <g clip-path="url(#ticket)">
+      <g stroke="#702e30" fill="none" opacity=".17" stroke-width="1.4">
+        <path d="M150 17q16-30 32 0t32 0m-61 0q13-23 26 0t26 0m-49 0q10-17 20 0t20 0m-36 0q6-10 13 0t13 0"/>
+        <path d="M154 58q16-30 32 0t32 0m-61 0q13-23 26 0t26 0m-49 0q10-17 20 0t20 0"/>
+      </g>
+      <path d="M4 6v44" stroke="#ae7861" stroke-width="4"/>
+    </g>
+    <circle cx="27" cy="28" r="18" fill="none" stroke="#ae7861"/>
+    <g transform="translate(15 16)" fill="none" stroke="#702e30"><rect x=".8" y=".8" width="22.4" height="22.4" rx="6.1" stroke-width="2.2"/>
+      <circle cx="12" cy="12" r="5.2" stroke-width="2.1"/>
+      <circle cx="18.2" cy="5.9" r="1.45" fill="#702e30" stroke="none"/></g>
+    <text x="53" y="25" font-family="Arial,Liberation Sans,sans-serif" font-size="18.5" font-weight="700" fill="#702e30">Instagram</text>
+    <text x="53" y="43" font-family="Arial,Liberation Sans,sans-serif" font-size="14" fill="#702e30">@stevin_yo</text>
+    <path d="M150 5v46" stroke="#702e30" stroke-opacity=".45" stroke-dasharray="2 3"/>
+    <circle cx="170" cy="28" r="10.5" fill="#f4e8d0" stroke="#ae7861"/>
+    <path class="arrow" d="m166 32 8-8m-6.7 0h6.7v6.7" fill="none" stroke="#702e30" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+</svg>
