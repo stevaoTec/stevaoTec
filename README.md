@@ -31,12 +31,12 @@ Gosto de colocar um pouco do que fotografo e do que jogo nas interfaces que dese
 
 <p>
   <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><picture>
-    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-linkedin-inteiro.svg?v=659dc3d1">
+    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/d73fe97ee0291d294d4381173dc24f48bbe7f8f9/assets/edicao/contato-linkedin-inteiro.svg">
     <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-linkedin-curto.svg">
     <img src="./assets/edicao/bilhete-linkedin.svg" alt="LinkedIn de Estevão Silva">
   </picture></a>
   <a href="https://www.instagram.com/stevin_yo/"><picture>
-    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-instagram-inteiro.svg?v=2f918adb">
+    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/d73fe97ee0291d294d4381173dc24f48bbe7f8f9/assets/edicao/contato-instagram-inteiro.svg">
     <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-instagram-curto.svg">
     <img src="./assets/edicao/bilhete-instagram.svg" alt="Instagram de Estevão, @stevin_yo">
   </picture></a>
@@ -189,12 +189,12 @@ Uso o **Figma** para experimentar composições e o **Git** e o **GitHub** para 
 
 <p>
   <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><picture>
-    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-linkedin-inteiro.svg?v=659dc3d1">
+    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/d73fe97ee0291d294d4381173dc24f48bbe7f8f9/assets/edicao/contato-linkedin-inteiro.svg">
     <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-linkedin-curto.svg">
     <img src="./assets/edicao/bilhete-linkedin.svg" alt="Conversar com Estevão Silva pelo LinkedIn">
   </picture></a>
   <a href="https://www.instagram.com/stevin_yo/"><picture>
-    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-instagram-inteiro.svg?v=2f918adb">
+    <source media="(max-width: 375px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/d73fe97ee0291d294d4381173dc24f48bbe7f8f9/assets/edicao/contato-instagram-inteiro.svg">
     <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/contato-instagram-curto.svg">
     <img src="./assets/edicao/bilhete-instagram.svg" alt="Me encontrar no Instagram, @stevin_yo">
   </picture></a>
