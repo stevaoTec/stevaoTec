@@ -133,9 +133,9 @@ def contact_tickets():
         logo = root.find('s:g[@transform="translate(15 16)"]', NS)
         icon = "".join(ET.tostring(el, encoding="unicode") for el in logo)
         for wide in (True, False):
-            w, h = (272, 58) if wide else (140, 48)
-            tx, ty = (51, 25) if wide else (36, 21)
-            ico_x, ico_y, scale = (15, 16, 1) if wide else (8, 12, .82)
+            w, h = (264, 65) if wide else (140, 48)
+            tx, ty = (51, 29) if wide else (36, 21)
+            ico_x, ico_y, scale = (15, 20, 1) if wide else (8, 12, .82)
             arrow = f'''<path d="M{w-44} 5v{h-10}" stroke="{edge}" stroke-dasharray="2 3"/>
               <circle cx="{w-24}" cy="{h/2}" r="11.5" fill="none" stroke="{edge}"/>
               <path d="m{w-28} {h/2+4} 8-8m-7 0h7v7" fill="none" stroke="{ink}" stroke-linecap="round" stroke-width="1.8"/>''' if wide else ""
