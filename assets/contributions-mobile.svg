@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="408" height="229" viewBox="0 0 408 229" role="img" aria-labelledby="title desc">
 <title id="title">Contribuições por mês no GitHub</title>
-<desc id="desc">01/10/2026 a 02/12/2026. Outubro de 2026, 46 contribuições. Novembro de 2026, 88 contribuições. Dezembro de 2026, 1 contribuição.</desc>
+<desc id="desc">01/10/2026 a 03/12/2026. Outubro de 2026, 46 contribuições. Novembro de 2026, 88 contribuições. Dezembro de 2026, 4 contribuições.</desc>
 <style>@media (prefers-reduced-motion: no-preference) {
   .bar { transform-origin:128px 0; animation:ink .8s ease-out both; }
   @keyframes ink { from { transform:scaleX(.05) } to { transform:scaleX(1) } }
 }</style>
 <rect x="1" y="1" width="406" height="227" rx="9" fill="#2b262a" stroke="#79635e" stroke-width="2"/>
 <text x="17" y="38" font-family="Georgia,serif" font-size="26" font-weight="700" fill="#fff0d4">Contribuições por mês</text>
-<text x="18" y="65" font-family="Arial,sans-serif" font-size="17" fill="#e9c5a8">01/10/2026 a 02/12/2026</text>
+<text x="18" y="65" font-family="Arial,sans-serif" font-size="17" fill="#e9c5a8">01/10/2026 a 03/12/2026</text>
 <g transform="translate(363 43)">
   <circle r="23" fill="#a53c40"/>
   <path d="m-12-12 8 5q5-2 9 0l8-6-1 14q-1 6-12 11-9-4-11-10Z" fill="#f4dfba"/>
@@ -27,10 +27,10 @@
   <rect class="bar" x="128" y="147" width="178.00" height="11" rx="5.5" fill="#e99d80"/>
   <text x="388" y="159" text-anchor="end" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#fff1d7">88</text>
 </g><g>
-  <title>Dezembro de 2026, 1 contribuição</title>
+  <title>Dezembro de 2026, 4 contribuições</title>
   <text x="18" y="202" fill="#f5e9d4" font-family="Arial,sans-serif" font-size="18">Dezembro</text>
   <rect x="128" y="191" width="178" height="11" rx="5.5" fill="#52464a"/>
-  <rect class="bar" x="128" y="191" width="2.02" height="11" rx="5.5" fill="#e99d80"/>
-  <text x="388" y="203" text-anchor="end" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#fff1d7">1</text>
+  <rect class="bar" x="128" y="191" width="8.09" height="11" rx="5.5" fill="#e99d80"/>
+  <text x="388" y="203" text-anchor="end" font-family="Consolas,monospace" font-size="20" font-weight="700" fill="#fff1d7">4</text>
 </g>
 </svg>
