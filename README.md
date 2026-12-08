@@ -8,9 +8,9 @@
 <p align="center">Entre o código e a imaginação, estou sempre criando novos mundos.</p>
 
 <p align="center">
-  <a href="#projetos"><strong>Explorar projetos</strong></a> &nbsp; · &nbsp;
-  <a href="#kumo"><strong>Conhecer Kumo</strong></a> &nbsp; · &nbsp;
-  <a href="#contato"><strong>Vamos conversar</strong></a>
+  <a href="#projetos"><img src="./assets/edicao/nav-projetos.svg" width="154" alt="Explorar projetos"></a>
+  <a href="#kumo"><img src="./assets/edicao/nav-kumo.svg" width="154" alt="Conhecer o Kumo"></a>
+  <a href="#contato"><img src="./assets/edicao/nav-contato.svg" width="154" alt="Entrar em contato"></a>
 </p>
 
 ### O que eu uso para criar
@@ -18,7 +18,14 @@
 **Web** · `React` `HTML5` `CSS3` `JavaScript` `Tailwind CSS`  
 **Mobile** · `React Native` &nbsp; · &nbsp; **Linguagem** · `Python` &nbsp; · &nbsp; **Banco de dados** · `SQL`
 
-<p align="center"><img src="./assets/edicao/universo-animado.gif" width="100%" alt="Um universo de ideias. Escolha seu próximo destino."></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/criacao-mobile-estatico.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/criacao-desktop-estatico.png">
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/criacao-mobile.gif">
+    <img src="./assets/edicao/criacao-desktop.gif" width="100%" alt="Da ideia ao mundo: Kumo ilumina uma paisagem com sua lanterna. Código, imaginação e detalhes.">
+  </picture>
+</p>
 
 <a name="mundos-que-estou-criando"></a>
 
@@ -65,7 +72,7 @@ Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à pa
 
 - **[Angélica](https://angelica-bice.vercel.app)**. A realizadora escolhe e publica os filmes da vitrine.
 - **[Frieren](https://frierenss.vercel.app)**. Uma galeria para percorrer o universo visual do anime.
-- **[Olhar Omega](https://olhar-omega.vercel.app)**. Um portfólio que coloca a fotografia em primeiro plano.
+- **[Olhar Omega](https://olhar-omega.vercel.app)**. Um estudo de portfólio que coloca a fotografia em primeiro plano.
 
 <details>
 <summary><picture><img src="./assets/edicao/rota-mapa.svg" width="32" height="44" align="middle" alt=""></picture> <strong>Mapa dos seis projetos</strong></summary>
@@ -84,6 +91,18 @@ Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à pa
 
 </details>
 
+### Mais projetos para explorar
+
+<p align="center">
+  <a href="https://github.com/stevaoTec/acho-"><img src="./assets/edicao/projeto-acho.svg" width="250" alt="Achô: plataforma de descoberta de ofertas. Abrir repositório."></a>
+  <a href="https://github.com/stevaoTec/Go-Petshop"><img src="./assets/edicao/projeto-pets.svg" width="250" alt="GO PETS: site e identidade para petshop. Abrir repositório."></a>
+  <a href="https://github.com/stevaoTec/pedro-port"><img src="./assets/edicao/projeto-pedro.svg" width="250" alt="Pedro Ribeiro: portfólio audiovisual. Abrir repositório."></a>
+</p>
+
+- **[Achô](https://github.com/stevaoTec/acho-)** · Plataforma para explorar ofertas, favoritos e cupons. O catálogo atual é demonstrativo.
+- **[GO PETS](https://github.com/stevaoTec/Go-Petshop)** · Site para uma marca de petshop, com identidade visual própria.
+- **[Pedro Ribeiro](https://github.com/stevaoTec/pedro-port)** · Portfólio audiovisual em preto e branco, com foco nos vídeos.
+
 [Ver todos os repositórios](https://github.com/stevaoTec?tab=repositories)
 
 <a name="kumo"></a>
@@ -93,7 +112,14 @@ Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à pa
 
 Kumo é o guia deste pequeno universo. Escolha um bilhete para conhecer lugares e descobrir o que está acontecendo por aqui.
 
-<p><img src="./assets/edicao/kumo-kanagawa.svg" width="100%" alt="Kumo com sua lanterna diante da Grande Onda de Kanagawa."></p>
+<p>
+  <a href="#bilhetes-do-kumo"><picture>
+    <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/capa-de-bolso.svg">
+    <img src="./assets/edicao/kumo-kanagawa.svg" width="100%" alt="Chamar o Kumo e ver seus bilhetes.">
+  </picture></a>
+</p>
+
+<a name="bilhetes-do-kumo"></a>
 
 <details>
 <summary><picture><img src="./assets/edicao/rota-mapa.svg" width="32" height="44" align="middle" alt=""></picture> <strong>Jogar em Lumina</strong></summary>

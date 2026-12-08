@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="158" viewBox="0 0 340 158" role="img" aria-label="GO PETS">
+<rect x=".7" y=".7" width="338.6" height="156.6" rx="8" fill="#2d343c" stroke="#73817b"/>
+<path d="M20 35h300M20 131h300" stroke="#f8d7ae" stroke-opacity=".23"/>
+<text x="21" y="24" fill="#f8d7ae" font-family="monospace" font-size="10" letter-spacing="1.1">02 / MARCA &amp; WEB</text>
+<text x="21" y="78" fill="#f8d7ae" font-family="Georgia, serif" font-weight="700" font-size="35">GO PETS</text>
+<text x="22" y="101" fill="#f8d7ae" opacity=".9" font-family="Arial, sans-serif" font-size="12" letter-spacing=".3">PETSHOP &amp; IDENTIDADE</text>
+<text x="21" y="147" fill="#f8d7ae" opacity=".9" font-family="Arial, sans-serif" font-size="11">ABRIR REPOSITÓRIO</text><path d="M304 140h13m-5-4 5 4-5 4" fill="none" stroke="#f8d7ae" stroke-width="1.4"/>
+<g transform="translate(238 43) rotate(15 35 35)" fill="#f7bd8f"><ellipse cx="37" cy="54" rx="24" ry="19"/><ellipse cx="11" cy="24" rx="8" ry="12" transform="rotate(-28 11 24)"/><ellipse cx="29" cy="13" rx="8" ry="12" transform="rotate(-8 29 13)"/><ellipse cx="48" cy="14" rx="8" ry="12" transform="rotate(10 48 14)"/><ellipse cx="66" cy="26" rx="8" ry="12" transform="rotate(29 66 26)"/></g>
+</svg>

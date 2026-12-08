@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="50" viewBox="0 0 154 50" role="img" aria-label="Kumo">
+  <rect x=".5" y=".5" width="153" height="49" rx="9" fill="#102b33" stroke="#466166"/>
+  <path d="M46 10v30" stroke="#536569"/>
+  <g fill="none" stroke="#edc69d" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M16 19 17 12l6 4a13 13 0 0 1 4 0l6-4 1 7c2 7-3 11-9 13-6-2-11-6-9-13z"/><circle cx="22" cy="23" r=".9" fill="#efc69a" stroke="none"/><circle cx="28" cy="23" r=".9" fill="#efc69a" stroke="none"/><path d="m23 27 2 1 2-1"/></g>
+  <text x="57" y="30.5" fill="#fff3e2" font-family="Arial, sans-serif" font-weight="700" font-size="14">Kumo</text>
+  <circle cx="142" cy="12" r="1.8" fill="#d87762"/>
+</svg>

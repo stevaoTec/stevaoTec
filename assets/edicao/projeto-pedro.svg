@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="158" viewBox="0 0 340 158" role="img" aria-label="Pedro Ribeiro">
+<rect x=".7" y=".7" width="338.6" height="156.6" rx="8" fill="#21292e" stroke="#73817b"/>
+<path d="M20 35h300M20 131h300" stroke="#eee8de" stroke-opacity=".23"/>
+<text x="21" y="24" fill="#eee8de" font-family="monospace" font-size="10" letter-spacing="1.1">03 / PORTFÓLIO</text>
+<text x="21" y="78" fill="#eee8de" font-family="Georgia, serif" font-weight="700" font-size="22">Pedro Ribeiro</text>
+<text x="22" y="101" fill="#eee8de" opacity=".9" font-family="Arial, sans-serif" font-size="12" letter-spacing=".3">AUDIOVISUAL &amp; DIREÇÃO</text>
+<text x="21" y="147" fill="#eee8de" opacity=".9" font-family="Arial, sans-serif" font-size="11">ABRIR REPOSITÓRIO</text><path d="M304 140h13m-5-4 5 4-5 4" fill="none" stroke="#eee8de" stroke-width="1.4"/>
+<rect x="224" y="47" width="78" height="58" rx="4" fill="none" stroke="#e9e2d7" stroke-width="2"/><path d="M224 62h78M224 89h78M236 47v58M290 47v58" stroke="#e9e2d7" opacity=".45"/><path d="m256 67 15 9-15 9z" fill="#eee8de"/>
+</svg>

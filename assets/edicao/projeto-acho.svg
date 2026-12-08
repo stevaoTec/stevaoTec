@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="158" viewBox="0 0 340 158" role="img" aria-label="Achô">
+<rect x=".7" y=".7" width="338.6" height="156.6" rx="8" fill="#163b32" stroke="#73817b"/>
+<path d="M20 35h300M20 131h300" stroke="#dcf7a8" stroke-opacity=".23"/>
+<text x="21" y="24" fill="#dcf7a8" font-family="monospace" font-size="10" letter-spacing="1.1">01 / PRODUTO DIGITAL</text>
+<text x="21" y="78" fill="#dcf7a8" font-family="Georgia, serif" font-weight="700" font-size="35">Achô</text>
+<text x="22" y="101" fill="#dcf7a8" opacity=".9" font-family="Arial, sans-serif" font-size="12" letter-spacing=".3">OFERTAS &amp; DESCOBERTAS</text>
+<text x="21" y="147" fill="#dcf7a8" opacity=".9" font-family="Arial, sans-serif" font-size="11">ABRIR REPOSITÓRIO</text><path d="M304 140h13m-5-4 5 4-5 4" fill="none" stroke="#dcf7a8" stroke-width="1.4"/>
+<circle cx="263" cy="83" r="42" fill="none" stroke="#badd8e" opacity=".45"/><circle cx="263" cy="83" r="30" fill="none" stroke="#badd8e" opacity=".38"/><circle cx="263" cy="83" r="17" fill="none" stroke="#badd8e" opacity=".6"/><path d="M263 42v41l30-27" fill="none" stroke="#d4f6a0" stroke-width="2"/><circle cx="285" cy="60" r="4" fill="#d4f6a0"/>
+</svg>
