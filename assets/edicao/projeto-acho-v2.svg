@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="180" viewBox="0 0 340 180" role="img" aria-labelledby="t d">
+<title id="t">Achô</title><desc id="d">Cartão verde com uma bolsa e um radar. Repositório da plataforma Achô.</desc>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#102f29"/><stop offset="1" stop-color="#17463a"/></linearGradient></defs>
+<rect x=".75" y=".75" width="338.5" height="178.5" rx="9" fill="url(#g)" stroke="#5d8270" stroke-width="1.5"/>
+<path d="M20 37h300M20 145h300" stroke="#d2edae" opacity=".24"/>
+<text x="21" y="25" font-family="Arial,sans-serif" font-weight="700" font-size="10" letter-spacing="1.2" fill="#c2e59c">01 / PLATAFORMA</text>
+<text x="20" y="80" font-family="Georgia,serif" font-weight="700" font-size="39" fill="#e2f6c4">Achô</text>
+<text x="22" y="102" font-family="Arial,sans-serif" font-size="12" fill="#c5dcb0">Ofertas e descobertas</text>
+<rect x="21" y="115" width="106" height="20" rx="10" fill="#d9f4ae" fill-opacity=".12"/><text x="31" y="129" font-family="Arial,sans-serif" font-size="9.5" font-weight="700" fill="#d9f4ae">CATÁLOGO DEMO</text>
+<circle cx="265" cy="87" r="46" fill="none" stroke="#d1efab" opacity=".25"/><circle cx="265" cy="87" r="34" fill="none" stroke="#d1efab" opacity=".35"/><circle cx="265" cy="87" r="22" fill="none" stroke="#d1efab" opacity=".45"/>
+<path d="M248 81h34l-3 29h-28z" fill="#d9f4ae"/><path d="M256 82v-5a9 9 0 0 1 18 0v5" fill="none" stroke="#d9f4ae" stroke-width="3"/><circle cx="298" cy="54" r="4" fill="#d9f4ae"/><path d="m263 55 2-5 2 5 5 2-5 2-2 5-2-5-5-2z" fill="#e6fbcf"/>
+<text x="21" y="166" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#e4f5d0">VER REPOSITÓRIO</text><path d="M300 161h17m-6-5 6 5-6 5" fill="none" stroke="#d9f4ae" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="180" viewBox="0 0 340 180" role="img" aria-labelledby="t d">
+<title id="t">GO PETS</title><desc id="d">Cartão em creme com uma ilustração de patinha. Repositório da GO PETS.</desc>
+<rect x=".75" y=".75" width="338.5" height="178.5" rx="9" fill="#f3e6d2" stroke="#c9b79e" stroke-width="1.5"/>
+<path d="M20 37h300M20 145h300" stroke="#425254" opacity=".26"/>
+<text x="21" y="25" font-family="Arial,sans-serif" font-weight="700" font-size="10" letter-spacing="1.2" fill="#ad533e">02 / MARCA &amp; WEB</text>
+<text x="20" y="80" font-family="Georgia,serif" font-weight="700" font-size="34" fill="#203a3b">GO PETS</text>
+<text x="22" y="102" font-family="Arial,sans-serif" font-size="12" fill="#4a5d58">Um site para quem ama pets</text>
+<rect x="21" y="115" width="101" height="20" rx="10" fill="#e2c7b1"/><text x="31" y="129" font-family="Arial,sans-serif" font-size="9.5" font-weight="700" fill="#754a40">SITE PETSHOP</text>
+<circle cx="266" cy="88" r="44" fill="#e79a71"/><circle cx="266" cy="88" r="50" fill="none" stroke="#dba58a"/>
+<g transform="translate(243 57) rotate(12 24 29)" fill="#f9e9d5"><ellipse cx="25" cy="45" rx="18" ry="14"/><ellipse cx="6" cy="22" rx="6" ry="9" transform="rotate(-25 6 22)"/><ellipse cx="18" cy="12" rx="6" ry="9"/><ellipse cx="32" cy="12" rx="6" ry="9"/><ellipse cx="45" cy="23" rx="6" ry="9" transform="rotate(25 45 23)"/></g>
+<text x="21" y="166" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#2c4644">VER REPOSITÓRIO</text><path d="M300 161h17m-6-5 6 5-6 5" fill="none" stroke="#ad533e" stroke-width="1.5"/>
+</svg>

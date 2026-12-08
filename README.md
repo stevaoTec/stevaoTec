@@ -3,17 +3,18 @@
 
 <p align="center"><img src="./assets/edicao/kumo-mundo.jpg" width="100%" alt="Kumo, uma pequena raposa mecânica com uma lanterna, contempla uma paisagem noturna de montanhas, mar e um farol."></p>
 
-<h1 align="center">Olá, eu sou Estevão Silva.</h1>
-<p align="center"><strong>Desenvolvimento criativo · Interfaces · Jogos · Experiências digitais</strong></p>
-<p align="center">Entre o código e a imaginação, estou sempre criando novos mundos.</p>
+<h1 align="center">Oi, eu sou o Estevão.</h1>
+<p align="center"><strong>Desenvolvimento web · Interfaces · Jogos</strong></p>
+<p align="center">Crio sites e interfaces e gosto de experimentar com jogos, fotografia e anime.</p>
 
 <p align="center">
-  <a href="#projetos"><img src="./assets/edicao/nav-projetos.svg" width="154" alt="Explorar projetos"></a>
-  <a href="#kumo"><img src="./assets/edicao/nav-kumo.svg" width="154" alt="Conhecer o Kumo"></a>
-  <a href="#contato"><img src="./assets/edicao/nav-contato.svg" width="154" alt="Entrar em contato"></a>
+  <a href="#projetos"><img src="./assets/edicao/nav-projetos.svg" width="138" alt="Explorar projetos"></a>
+  <a href="#kumo"><img src="./assets/edicao/nav-kumo.svg" width="138" alt="Conhecer o Kumo"></a>
+  <a href="#sobre-mim"><img src="./assets/edicao/nav-sobre.svg" width="138" alt="Sobre mim"></a>
+  <a href="#contato"><img src="./assets/edicao/nav-contato.svg" width="138" alt="Entrar em contato"></a>
 </p>
 
-### O que eu uso para criar
+### Tecnologias
 
 **Web** · `React` `HTML5` `CSS3` `JavaScript` `Tailwind CSS`  
 **Mobile** · `React Native` &nbsp; · &nbsp; **Linguagem** · `Python` &nbsp; · &nbsp; **Banco de dados** · `SQL`
@@ -40,7 +41,7 @@
   </picture></a>
 </p>
 
-Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à partida salva um lugar de destaque para quem quer voltar direto à aventura.
+Explore o vale de Lúmina e siga em direção ao farol. Você pode começar uma aventura ou continuar uma jornada salva.
 
 **[Jogar RPG-ON](https://rpg-on.vercel.app)**
 
@@ -55,8 +56,8 @@ Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à pa
   </picture></a>
 </p>
 
-- **[Japan · Yūgen](https://japan-six-coral.vercel.app/)**. Um atlas para passear por cidades, arte e história do Japão. Dá para guardar favoritos e escrever no próprio caderno. [Abrir o código de Japan](https://github.com/stevaoTec/japan)
-- **[Lume Studio](https://lume-studio-wheat.vercel.app/)**. Um estudo de luz e direção de arte. Na escultura interativa, dá para alternar entre prata e obsidiana. [Abrir o código de Lume](https://github.com/stevaoTec/lume-studio)
+- **[Japan · Yūgen](https://japan-six-coral.vercel.app/)** · Um site sobre cidades, arte e história do Japão, com favoritos e um caderno para anotações. [Ver código](https://github.com/stevaoTec/japan)
+- **[Lume Studio](https://lume-studio-wheat.vercel.app/)** · Site de um estúdio criativo com uma escultura 3D interativa. [Ver código](https://github.com/stevaoTec/lume-studio)
 
 <sub>Foto de Kyoto por Josep M. Gracia, CC BY-SA 4.0. [Créditos da fotografia](./assets/edicao/creditos.md)</sub>
 
@@ -70,9 +71,9 @@ Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à pa
   <a href="https://olhar-omega.vercel.app"><img src="./assets/edicao/olhar-omega.svg" width="250" alt="Olhar Omega, portfólio de fotografia. Um diafragma de cobre gira dentro da objetiva."></a>
 </p>
 
-- **[Angélica](https://angelica-bice.vercel.app)**. A realizadora escolhe e publica os filmes da vitrine.
-- **[Frieren](https://frierenss.vercel.app)**. Uma galeria para percorrer o universo visual do anime.
-- **[Olhar Omega](https://olhar-omega.vercel.app)**. Um estudo de portfólio que coloca a fotografia em primeiro plano.
+- **[Angélica](https://angelica-bice.vercel.app)** · Portfólio audiovisual para uma criadora mobile.
+- **[Frieren](https://frierenss.vercel.app)** · Uma página dedicada ao universo do anime.
+- **[Olhar Omega](https://olhar-omega.vercel.app)** · Um estudo de portfólio de fotografia editorial. [Ver código](https://github.com/stevaoTec/Olhar)
 
 <details>
 <summary><picture><img src="./assets/edicao/rota-mapa.svg" width="32" height="44" align="middle" alt=""></picture> <strong>Mapa dos seis projetos</strong></summary>
@@ -94,9 +95,9 @@ Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à pa
 ### Mais projetos para explorar
 
 <p align="center">
-  <a href="https://github.com/stevaoTec/acho-"><img src="./assets/edicao/projeto-acho.svg" width="250" alt="Achô: plataforma de descoberta de ofertas. Abrir repositório."></a>
-  <a href="https://github.com/stevaoTec/Go-Petshop"><img src="./assets/edicao/projeto-pets.svg" width="250" alt="GO PETS: site e identidade para petshop. Abrir repositório."></a>
-  <a href="https://github.com/stevaoTec/pedro-port"><img src="./assets/edicao/projeto-pedro.svg" width="250" alt="Pedro Ribeiro: portfólio audiovisual. Abrir repositório."></a>
+  <a href="https://github.com/stevaoTec/acho-"><img src="./assets/edicao/projeto-acho-v2.svg" width="250" alt="Achô: plataforma de descoberta de ofertas. Abrir repositório."></a>
+  <a href="https://github.com/stevaoTec/Go-Petshop"><img src="./assets/edicao/projeto-pets-v2.svg" width="250" alt="GO PETS: site e identidade para petshop. Abrir repositório."></a>
+  <a href="https://github.com/stevaoTec/pedro-port"><img src="./assets/edicao/projeto-pedro-v2.svg" width="250" alt="Pedro Ribeiro: portfólio audiovisual. Abrir repositório."></a>
 </p>
 
 - **[Achô](https://github.com/stevaoTec/acho-)** · Plataforma para explorar ofertas, favoritos e cupons. O catálogo atual é demonstrativo.
@@ -110,7 +111,7 @@ Em Lumina, você explora um vale e restaura seus faróis. Na abertura, dei à pa
 
 ## Conheça o Kumo
 
-Kumo é o guia deste pequeno universo. Escolha um bilhete para conhecer lugares e descobrir o que está acontecendo por aqui.
+O Kumo é a raposa que acompanha o perfil. Abra um bilhete para explorar um projeto ou ver uma atualização.
 
 <p>
   <a href="#bilhetes-do-kumo"><picture>
@@ -131,7 +132,7 @@ Kumo é o guia deste pequeno universo. Escolha um bilhete para conhecer lugares 
   </picture></a>
 </p>
 
-“Leva meu mapa. Quando avistar o farol, já está em Lumina.”
+Um caminho até o vale de Lúmina.
 
 **[Entrar em RPG-ON](https://rpg-on.vercel.app)** · Dá para explorar o vale pelo teclado ou pelo toque.
 
@@ -147,7 +148,7 @@ Kumo é o guia deste pequeno universo. Escolha um bilhete para conhecer lugares 
   </picture></a>
 </p>
 
-“Shinjuku depois que escurece. Olha quantos vermelhos cabem numa foto só.”
+Um postal de Shinjuku à noite.
 
 **[Explorar o Japão em Yūgen](https://japan-six-coral.vercel.app/)** · [Ver o portfólio de fotografia Olhar Omega](https://olhar-omega.vercel.app)
 
@@ -173,12 +174,10 @@ Encontrei a revisão mais recente em **Lume Studio**, em 30/10/2026 às 15h23 (B
 
 ## Sobre mim
 
-Sou o Estevão e estudo Desenvolvimento de Sistemas. Antes de abrir o editor, gosto de pensar na primeira ação de quem vai usar o projeto. Em Angélica, é escolher um filme e dar o play. Em Lumina, é reencontrar a partida de ontem. Essas duas telas pedem desenhos bem diferentes.
-
-Uso o **Figma** para experimentar composições e o **Git** e o **GitHub** para acompanhar o que muda entre uma versão e outra.
+Estudo Desenvolvimento de Sistemas e gosto de criar para a web. Meus projetos vão de portfólios para criadores a experiências inspiradas em jogos e cultura japonesa. Fora do código, também gosto de fotografia e anime.
 
 <p>
-  <strong>Ferramentas de IA</strong><br>
+  <strong>Assistentes que uso</strong><br>
   <a href="https://gemini.google.com/"><img src="./assets/edicao/selo-gemini.svg" alt="" width="26" height="26" align="middle">&nbsp;Gemini</a> &nbsp;
   <a href="https://chatgpt.com/"><img src="./assets/edicao/selo-chatgpt.svg" alt="" width="26" height="26" align="middle">&nbsp;ChatGPT</a> &nbsp;
   <a href="https://claude.com/"><img src="./assets/edicao/selo-claude.svg" alt="" width="26" height="26" align="middle">&nbsp;Claude</a>
@@ -190,7 +189,6 @@ Uso o **Figma** para experimentar composições e o **Git** e o **GitHub** para 
   <a href="https://developers.openai.com/codex/ide/"><img src="./assets/edicao/selo-codex.svg" alt="" width="26" height="26" align="middle">&nbsp;Codex&nbsp;IDE</a> &nbsp;
   <a href="https://code.visualstudio.com/"><img src="./assets/edicao/selo-vscode.svg" alt="" width="26" height="26" align="middle">&nbsp;VS&nbsp;Code</a>
 </p>
-
 
 
 <a name="registro-da-jornada"></a>
@@ -205,6 +203,8 @@ Uso o **Figma** para experimentar composições e o **Git** e o **GitHub** para 
 [Ver o histórico de atividade no GitHub](https://github.com/stevaoTec#js-contribution-activity-description)
 
 ## Contato
+
+Quer conversar sobre um projeto? Me chama por aqui.
 
 <p>
   <a href="https://www.linkedin.com/in/estevao-silva-984787347/"><picture>

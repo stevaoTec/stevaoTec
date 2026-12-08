@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="180" viewBox="0 0 340 180" role="img" aria-labelledby="t d">
+<title id="t">Pedro Ribeiro</title><desc id="d">Cartão monocromático com fotogramas. Repositório do portfólio de Pedro Ribeiro.</desc>
+<rect x=".75" y=".75" width="338.5" height="178.5" rx="9" fill="#20282c" stroke="#778181" stroke-width="1.5"/>
+<path d="M20 37h300M20 145h300" stroke="#ece8dc" opacity=".22"/>
+<text x="21" y="25" font-family="Arial,sans-serif" font-weight="700" font-size="10" letter-spacing="1.2" fill="#c6c8c2">03 / AUDIOVISUAL</text>
+<text x="20" y="73" font-family="Georgia,serif" font-weight="700" font-size="29" fill="#faf6ec">Pedro</text>
+<text x="20" y="105" font-family="Georgia,serif" font-weight="700" font-size="29" fill="#faf6ec">Ribeiro</text>
+<text x="22" y="129" font-family="Arial,sans-serif" font-size="11.5" fill="#c6c8c2">Portfólio em movimento</text>
+<rect x="224" y="55" width="81" height="59" rx="3" fill="#d0ccc3"/><rect x="230" y="62" width="69" height="45" fill="#687279"/><path d="M230 95 251 77l15 12 14-17 19 24v11h-69z" fill="#414e54"/><path d="m258 75 14 9-14 9z" fill="#fbf7ed"/>
+<g fill="#20282c"><rect x="235" y="57" width="7" height="3"/><rect x="249" y="57" width="7" height="3"/><rect x="263" y="57" width="7" height="3"/><rect x="277" y="57" width="7" height="3"/><rect x="291" y="57" width="7" height="3"/><rect x="235" y="109" width="7" height="3"/><rect x="249" y="109" width="7" height="3"/><rect x="263" y="109" width="7" height="3"/><rect x="277" y="109" width="7" height="3"/><rect x="291" y="109" width="7" height="3"/></g>
+<text x="21" y="166" font-family="Arial,sans-serif" font-weight="700" font-size="10.5" fill="#ece8dd">VER REPOSITÓRIO</text><path d="M300 161h17m-6-5 6 5-6 5" fill="none" stroke="#ece8dd" stroke-width="1.5"/>
+</svg>
