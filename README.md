@@ -1,14 +1,24 @@
 <a name="inicio"></a>
 <a name="estevão-silva"></a>
 
-<h1><a href="#kumo"><picture>
-  <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/capa-de-bolso.svg">
-  <img src="./assets/edicao/kumo-kanagawa.svg" width="100%" alt="Estevão Silva. Chame o Kumo, o robô-raposa com uma lanterna diante da Grande Onda de Kanagawa.">
-</picture></a></h1>
+<p align="center">
+  <img src="./assets/edicao/ceu-criativo.gif" width="100%" alt="Estevão Silva: ideias ganham vida em código. Um céu estrelado sobre montanhas e um lago ao luar.">
+</p>
 
-**Desenvolvedor criativo · Web, mobile, UI/UX e jogos**
+<p align="center">
+  <strong>Desenvolvedor criativo · Web, mobile, UI/UX e jogos</strong><br>
+  Transformando ideias em experiências digitais com personalidade.
+</p>
 
-Gosto de colocar um pouco do que fotografo e do que jogo nas interfaces que desenho. Por aqui, isso virou um farol em pixel art, um atlas do Japão e uma raposa mecânica que carrega uma câmera no bolso.
+<p align="center">
+  <a href="#projetos"><strong>Explorar projetos</strong></a> &nbsp; · &nbsp;
+  <a href="#sobre-mim"><strong>Sobre mim</strong></a> &nbsp; · &nbsp;
+  <a href="#contato"><strong>Vamos conversar</strong></a>
+</p>
+
+### Criar, experimentar e evoluir
+
+Olá, sou o **Estevão**. Estudo Desenvolvimento de Sistemas e gosto de unir código, design, fotografia e jogos para criar experiências que sejam bonitas e fáceis de usar. Aqui, cada projeto é uma oportunidade de aprender algo novo.
 
 **Web** · `React` `HTML5` `CSS3` `JavaScript` `Tailwind CSS`  
 **Mobile** · `React Native`  
