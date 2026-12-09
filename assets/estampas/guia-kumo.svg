@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="55" viewBox="0 0 156 55" role="img" aria-label="Kumo">
+    <path fill="#f3e5ce" stroke="#9a483b" d="M1 1h154v44l-9 9H1Z"/>
+    <path d="M6 8V5h14m123 45 8-8" fill="none" stroke="#9a483b" stroke-width="1.3"/>
+    <g transform="translate(9 10)" fill="none" stroke="#9a483b" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 9 6h5l9-6-2 16-9 8-10-8zM7 15l7 4 3 6 3-6 6-4m-11 9h4"/></g>
+    <path d="M49 12v30" stroke="#9a483b" opacity=".48"/>
+    <text x="59" y="33" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#233d40">Kumo</text></svg>

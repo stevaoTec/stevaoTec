@@ -55,3 +55,7 @@ assets/edicao/lume-de-bolso.svg,Emblema do projeto Lume Studio,Versão compacta 
 assets/edicao/atlas-de-bolso.svg,Ilustração original,Mapa em duas colunas dos seis projetos
 assets/edicao/rota-*.svg,Pictogramas originais,Mapa câmera e código dos bilhetes de navegação
 assets/edicao/contato-*.svg,Design de interface original,Bilhetes de contato em versões curtas e de linha inteira
+assets/estampas/capa-dia*.svg,Ilustração criada para o perfil com base na capa de Kumo,Edição diurna com assinatura vetorial e folhas em movimento
+assets/estampas/capa-noite*.svg,Composição a partir de assets/edicao/kumo-mundo.jpg,Edição noturna com assinatura vetorial e reflexos no mar
+assets/estampas/saturno*.svg,Imagem de demonstração e conversão do STEV ASCII Studio,Comparação animada entre a imagem e os caracteres do modo Nebulosa
+assets/estampas/guia-*.svg,Pictogramas desenhados para o perfil,Quatro marcadores de navegação

@@ -1,17 +1,23 @@
 <a name="inicio"></a>
 <a name="estevão-silva"></a>
+<a name="oi-eu-sou-o-estevão"></a>
 
-<p align="center"><img src="./assets/edicao/kumo-mundo.jpg" width="100%" alt="Kumo, uma pequena raposa mecânica com uma lanterna, contempla uma paisagem noturna de montanhas, mar e um farol."></p>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light) and (max-width: 620px), (prefers-color-scheme: light) and (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/estampas/capa-dia-bolso.svg">
+    <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/estampas/capa-noite-bolso.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/estampas/capa-dia.svg">
+    <img src="./assets/estampas/capa-noite.svg" width="100%" alt="Estevão Silva · Front-end, interfaces e jogos. Kumo observa o farol com a lanterna na mão.">
+  </picture>
+</h1>
 
-<h1 align="center">Oi, eu sou o Estevão.</h1>
-<p align="center"><strong>Desenvolvimento web · Interfaces · Jogos</strong></p>
-<p align="center">Crio sites e interfaces e gosto de experimentar com jogos, fotografia e anime.</p>
+Desenvolvo interfaces, jogos de navegador e portfólios para quem trabalha com imagem. Por aqui, dá para [jogar em Lúmina](https://rpg-on.vercel.app), [passear por Kyoto](https://japan-six-coral.vercel.app/) ou [ver Saturno virar texto](#stev-ascii-studio).
 
 <p align="center">
-  <a href="#projetos"><img src="./assets/edicao/nav-projetos.svg" width="138" alt="Explorar projetos"></a>
-  <a href="#kumo"><img src="./assets/edicao/nav-kumo.svg" width="138" alt="Conhecer o Kumo"></a>
-  <a href="#sobre-mim"><img src="./assets/edicao/nav-sobre.svg" width="138" alt="Sobre mim"></a>
-  <a href="#contato"><img src="./assets/edicao/nav-contato.svg" width="138" alt="Entrar em contato"></a>
+  <a href="#projetos"><img src="./assets/estampas/guia-projetos.svg" width="132" alt="Explorar projetos"></a>
+  <a href="#kumo"><img src="./assets/estampas/guia-kumo.svg" width="132" alt="Conhecer o Kumo"></a>
+  <a href="#sobre-mim"><img src="./assets/estampas/guia-sobre.svg" width="132" alt="Sobre mim"></a>
+  <a href="#contato"><img src="./assets/estampas/guia-contato.svg" width="132" alt="Entrar em contato"></a>
 </p>
 
 ### Tecnologias
@@ -19,20 +25,13 @@
 **Web** · `React` `HTML5` `CSS3` `JavaScript` `Tailwind CSS`  
 **Mobile** · `React Native` &nbsp; · &nbsp; **Linguagem** · `Python` &nbsp; · &nbsp; **Banco de dados** · `SQL`
 
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/criacao-mobile-estatico.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/criacao-desktop-estatico.png">
-    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/criacao-mobile.gif">
-    <img src="./assets/edicao/criacao-desktop.gif" width="100%" alt="Da ideia ao mundo: Kumo ilumina uma paisagem com sua lanterna. Código, imaginação e detalhes.">
-  </picture>
-</p>
-
 <a name="mundos-que-estou-criando"></a>
 
 ## Projetos
 
-### RPG-ON · Lumina
+<a name="rpg-on--lumina"></a>
+
+### RPG-ON · Lúmina
 
 <p>
   <a href="https://rpg-on.vercel.app"><picture>
@@ -44,6 +43,41 @@
 Explore o vale de Lúmina e siga em direção ao farol. Você pode começar uma aventura ou continuar uma jornada salva.
 
 **[Jogar RPG-ON](https://rpg-on.vercel.app)**
+
+### STEV ASCII Studio
+
+<p>
+  <a href="https://ascii-video-sooty.vercel.app"><picture>
+    <source media="(max-width: 620px), (min-width: 768px) and (max-width: 920px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/estampas/saturno-bolso.svg">
+    <img src="./assets/estampas/saturno.svg" width="100%" alt="Abrir o STEV ASCII Studio. Uma faixa atravessa Saturno e revela os mesmos anéis desenhados com pontos, sinais e asteriscos.">
+  </picture></a>
+</p>
+
+Arraste uma foto ou um vídeo para o estúdio e veja as áreas de luz e sombra virarem caracteres. Experimente o mesmo quadro nos estilos Jornal, Terminal e Nebulosa.
+
+**[Experimentar o estúdio](https://ascii-video-sooty.vercel.app)** · [Ver o código](https://github.com/stevaoTec/ascii-video)
+
+<details>
+<summary><strong>Ver os anéis de Saturno em texto puro</strong></summary>
+
+```text
+             :=+**+=-:............
+           -***++===--::........:::.
+         .=*++++++++++=-:  ....::::.
+       :==++++*###***++=-.  .-:::::.
+    .-====+*######***+==-.  :--:::.
+  .===++=*#######***++=-:..:--:::
+ :+==++= *#####***+++==-::--:::
+:++=+++: -********++==-----:.
+=+==+*++-.=++++++====---::.
+-+*===+++++++=+=====-:..
+ .-=++========--::..
+      .....
+```
+
+</details>
+
+### Japão e design 3D
 
 <p align="center">
   <a href="https://japan-six-coral.vercel.app/"><picture>
@@ -169,12 +203,26 @@ Encontrei a revisão mais recente em **Lume Studio**, em 30/10/2026 às 15h23 (B
 
 </details>
 
+<details>
+<summary><strong>Acender a lanterna do Kumo</strong></summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/criacao-mobile-estatico.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/criacao-desktop-estatico.png">
+    <source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/stevaoTec/stevaoTec/main/assets/edicao/criacao-mobile.gif">
+    <img src="./assets/edicao/criacao-desktop.gif" width="100%" alt="Da ideia ao mundo: Kumo ilumina uma paisagem com sua lanterna. Código, imaginação e detalhes.">
+  </picture>
+</p>
+
+</details>
+
 <a name="a-jornada"></a>
 <a name="o-dojo"></a>
 
 ## Sobre mim
 
-Estudo Desenvolvimento de Sistemas e gosto de criar para a web. Meus projetos vão de portfólios para criadores a experiências inspiradas em jogos e cultura japonesa. Fora do código, também gosto de fotografia e anime.
+Estudo Desenvolvimento de Sistemas no Senac. Gosto da composição de uma boa foto, dos cenários de anime e daqueles mapas de RPG que dão vontade de abrir só para ver o que tem depois da ponte. Essas referências acabam aparecendo no que crio para a web.
 
 <p>
   <strong>Assistentes que uso</strong><br>
@@ -221,4 +269,4 @@ Quer conversar sobre um projeto? Me chama por aqui.
 
 <img src="./assets/edicao/assinatura.svg" width="100%" alt="Assinatura em vermelho com a raposa do perfil."/>
 
-[Voltar ao início](#inicio) · [Créditos da gravura de Hokusai e das fotografias](./assets/edicao/creditos.md)
+[Voltar ao início](#inicio) · [Créditos das ilustrações e fotografias](./assets/edicao/creditos.md)

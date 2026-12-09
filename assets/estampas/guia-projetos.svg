@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="55" viewBox="0 0 156 55" role="img" aria-label="Projetos">
+    <path fill="#173743" stroke="#f1bb7a" d="M1 1h154v44l-9 9H1Z"/>
+    <path d="M6 8V5h14m123 45 8-8" fill="none" stroke="#f1bb7a" stroke-width="1.3"/>
+    <g transform="translate(9 10)" fill="none" stroke="#f1bb7a" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m3 27 9-14 7 10 5-6 7 10zM14 9l3-6 3 6m4 3h7"/><circle cx="6" cy="10" r="2"/></g>
+    <path d="M49 12v30" stroke="#f1bb7a" opacity=".48"/>
+    <text x="59" y="33" font-family="Arial, sans-serif" font-size="16" font-weight="600" fill="#fff1cf">Projetos</text></svg>
