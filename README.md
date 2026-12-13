@@ -197,7 +197,7 @@ Todos os dias, Kumo compara o último commit público de **Japan · Yūgen** com
 
 <!-- kumo:correio:inicio -->
 
-Encontrei a revisão mais recente em **Lume Studio**, em 30/10/2026 às 15h23 (Brasília). [Ver o que mudou](https://github.com/stevaoTec/lume-studio/commit/9b271bc59719ddcf28de89a99a79eaff4c887179)
+As próximas revisões públicas de Japan e Lume Studio aparecerão aqui quando estiverem disponíveis.
 
 <!-- kumo:correio:fim -->
 
